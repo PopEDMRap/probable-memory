@@ -1,0 +1,154 @@
+{
+  "categoria": "internacionales",
+  "actualizado": "Muestra inicial (listo para conectar a GitHub Actions)",
+  "programacion": {
+    "tve": {
+      "lunes": [
+        {
+          "inicio": "10:00",
+          "fin": "11:00",
+          "duracion": 60,
+          "titulo": "Telediario 1",
+          "genero": "Noticiero",
+          "descripcion": "Informativo principal de Televisión Española desde Madrid."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "17:00",
+          "duracion": 60,
+          "titulo": "Telediario 2",
+          "genero": "Noticiero",
+          "descripcion": "Edición nocturna de España con la actualidad europea e internacional."
+        },
+        {
+          "inicio": "18:30",
+          "fin": "19:30",
+          "duracion": 60,
+          "titulo": "El Cazador",
+          "genero": "Entretenimientos",
+          "descripcion": "Concurso de preguntas y cultura general."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:30",
+          "duracion": 60,
+          "titulo": "La Revuelta / Prime Time TVE",
+          "genero": "Entretenimientos",
+          "descripcion": "Entrevistas y humor desde Madrid."
+        }
+      ]
+    },
+    "rai_italia": {
+      "lunes": [
+        {
+          "inicio": "15:00",
+          "fin": "15:35",
+          "duracion": 35,
+          "titulo": "TG1 (Edizione della Sera)",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero central de la televisión pública italiana desde Roma."
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:30",
+          "duracion": 60,
+          "titulo": "L'Eredità",
+          "genero": "Entretenimientos",
+          "descripcion": "Clásico programa de preguntas de Rai Uno."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "21:30",
+          "duracion": 90,
+          "titulo": "Italia con Voi",
+          "genero": "Entretenimientos",
+          "descripcion": "Magazine dedicado a la cultura, lengua y actualidad italiana."
+        }
+      ]
+    },
+    "tv5monde": {
+      "lunes": [
+        {
+          "inicio": "15:30",
+          "fin": "16:00",
+          "duracion": 30,
+          "titulo": "Le Journal de France 2",
+          "genero": "Noticiero",
+          "descripcion": "Informativo central francés en vivo desde París."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "18:30",
+          "duracion": 30,
+          "titulo": "64' Le Monde en Français",
+          "genero": "Noticiero",
+          "descripcion": "Panorama internacional de la francofonía."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "22:40",
+          "duracion": 100,
+          "titulo": "Cinéma Francophone (Subtitulado)",
+          "genero": "Cine",
+          "descripcion": "Largometraje del cine francés contemporáneo con subtítulos en español."
+        }
+      ]
+    },
+    "bbc_news": {
+      "lunes": [
+        {
+          "inicio": "12:00",
+          "fin": "14:00",
+          "duracion": 120,
+          "titulo": "BBC World News America / Live",
+          "genero": "Noticiero",
+          "descripcion": "Cobertura global en vivo desde Londres y Washington."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "19:00",
+          "duracion": 60,
+          "titulo": "The Context",
+          "genero": "Noticiero",
+          "descripcion": "Análisis en profundidad de las noticias globales del día."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:00",
+          "duracion": 30,
+          "titulo": "HARDtalk",
+          "genero": "Documental",
+          "descripcion": "Entrevistas cara a cara con protagonistas de la política y la cultura mundial."
+        }
+      ]
+    },
+    "nhk_world": {
+      "lunes": [
+        {
+          "inicio": "12:00",
+          "fin": "12:30",
+          "duracion": 30,
+          "titulo": "NHK Newsline",
+          "genero": "Noticiero",
+          "descripcion": "Noticias de Japón y Asia desde Tokio (en inglés)."
+        },
+        {
+          "inicio": "15:10",
+          "fin": "15:40",
+          "duracion": 30,
+          "titulo": "BIZ STREAM",
+          "genero": "Documental",
+          "descripcion": "Tendencias económicas, innovación y negocios en Japón y Asia."
+        },
+        {
+          "inicio": "20:10",
+          "fin": "20:40",
+          "duracion": 30,
+          "titulo": "Begin Japanology",
+          "genero": "Documental",
+          "descripcion": "Exploración cultural y tradicional de Japón."
+        }
+      ]
+    }
+  }
+}
