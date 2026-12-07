@@ -1,118 +1,141 @@
 {
   "categoria": "premium",
-  "actualizado": "Muestra inicial (listo para conectar a GitHub Actions)",
+  "actualizado": "2026-12-07 00:14 ART",
   "programacion": {
     "espn_premium": {
-      "lunes": [
-        {
-          "inicio": "13:00",
-          "fin": "15:00",
-          "duracion": 120,
-          "titulo": "F90 (Edición Mediodía)",
-          "genero": "Deportivo",
-          "descripcion": "Análisis completo de la fecha del fútbol argentino."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "21:00",
-          "duracion": 120,
-          "titulo": "Previa Liga Profesional",
-          "genero": "Deportivo",
-          "descripcion": "Móviles desde los estadios y formaciones confirmadas."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "23:15",
-          "duracion": 135,
-          "titulo": "Liga Profesional de Fútbol (En Vivo)",
-          "genero": "Deportivo",
-          "descripcion": "Transmisión exclusiva en HD del partido de cierre de la fecha."
-        }
-      ]
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
     },
     "tnt_sports": {
-      "lunes": [
-        {
-          "inicio": "12:00",
-          "fin": "14:00",
-          "duracion": 120,
-          "titulo": "Pelota Parada",
-          "genero": "Deportivo",
-          "descripcion": "Actualidad de los clubes de Primera División."
-        },
-        {
-          "inicio": "18:45",
-          "fin": "21:00",
-          "duracion": 135,
-          "titulo": "Torneo de Primera División (En Vivo)",
-          "genero": "Deportivo",
-          "descripcion": "Partido en vivo con relatos y comentarios exclusivos."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "23:00",
-          "duracion": 120,
-          "titulo": "TNT Data Sports",
-          "genero": "Deportivo",
-          "descripcion": "Resumen de goles, estadísticas y polémicas de la jornada."
-        }
-      ]
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
     },
     "hbo": {
-      "lunes": [
-        {
-          "inicio": "18:00",
-          "fin": "20:05",
-          "duracion": 125,
-          "titulo": "Dune: Parte Dos",
-          "genero": "Cine",
-          "descripcion": "Paul Atreides se une a Chani y a los Fremen mientras busca venganza."
-        },
-        {
-          "inicio": "20:05",
-          "fin": "22:00",
-          "duracion": 115,
-          "titulo": "Cine Estelar HBO",
-          "genero": "Cine",
-          "descripcion": "Estreno exclusivo de Hollywood sin cortes comerciales."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:05",
-          "duracion": 65,
-          "titulo": "Serie Original HBO (Estreno)",
-          "genero": "Serie / Ficción",
-          "descripcion": "Episodio estreno en simultáneo con Estados Unidos."
-        }
-      ]
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo2": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo_plus": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo_mundi": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo_pop": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo_xtreme": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo_family": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "hbo_signature": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
     },
     "univ_premiere": {
-      "lunes": [
-        {
-          "inicio": "20:00",
-          "fin": "21:00",
-          "duracion": 60,
-          "titulo": "Law & Order: SVU",
-          "genero": "Serie / Ficción",
-          "descripcion": "Nuevos casos de la Unidad de Víctimas Especiales en Nueva York."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:00",
-          "duracion": 60,
-          "titulo": "Chicago Fire",
-          "genero": "Serie / Ficción",
-          "descripcion": "Acción y drama en el Cuartel 51 de bomberos de Chicago."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "FBI: Most Wanted",
-          "genero": "Serie / Ficción",
-          "descripcion": "La fuerza de tareas rastrea a los fugitivos más buscados."
-        }
-      ]
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "univ_cinema": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "univ_crime": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "univ_comedy": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "univ_reality": {
+      "lunes": [],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
     }
   }
 }
