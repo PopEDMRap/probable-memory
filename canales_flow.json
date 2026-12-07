@@ -48,7 +48,8 @@
       "nombre": "América",
       "categoria": "aire_noticias",
       "color": "#e11d48",
-      "xmltv_id": "AmericaTV.ar"
+      "xmltv_id": "AmericaTV.ar",
+      "mitv_slug": "america-tv"
     },
     {
       "id": "telefe",
@@ -56,7 +57,8 @@
       "nombre": "Telefe",
       "categoria": "aire_noticias",
       "color": "#2563eb",
-      "xmltv_id": "Telefe.ar"
+      "xmltv_id": "Telefe.ar",
+      "mitv_slug": "telefe"
     },
     {
       "id": "tv_publica",
@@ -64,7 +66,8 @@
       "nombre": "TV Pública",
       "categoria": "aire_noticias",
       "color": "#0284c7",
-      "xmltv_id": "TVPublica.ar"
+      "xmltv_id": "TVPublica.ar",
+      "mitv_slug": "tv-publica"
     },
     {
       "id": "eltrece",
@@ -72,7 +75,8 @@
       "nombre": "eltrece",
       "categoria": "aire_noticias",
       "color": "#f97316",
-      "xmltv_id": "ElTrece.ar"
+      "xmltv_id": "ElTrece.ar",
+      "mitv_slug": "el-trece"
     },
     {
       "id": "elnueve",
@@ -80,7 +84,8 @@
       "nombre": "El Nueve",
       "categoria": "aire_noticias",
       "color": "#dc2626",
-      "xmltv_id": "ElNueve.ar"
+      "xmltv_id": "ElNueve.ar",
+      "mitv_slug": "el-nueve"
     },
     {
       "id": "tn",
@@ -88,7 +93,8 @@
       "nombre": "TN",
       "categoria": "aire_noticias",
       "color": "#1d4ed8",
-      "xmltv_id": "TodoNoticias.ar"
+      "xmltv_id": "TodoNoticias.ar",
+      "mitv_slug": "tn"
     },
     {
       "id": "a24",
@@ -96,7 +102,8 @@
       "nombre": "A24",
       "categoria": "aire_noticias",
       "color": "#b91c1c",
-      "xmltv_id": "A24.ar"
+      "xmltv_id": "A24.ar",
+      "mitv_slug": "a24"
     },
     {
       "id": "c5n",
@@ -104,7 +111,8 @@
       "nombre": "C5N",
       "categoria": "aire_noticias",
       "color": "#991b1b",
-      "xmltv_id": "C5N.ar"
+      "xmltv_id": "C5N.ar",
+      "mitv_slug": "c5n"
     },
     {
       "id": "cronica",
@@ -112,7 +120,8 @@
       "nombre": "Crónica HD",
       "categoria": "aire_noticias",
       "color": "#dc2626",
-      "xmltv_id": "CronicaTV.ar"
+      "xmltv_id": "CronicaTV.ar",
+      "mitv_slug": "cronica-tv"
     },
     {
       "id": "canal26",
@@ -120,7 +129,8 @@
       "nombre": "Canal 26",
       "categoria": "aire_noticias",
       "color": "#0369a1",
-      "xmltv_id": "Canal26.ar"
+      "xmltv_id": "Canal26.ar",
+      "mitv_slug": "canal-26"
     },
     {
       "id": "ln_mas",
@@ -128,7 +138,8 @@
       "nombre": "LN+",
       "categoria": "aire_noticias",
       "color": "#1e3a8a",
-      "xmltv_id": "LaNacionMas.ar"
+      "xmltv_id": "LaNacionMas.ar",
+      "mitv_slug": "la-nacion-mas"
     },
     {
       "id": "ciudad_mag",
@@ -136,7 +147,8 @@
       "nombre": "Ciudad Magazine",
       "categoria": "aire_noticias",
       "color": "#db2777",
-      "xmltv_id": "CiudadMagazine.ar"
+      "xmltv_id": "CiudadMagazine.ar",
+      "mitv_slug": "ciudad-magazine"
     },
     {
       "id": "net_tv",
@@ -144,7 +156,8 @@
       "nombre": "Net TV",
       "categoria": "aire_noticias",
       "color": "#7c3aed",
-      "xmltv_id": "NETTV.ar"
+      "xmltv_id": "NETTV.ar",
+      "mitv_slug": "net-tv"
     },
     {
       "id": "encuentro",
@@ -152,7 +165,8 @@
       "nombre": "Encuentro",
       "categoria": "aire_noticias",
       "color": "#0d9488",
-      "xmltv_id": "Encuentro.ar"
+      "xmltv_id": "Encuentro.ar",
+      "mitv_slug": "encuentro"
     },
     {
       "id": "cnn_es",
@@ -160,7 +174,8 @@
       "nombre": "CNN en Español",
       "categoria": "aire_noticias",
       "color": "#b91c1c",
-      "xmltv_id": "CNNenEspanol.us"
+      "xmltv_id": "CNNenEspanol.us",
+      "mitv_slug": "cnn-en-espanol"
     },
     {
       "id": "espn_premium",
@@ -169,7 +184,8 @@
       "categoria": "premium",
       "etiqueta": "Pack Fútbol",
       "color": "#111827",
-      "xmltv_id": "ESPNPremium.ar"
+      "xmltv_id": "ESPNPremium.ar",
+      "mitv_slug": "espn-premium"
     },
     {
       "id": "tnt_sports",
@@ -178,7 +194,8 @@
       "categoria": "premium",
       "etiqueta": "Pack Fútbol",
       "color": "#0f766e",
-      "xmltv_id": "TNTSports.ar"
+      "xmltv_id": "TNTSports.ar",
+      "mitv_slug": "tnt-sports"
     },
     {
       "id": "hbo",
@@ -187,7 +204,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#18181b",
-      "xmltv_id": "HBO.ar"
+      "xmltv_id": "HBO.ar",
+      "mitv_slug": "hbo"
     },
     {
       "id": "hbo2",
@@ -196,7 +214,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#27272a",
-      "xmltv_id": "HBO2.ar"
+      "xmltv_id": "HBO2.ar",
+      "mitv_slug": "hbo-2"
     },
     {
       "id": "hbo_plus",
@@ -205,7 +224,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#3f3f46",
-      "xmltv_id": "HBOPlus.ar"
+      "xmltv_id": "HBOPlus.ar",
+      "mitv_slug": "hbo-plus"
     },
     {
       "id": "hbo_mundi",
@@ -214,7 +234,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#4c1d95",
-      "xmltv_id": "HBOMundi.ar"
+      "xmltv_id": "HBOMundi.ar",
+      "mitv_slug": "hbo-mundi"
     },
     {
       "id": "hbo_pop",
@@ -223,7 +244,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#be185d",
-      "xmltv_id": "HBOPop.ar"
+      "xmltv_id": "HBOPop.ar",
+      "mitv_slug": "hbo-pop"
     },
     {
       "id": "hbo_xtreme",
@@ -232,7 +254,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#991b1b",
-      "xmltv_id": "HBOXtreme.ar"
+      "xmltv_id": "HBOXtreme.ar",
+      "mitv_slug": "hbo-xtreme"
     },
     {
       "id": "hbo_family",
@@ -241,7 +264,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#0369a1",
-      "xmltv_id": "HBOFamily.ar"
+      "xmltv_id": "HBOFamily.ar",
+      "mitv_slug": "hbo-family"
     },
     {
       "id": "hbo_signature",
@@ -250,7 +274,8 @@
       "categoria": "premium",
       "etiqueta": "HBO Pack",
       "color": "#1e293b",
-      "xmltv_id": "HBOSignature.ar"
+      "xmltv_id": "HBOSignature.ar",
+      "mitv_slug": "hbo-signature"
     },
     {
       "id": "univ_premiere",
@@ -259,7 +284,8 @@
       "categoria": "premium",
       "etiqueta": "Universal+",
       "color": "#0f172a",
-      "xmltv_id": "UniversalPremiere.ar"
+      "xmltv_id": "UniversalPremiere.ar",
+      "mitv_slug": "universal-premiere"
     },
     {
       "id": "univ_cinema",
@@ -268,7 +294,8 @@
       "categoria": "premium",
       "etiqueta": "Universal+",
       "color": "#1d4ed8",
-      "xmltv_id": "UniversalCinema.ar"
+      "xmltv_id": "UniversalCinema.ar",
+      "mitv_slug": "universal-cinema"
     },
     {
       "id": "univ_crime",
@@ -277,7 +304,8 @@
       "categoria": "premium",
       "etiqueta": "Universal+",
       "color": "#334155",
-      "xmltv_id": "UniversalCrime.ar"
+      "xmltv_id": "UniversalCrime.ar",
+      "mitv_slug": "universal-crime"
     },
     {
       "id": "univ_comedy",
@@ -286,7 +314,8 @@
       "categoria": "premium",
       "etiqueta": "Universal+",
       "color": "#d97706",
-      "xmltv_id": "UniversalComedy.ar"
+      "xmltv_id": "UniversalComedy.ar",
+      "mitv_slug": "universal-comedy"
     },
     {
       "id": "univ_reality",
@@ -295,7 +324,8 @@
       "categoria": "premium",
       "etiqueta": "Universal+",
       "color": "#7c3aed",
-      "xmltv_id": "UniversalReality.ar"
+      "xmltv_id": "UniversalReality.ar",
+      "mitv_slug": "universal-reality"
     },
     {
       "id": "tve",
@@ -304,7 +334,8 @@
       "categoria": "internacionales",
       "etiqueta": "España · Español",
       "color": "#1d4ed8",
-      "xmltv_id": "TVEInternacionalAmerica.es"
+      "xmltv_id": "TVEInternacionalAmerica.es",
+      "mitv_slug": "tve-internacional"
     },
     {
       "id": "antena3",
@@ -313,7 +344,8 @@
       "categoria": "internacionales",
       "etiqueta": "España · Español",
       "color": "#ea580c",
-      "xmltv_id": "Antena3Internacional.es"
+      "xmltv_id": "Antena3Internacional.es",
+      "mitv_slug": "antena-3-internacional"
     },
     {
       "id": "galicia_tv",
@@ -322,7 +354,8 @@
       "categoria": "internacionales",
       "etiqueta": "España · Gallego/Esp",
       "color": "#0284c7",
-      "xmltv_id": "TVGEuropa.es"
+      "xmltv_id": "TVGEuropa.es",
+      "mitv_slug": "galicia-tv"
     },
     {
       "id": "rai_italia",
@@ -331,7 +364,8 @@
       "categoria": "internacionales",
       "etiqueta": "Italia · Italiano",
       "color": "#1e40af",
-      "xmltv_id": "RaiItaliaSudAmerica.it"
+      "xmltv_id": "RaiItaliaSudAmerica.it",
+      "mitv_slug": "rai-italia"
     },
     {
       "id": "tv5monde",
@@ -340,7 +374,8 @@
       "categoria": "internacionales",
       "etiqueta": "Francia · Francés",
       "color": "#be123c",
-      "xmltv_id": "TV5MondeAmeriqueLatine.fr"
+      "xmltv_id": "TV5MondeAmeriqueLatine.fr",
+      "mitv_slug": "tv5-monde"
     },
     {
       "id": "dw_es",
@@ -349,7 +384,8 @@
       "categoria": "internacionales",
       "etiqueta": "Alemania · Español",
       "color": "#0369a1",
-      "xmltv_id": "DWEspanol.de"
+      "xmltv_id": "DWEspanol.de",
+      "mitv_slug": "dw-espanol"
     },
     {
       "id": "cgtn_es",
@@ -358,7 +394,8 @@
       "categoria": "internacionales",
       "etiqueta": "China · Español",
       "color": "#b91c1c",
-      "xmltv_id": "CGTNEspanol.cn"
+      "xmltv_id": "CGTNEspanol.cn",
+      "mitv_slug": "cgtn-espanol"
     },
     {
       "id": "cnn_int",
@@ -367,7 +404,8 @@
       "categoria": "internacionales",
       "etiqueta": "EE.UU. · Inglés",
       "color": "#991b1b",
-      "xmltv_id": "CNNInternational.us"
+      "xmltv_id": "CNNInternational.us",
+      "mitv_slug": "cnn-international"
     },
     {
       "id": "bbc_news",
@@ -376,7 +414,8 @@
       "categoria": "internacionales",
       "etiqueta": "Reino Unido · Inglés",
       "color": "#7f1d1d",
-      "xmltv_id": "BBCNews.uk"
+      "xmltv_id": "BBCNews.uk",
+      "mitv_slug": "bbc-world-news"
     },
     {
       "id": "bloomberg",
@@ -385,7 +424,8 @@
       "categoria": "internacionales",
       "etiqueta": "EE.UU. · Inglés",
       "color": "#18181b",
-      "xmltv_id": "BloombergTV.us"
+      "xmltv_id": "BloombergTV.us",
+      "mitv_slug": "bloomberg"
     },
     {
       "id": "france24",
@@ -394,7 +434,8 @@
       "categoria": "internacionales",
       "etiqueta": "Francia · Español",
       "color": "#0284c7",
-      "xmltv_id": "France24Spanish.fr"
+      "xmltv_id": "France24Spanish.fr",
+      "mitv_slug": "france-24-en-espanol"
     },
     {
       "id": "nhk_world",
@@ -403,7 +444,8 @@
       "categoria": "internacionales",
       "etiqueta": "Japón · Inglés",
       "color": "#0f172a",
-      "xmltv_id": "NHKWorldJapan.jp"
+      "xmltv_id": "NHKWorldJapan.jp",
+      "mitv_slug": "nhk-world"
     },
     {
       "id": "kbs_world",
@@ -412,7 +454,8 @@
       "categoria": "internacionales",
       "etiqueta": "Corea del Sur · Sub",
       "color": "#4338ca",
-      "xmltv_id": "KBSWorld.kr"
+      "xmltv_id": "KBSWorld.kr",
+      "mitv_slug": "kbs-world"
     },
     {
       "id": "ucl",
@@ -421,7 +464,8 @@
       "categoria": "internacionales",
       "etiqueta": "Uruguay · Español",
       "color": "#0d9488",
-      "xmltv_id": "UCL.uy"
+      "xmltv_id": "UCL.uy",
+      "mitv_slug": "ucl"
     },
     {
       "id": "deportv",
@@ -429,7 +473,8 @@
       "nombre": "DeporTV",
       "categoria": "deportes",
       "color": "#059669",
-      "xmltv_id": "DeporTV.ar"
+      "xmltv_id": "DeporTV.ar",
+      "mitv_slug": "deportv"
     },
     {
       "id": "tyc",
@@ -437,7 +482,8 @@
       "nombre": "TyC Sports",
       "categoria": "deportes",
       "color": "#0284c7",
-      "xmltv_id": "TyCSports.ar"
+      "xmltv_id": "TyCSports.ar",
+      "mitv_slug": "tyc-sports"
     },
     {
       "id": "espn2",
@@ -445,7 +491,8 @@
       "nombre": "ESPN 2",
       "categoria": "deportes",
       "color": "#b91c1c",
-      "xmltv_id": "ESPN2.ar"
+      "xmltv_id": "ESPN2.ar",
+      "mitv_slug": "espn-2"
     },
     {
       "id": "espn",
@@ -453,7 +500,8 @@
       "nombre": "ESPN",
       "categoria": "deportes",
       "color": "#dc2626",
-      "xmltv_id": "ESPN.ar"
+      "xmltv_id": "ESPN.ar",
+      "mitv_slug": "espn"
     },
     {
       "id": "espn3",
@@ -461,7 +509,8 @@
       "nombre": "ESPN 3",
       "categoria": "deportes",
       "color": "#991b1b",
-      "xmltv_id": "ESPN3.ar"
+      "xmltv_id": "ESPN3.ar",
+      "mitv_slug": "espn-3"
     },
     {
       "id": "fox_sports",
@@ -469,7 +518,8 @@
       "nombre": "Fox Sports",
       "categoria": "deportes",
       "color": "#1e40af",
-      "xmltv_id": "FoxSports.ar"
+      "xmltv_id": "FoxSports.ar",
+      "mitv_slug": "fox-sports"
     },
     {
       "id": "dsports",
@@ -477,7 +527,8 @@
       "nombre": "DSports",
       "categoria": "deportes",
       "color": "#0f172a",
-      "xmltv_id": "DSports.ar"
+      "xmltv_id": "DSports.ar",
+      "mitv_slug": "dsports"
     },
     {
       "id": "pakapaka",
@@ -485,7 +536,8 @@
       "nombre": "Pakapaka",
       "categoria": "infantiles",
       "color": "#ea580c",
-      "xmltv_id": "Pakapaka.ar"
+      "xmltv_id": "Pakapaka.ar",
+      "mitv_slug": "pakapaka"
     },
     {
       "id": "disney",
@@ -493,7 +545,8 @@
       "nombre": "Disney Channel",
       "categoria": "infantiles",
       "color": "#2563eb",
-      "xmltv_id": "DisneyChannel.ar"
+      "xmltv_id": "DisneyChannel.ar",
+      "mitv_slug": "disney-channel"
     },
     {
       "id": "nick",
@@ -501,7 +554,8 @@
       "nombre": "Nickelodeon",
       "categoria": "infantiles",
       "color": "#f97316",
-      "xmltv_id": "Nickelodeon.ar"
+      "xmltv_id": "Nickelodeon.ar",
+      "mitv_slug": "nickelodeon"
     },
     {
       "id": "cartoon",
@@ -509,7 +563,8 @@
       "nombre": "Cartoon Network",
       "categoria": "infantiles",
       "color": "#09090b",
-      "xmltv_id": "CartoonNetwork.ar"
+      "xmltv_id": "CartoonNetwork.ar",
+      "mitv_slug": "cartoon-network"
     },
     {
       "id": "dkids",
@@ -517,7 +572,8 @@
       "nombre": "Discovery Kids",
       "categoria": "infantiles",
       "color": "#16a34a",
-      "xmltv_id": "DiscoveryKids.ar"
+      "xmltv_id": "DiscoveryKids.ar",
+      "mitv_slug": "discovery-kids"
     },
     {
       "id": "cinear",
@@ -525,7 +581,8 @@
       "nombre": "CINE.AR",
       "categoria": "cine_series",
       "color": "#0369a1",
-      "xmltv_id": "CINEAR.ar"
+      "xmltv_id": "CINEAR.ar",
+      "mitv_slug": "cine-ar"
     },
     {
       "id": "tnt",
@@ -533,7 +590,8 @@
       "nombre": "TNT",
       "categoria": "cine_series",
       "color": "#e11d48",
-      "xmltv_id": "TNT.ar"
+      "xmltv_id": "TNT.ar",
+      "mitv_slug": "tnt"
     },
     {
       "id": "warner",
@@ -541,7 +599,8 @@
       "nombre": "Warner Channel",
       "categoria": "cine_series",
       "color": "#1d4ed8",
-      "xmltv_id": "WarnerChannel.ar"
+      "xmltv_id": "WarnerChannel.ar",
+      "mitv_slug": "warner-channel"
     },
     {
       "id": "universal",
@@ -549,7 +608,8 @@
       "nombre": "Universal TV",
       "categoria": "cine_series",
       "color": "#0f172a",
-      "xmltv_id": "UniversalTV.ar"
+      "xmltv_id": "UniversalTV.ar",
+      "mitv_slug": "universal-tv"
     },
     {
       "id": "space",
@@ -557,7 +617,8 @@
       "nombre": "Space",
       "categoria": "cine_series",
       "color": "#4338ca",
-      "xmltv_id": "Space.ar"
+      "xmltv_id": "Space.ar",
+      "mitv_slug": "space"
     },
     {
       "id": "discovery",
@@ -565,7 +626,8 @@
       "nombre": "Discovery",
       "categoria": "documentales",
       "color": "#0284c7",
-      "xmltv_id": "DiscoveryChannel.ar"
+      "xmltv_id": "DiscoveryChannel.ar",
+      "mitv_slug": "discovery-channel"
     },
     {
       "id": "natgeo",
@@ -573,7 +635,8 @@
       "nombre": "Nat Geo",
       "categoria": "documentales",
       "color": "#eab308",
-      "xmltv_id": "NationalGeographic.ar"
+      "xmltv_id": "NationalGeographic.ar",
+      "mitv_slug": "national-geographic"
     },
     {
       "id": "history",
@@ -581,7 +644,8 @@
       "nombre": "History",
       "categoria": "documentales",
       "color": "#b45309",
-      "xmltv_id": "History.ar"
+      "xmltv_id": "History.ar",
+      "mitv_slug": "history"
     },
     {
       "id": "elgourmet",
@@ -589,7 +653,8 @@
       "nombre": "elgourmet",
       "categoria": "documentales",
       "color": "#be123c",
-      "xmltv_id": "ElGourmet.ar"
+      "xmltv_id": "ElGourmet.ar",
+      "mitv_slug": "el-gourmet"
     }
   ]
 }
