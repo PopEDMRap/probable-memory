@@ -1,38 +1,2554 @@
 {
   "categoria": "documentales",
-  "actualizado": "2026-12-07 00:15 ART",
+  "actualizado": "2026-12-07 14:11 ART",
   "programacion": {
     "discovery": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
+      "lunes": [
+        {
+          "inicio": "00:18",
+          "fin": "01:15",
+          "duracion": 57,
+          "titulo": "Supervivencia al desnudo: Brasil : Romance en África",
+          "genero": "Documental",
+          "descripcion": "Dos participantes protagonizan el primer romance en la historia del desafío. También hay quienes sufren la nostalgia y quieren abandonar. Mientras algunos consiguen proteínas, el clima abrasador arruina las reservas de otros."
+        },
+        {
+          "inicio": "01:15",
+          "fin": "02:12",
+          "duracion": 57,
+          "titulo": "Supervivencia al desnudo: Brasil : Límites puestos a prueba",
+          "genero": "Documental",
+          "descripcion": "Continúan las deserciones. Mientras algunos permanecen solos, otros prefieren migrar en busca de más sobrevivientes. Las diferencias aparecen en algunas duplas, incluso en la pareja. Un participante llega al límite de su paciencia y quiere irse."
+        },
+        {
+          "inicio": "02:12",
+          "fin": "02:42",
+          "duracion": 30,
+          "titulo": "Todoterreno",
+          "genero": "Entretenimientos",
+          "descripcion": "Ian Johnson, amante de los vehículos todoterreno, hace un poco de todo, desde renovar un vehículo utilitario hasta construir un chasis tubular."
+        },
+        {
+          "inicio": "02:42",
+          "fin": "03:26",
+          "duracion": 44,
+          "titulo": "Mirada policial : Sin lugar para esconderse",
+          "genero": "Entretenimientos",
+          "descripcion": "En California, una discusión en un bar termina en una situación mortal con rehenes. En Nuevo México, un ladrón dispara contra un oficial antes de darse a la fuga. En Wisconsin, un sospechoso desaparece en un desierto helado tras volcar su auto."
+        },
+        {
+          "inicio": "03:26",
+          "fin": "04:10",
+          "duracion": 44,
+          "titulo": "Mirada policial : Cumplir el deber",
+          "genero": "Entretenimientos",
+          "descripcion": "En Florida, un ladrón prófugo atrae a los agentes y la unidad canina a una emboscada mortal. En Wisconsin, una parada de tráfico se convierte en una persecución. Un policía debe embestir de frente al sospechoso para sacarlo de la carretera."
+        },
+        {
+          "inicio": "04:10",
+          "fin": "04:53",
+          "duracion": 43,
+          "titulo": "Mirada policial : El cazador y los cazados",
+          "genero": "Entretenimientos",
+          "descripcion": "En Nuevo México, una madre desesperada se aferra a su auto cuando un ladrón lo roba con sus bebés adentro. En Arizona, justo antes del amanecer, un equipo SWAT debe localizar a un individuo visto dentro de una casa de empeños repleta de armas."
+        },
+        {
+          "inicio": "04:53",
+          "fin": "05:37",
+          "duracion": 44,
+          "titulo": "Mirada policial : Carrera contra el tiempo",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía irrumpe en un domicilio para salvar la vida de dos mujeres mientras su agresor, armado con un machete, lleva a los agentes a perseguirlo. En Wisconsin, una tormenta invernal provoca un choque múltiple de vehículos."
+        },
+        {
+          "inicio": "05:37",
+          "fin": "06:00",
+          "duracion": 23,
+          "titulo": "Todoterreno : Jeepster Commando",
+          "genero": "Entretenimientos",
+          "descripcion": "El proyecto Jeepster ha vuelto y Ian quiere centrarse en algunos de los componentes del sistema de transmisión. Saca un motor Ecoboost de 3.5 litros y una transmisión 6-R-80 de una Ford Expedition para el viejo Jeep."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:39",
+          "duracion": 39,
+          "titulo": "Operación Alaska : Al frente",
+          "genero": "Entretenimientos",
+          "descripcion": "La lluvia satura el área donde se encuentra ubicada la construcción de Derek. Además, cuando Tony regresa de su otro trabajo descubre un daño. El equipo enfrenta problemas en la construcción del lago Bulchitna."
+        },
+        {
+          "inicio": "06:39",
+          "fin": "07:17",
+          "duracion": 38,
+          "titulo": "Operación Alaska : El gran levantamiento",
+          "genero": "Entretenimientos",
+          "descripcion": "El equipo de Mike trabaja en las vigas y el techo de la cabaña. Dave y Hans deben actuar solos hasta que llegue la ayuda."
+        },
+        {
+          "inicio": "07:17",
+          "fin": "08:01",
+          "duracion": 44,
+          "titulo": "Naturaleza Indomable",
+          "genero": "Documental",
+          "descripcion": "Las fuerzas de la naturaleza causan destrucción."
+        },
+        {
+          "inicio": "08:01",
+          "fin": "08:45",
+          "duracion": 44,
+          "titulo": "Force of Nature",
+          "genero": "Entretenimientos",
+          "descripcion": "Imágenes meteorológicas virales de todo el mundo."
+        },
+        {
+          "inicio": "08:45",
+          "fin": "09:28",
+          "duracion": 43,
+          "titulo": "Supervivencia al desnudo : El ojo de la tormenta",
+          "genero": "Entretenimientos",
+          "descripcion": "Una joven rebelde y un sargento retirado son abandonados en la selva de Belice después del paso de un huracán catastrófico que pondrá en peligro su aventura."
+        },
+        {
+          "inicio": "09:28",
+          "fin": "10:13",
+          "duracion": 45,
+          "titulo": "Supervivencia al desnudo : Terror en Tanzania",
+          "genero": "Cine",
+          "descripcion": "EJ Snyder y Kellie Nightlinger ponen sus habilidades a prueba cuando tienen que sobrevivir en el Serengueti africano durante 21 días."
+        },
+        {
+          "inicio": "10:13",
+          "fin": "11:06",
+          "duracion": 53,
+          "titulo": "Joyas sobre ruedas: el reto : Italia",
+          "genero": "Entretenimientos",
+          "descripcion": "Mike espera traer un Lancia Delta Evoluzione de Italia, visitando al mayor evento Vespa del mundo, y fija su mirada en un superdeportivo de Ferrari."
+        },
+        {
+          "inicio": "11:06",
+          "fin": "11:57",
+          "duracion": 51,
+          "titulo": "Joyas sobre ruedas : Fiat 124",
+          "genero": "Entretenimientos",
+          "descripcion": "Mike encuentra un Fiat 124 Spider de 1972 que tiene todas sus partes originales, pero que necesita una mejora para poder ser conducido bien. Mike se pone a trabajar en el interior y Ant repara un diferencial con fugas y un soporte de rodamiento."
+        },
+        {
+          "inicio": "11:57",
+          "fin": "12:50",
+          "duracion": 53,
+          "titulo": "Joyas sobre ruedas",
+          "genero": "Entretenimientos",
+          "descripcion": "Mike Brewer y Ant Anstead trabajan juntos para dar una nueva vida a autos clásicos deteriorados con el fin de revenderlos. Con un presupuesto ajustado, el trabajo de Mike consiste en encontrar y comprar autos para que Ant los repare."
+        },
+        {
+          "inicio": "12:50",
+          "fin": "14:29",
+          "duracion": 99,
+          "titulo": "Supervivencia al desnudo : Tierra de depredadores",
+          "genero": "Entretenimientos",
+          "descripcion": "Una pareja debe sobrevivir durante 14 días en Zambia, donde habitan algunos de los animales salvajes más peligrosos de África. Rodeados de depredadores y con una manada de elefantes agresivos acechándolos, su supervivencia pende de un hilo."
+        },
+        {
+          "inicio": "14:29",
+          "fin": "15:21",
+          "duracion": 52,
+          "titulo": "Desolado con Ed Stafford : Venezuela",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed está varado en la selva tropical de Venezuela sin agua, alimento o una navaja y debe encontrar cómo sobrevivir por diez días."
+        },
+        {
+          "inicio": "15:21",
+          "fin": "16:14",
+          "duracion": 53,
+          "titulo": "Desolado con Ed Stafford : Tailandia",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed intenta sobrevivir solo en el norte de Tailandia. Él está varado sin nada."
+        },
+        {
+          "inicio": "16:14",
+          "fin": "17:05",
+          "duracion": 51,
+          "titulo": "Desolado con Ed Stafford : Ruanda",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed intenta sobrevivir en las zonas más salvajes de Ruanda durante diez días y sin contar con comida, agua, o tan siquiera un cuchillo."
+        },
+        {
+          "inicio": "17:05",
+          "fin": "18:44",
+          "duracion": 99,
+          "titulo": "Supervivencia al desnudo : Sobrevivir al camino hacia la recuperación",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras luchar contra sus propios demonios, dos supervivientes intentan sobrevivir 21 días en Sudáfrica, donde deben enfrentarse a cocodrilos devoradores de hombres, leones al acecho y serpientes venenosas."
+        },
+        {
+          "inicio": "18:44",
+          "fin": "19:36",
+          "duracion": 52,
+          "titulo": "Desolado con Ed Stafford : Borneo",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed Stafford se dirige a las selvas de Borneo. Los recursos escasean y la humedad impide que pueda hacer fuego. El clima le juega una mala pasada y desarrolla una dolorosa lesión."
+        },
+        {
+          "inicio": "19:36",
+          "fin": "20:29",
+          "duracion": 53,
+          "titulo": "Desolado con Ed Stafford : Romania",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed está varado en los montes Cárpatos; está completamente solo, sin nada, ni comida, ni agua, ni siquiera un cuchillo."
+        },
+        {
+          "inicio": "20:29",
+          "fin": "21:21",
+          "duracion": 52,
+          "titulo": "Desolado con Ed Stafford : Australia",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed está abandonado en la imperdonable costa de Australia Occidental; está completamente solo, sin nada, ni comida, ni agua, ni siquiera un cuchillo."
+        },
+        {
+          "inicio": "21:21",
+          "fin": "22:13",
+          "duracion": 52,
+          "titulo": "Desolado con Ed Stafford : Botsuana",
+          "genero": "Entretenimientos",
+          "descripcion": "Ed enfrenta los peligros de la Delta Okavango de Botsuana en el sur de África. Sin comida, ni agua, ni siquiera una navaja, él tiene que encontrar modo de sobrevivir y soportar las condiciones por diez días."
+        },
+        {
+          "inicio": "22:13",
+          "fin": "23:53",
+          "duracion": 100,
+          "titulo": "Vidas remotas: Intervención : Hazlo tú mismo en Carolina del Norte o muere en el intento",
+          "genero": "Entretenimientos",
+          "descripcion": "Expertos en supervivencia interactúan con personas que viven en entornos remotos para presentarles opciones entre recibir un rescate profesional o continuar con su estilo de vida actual."
+        },
+        {
+          "inicio": "23:53",
+          "fin": "01:33",
+          "duracion": 100,
+          "titulo": "Vidas remotas: Intervención : Intervención invernal en Alaska",
+          "genero": "Deportivo",
+          "descripcion": "Los Raney intervienen para ayudar a una familia de Alaska obligada a vivir en tiendas de campaña debido a una infestación de moho. Frente a osos, un manantial contaminado y un largo invierno, tienen una oportunidad para hacer habitable la granja."
+        }
+      ],
+      "martes": [
+        {
+          "inicio": "01:33",
+          "fin": "02:21",
+          "duracion": 48,
+          "titulo": "Mirada policial : Muéstrame tus manos",
+          "genero": "Entretenimientos",
+          "descripcion": "En Colorado, un conductor abre fuego y provoca una persecución. Además, en Ohio, un hombre inicia un tiroteo. También, en Florida, agentes buscan a un niño autista desaparecido."
+        },
+        {
+          "inicio": "02:21",
+          "fin": "03:05",
+          "duracion": 44,
+          "titulo": "Mirada policial : El cazador y los cazados",
+          "genero": "Entretenimientos",
+          "descripcion": "En Nuevo México, una madre desesperada se aferra a su auto cuando un ladrón lo roba con sus bebés adentro. En Arizona, justo antes del amanecer, un equipo SWAT debe localizar a un individuo visto dentro de una casa de empeños repleta de armas."
+        },
+        {
+          "inicio": "03:05",
+          "fin": "03:49",
+          "duracion": 44,
+          "titulo": "Mirada policial : Carrera contra el tiempo",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía irrumpe en un domicilio para salvar la vida de dos mujeres mientras su agresor, armado con un machete, lleva a los agentes a perseguirlo. En Wisconsin, una tormenta invernal provoca un choque múltiple de vehículos."
+        },
+        {
+          "inicio": "03:49",
+          "fin": "04:32",
+          "duracion": 43,
+          "titulo": "Mirada policial : Buscando problemas",
+          "genero": "Entretenimientos",
+          "descripcion": "En Vermont, un padre utiliza una excavadora para atacar a los policías e impedir que detengan a su hijo. En Wisconsin, un pastor policía se ve envuelto en una persecución a gran velocidad. En Indiana, un hombre buscado abre fuego contra la policía."
+        },
+        {
+          "inicio": "04:32",
+          "fin": "05:16",
+          "duracion": 44,
+          "titulo": "Mirada policial",
+          "genero": "Entretenimientos",
+          "descripcion": "El trabajo de los oficiales de policía es capturado por cámaras estratégicamente colocadas en sus cuerpos."
+        },
+        {
+          "inicio": "05:16",
+          "fin": "06:00",
+          "duracion": 44,
+          "titulo": "Mirada policial : Héroe canino",
+          "genero": "Entretenimientos",
+          "descripcion": "En Wisconsin, un perro policía salva la vida de unos policías al derribar a un fugitivo armado, pero recibe un disparo en la cabeza. En Connecticut, un policía es atacado durante un robo. En Oklahoma, un choque frontal conduce a una persecución."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:40",
+          "duracion": 40,
+          "titulo": "Operación Alaska : Cuesta abajo",
+          "genero": "Entretenimientos",
+          "descripcion": "A medida que los días se vuelven más cortos y fríos, los constructores se apresuran para terminar el trabajo. Chuck se queda sin un ayudante y Jim no sabe si terminará el techo antes de que comience el invierno."
+        },
+        {
+          "inicio": "06:40",
+          "fin": "07:17",
+          "duracion": 37,
+          "titulo": "Operación Alaska : Perdidos",
+          "genero": "Entretenimientos",
+          "descripcion": "Dave y Hans deben instalar una parhilera de 300 kilogramos en Shelter Island. El trabajo de Adam se frena porque desaparecieron dos piezas."
+        },
+        {
+          "inicio": "07:17",
+          "fin": "08:01",
+          "duracion": 44,
+          "titulo": "Naturaleza Indomable",
+          "genero": "Documental",
+          "descripcion": "Las fuerzas de la naturaleza causan destrucción."
+        },
+        {
+          "inicio": "08:01",
+          "fin": "08:45",
+          "duracion": 44,
+          "titulo": "Force of Nature",
+          "genero": "Entretenimientos",
+          "descripcion": "Imágenes meteorológicas virales de todo el mundo."
+        },
+        {
+          "inicio": "08:45",
+          "fin": "09:28",
+          "duracion": 43,
+          "titulo": "Supervivencia al desnudo : El mundo perdido",
+          "genero": "Entretenimientos",
+          "descripcion": "Dos fans, una madre soltera y un novicio optimista, son seleccionados para asumir un desafío especial de supervivencia de 14 días en la costa de Sudáfrica."
+        },
+        {
+          "inicio": "09:28",
+          "fin": "10:13",
+          "duracion": 45,
+          "titulo": "Mexicánicos: Estado de México",
+          "genero": "Entretenimientos",
+          "descripcion": "Effi Muñiz y su esposa Fernanda combinan pasión y trabajo. Aman las camionetas, las motos y la velocidad, y son los dueños de un taller en el Estado de México, donde resuelven las restauraciones más difíciles."
+        },
+        {
+          "inicio": "10:13",
+          "fin": "11:05",
+          "duracion": 52,
+          "titulo": "Mexicánicos: Estado de México",
+          "genero": "Entretenimientos",
+          "descripcion": "Effi Muñiz y su esposa Fernanda combinan pasión y trabajo. Aman las camionetas, las motos y la velocidad, y son los dueños de un taller en el Estado de México, donde resuelven las restauraciones más difíciles."
+        },
+        {
+          "inicio": "11:05",
+          "fin": "11:56",
+          "duracion": 51,
+          "titulo": "Mexicánicos: Estado de México",
+          "genero": "Entretenimientos",
+          "descripcion": "Effi Muñiz y su esposa Fernanda combinan pasión y trabajo. Aman las camionetas, las motos y la velocidad, y son los dueños de un taller en el Estado de México, donde resuelven las restauraciones más difíciles."
+        },
+        {
+          "inicio": "11:56",
+          "fin": "12:47",
+          "duracion": 51,
+          "titulo": "Supervivencia al desnudo : Alasqueña cocinada",
+          "genero": "Documental",
+          "descripcion": "Tras ser picada por una araña mortal, Gwen intenta tener su revancha en la selva mexicana, a más de 50 grados de temperatura."
+        },
+        {
+          "inicio": "12:47",
+          "fin": "13:38",
+          "duracion": 51,
+          "titulo": "Supervivencia al desnudo : El enojo de los espíritus",
+          "genero": "Entretenimientos",
+          "descripcion": "Los concursantes se adentran en una selva colombiana embrujada, poblada por jaguares mortíferos, trescientas especies distintas de serpientes e insectos que atormentarán su estadía en la jungla."
+        },
+        {
+          "inicio": "13:38",
+          "fin": "15:18",
+          "duracion": 100,
+          "titulo": "Supervivencia al desnudo : Acechados en la sabana",
+          "genero": "Entretenimientos",
+          "descripcion": "Wes y Jesse deben enfrentar peligrosas avispas, serpientes venenosas y abejas agresivas en la sabana brasileña. En busca de algo de miel, Jesse ataca un panal de abejas, pero la colonia contraataca."
+        },
+        {
+          "inicio": "15:18",
+          "fin": "16:09",
+          "duracion": 51,
+          "titulo": "Supervivencia al desnudo : El pato hambriento",
+          "genero": "Entretenimientos",
+          "descripcion": "Entre los cenotes mexicanos, dos participantes enfrentan serpientes venenosas, jaguares y chiquitas sedientas de sangre."
+        },
+        {
+          "inicio": "16:09",
+          "fin": "17:01",
+          "duracion": 52,
+          "titulo": "Supervivencia al desnudo : Que no piquen los bichos",
+          "genero": "Entretenimientos",
+          "descripcion": "Los participantes intentan evitar un temible río, pero se sumergen en el sistema de cuevas de la selva colombiana. Los peligros de la jungla incluyen serpientes venenosas, pirañas e insectos mortales."
+        },
+        {
+          "inicio": "17:01",
+          "fin": "17:53",
+          "duracion": 52,
+          "titulo": "Supervivencia al desnudo : Es más duro de lo que parece",
+          "genero": "Entretenimientos",
+          "descripcion": "Un fotógrafo y un ingeniero llegan a Limpopo, Sudáfrica. Pero después de diez días sin comida, comienzan a cuestionar su capacidad de llegar hasta el final."
+        },
+        {
+          "inicio": "17:53",
+          "fin": "18:46",
+          "duracion": 53,
+          "titulo": "Supervivencia al desnudo : Encuentro cercano con hipopótamos",
+          "genero": "Entretenimientos",
+          "descripcion": "Un boxeador profesional y un policía retirado intentan sobrevivir 21 días en África, donde enfrentan la amenaza de una manada de hipopótamos agresivos."
+        },
+        {
+          "inicio": "18:46",
+          "fin": "20:25",
+          "duracion": 99,
+          "titulo": "Supervivencia al desnudo : Esto va a ser un desastre",
+          "genero": "Entretenimientos",
+          "descripcion": "Desde Yucatán, en México, hasta el delta del Okavango, en Botsuana, vuelven Ernie y Mandy, los favoritos del público, esta vez para una aventura de 21 días. Equipados con nuevas herramientas y habilidades mejoradas, ¿podrán sobrevivir?"
+        },
+        {
+          "inicio": "20:25",
+          "fin": "21:17",
+          "duracion": 52,
+          "titulo": "Wheeler dealers France : Mercedes 250 SE",
+          "genero": "Entretenimientos",
+          "descripcion": "Versión francesa del programa británico Wheeler Dealers. El objetivo: adquirir coches de segunda mano a bajo precio, restaurarlos y revenderlos, obteniendo, a ser posible, un beneficio."
+        },
+        {
+          "inicio": "21:17",
+          "fin": "22:09",
+          "duracion": 52,
+          "titulo": "Mexicánicos : Renault Kwid; Cadillac 52 Ambulance",
+          "genero": "Entretenimientos",
+          "descripcion": "Día a día en un taller de Guadalajara en donde todos usan su talento para crear vehículos con formas imposibles. Martín Vaca es un soñador que materializa cada una de sus locas invenciones y las de sus clientes."
+        },
+        {
+          "inicio": "22:09",
+          "fin": "23:00",
+          "duracion": 51,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Día a día en un taller de Guadalajara en donde todos usan su talento para crear vehículos con formas imposibles. Martín Vaca es un soñador que materializa cada una de sus locas invenciones y las de sus clientes."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:51",
+          "duracion": 51,
+          "titulo": "Guz Khan: Autos customizados : Alerta de spoiler",
+          "genero": "Entretenimientos",
+          "descripcion": "Un joven lleva su Honda S2000 al límite añadiéndole detalles de fibra de carbono y un kit de carrocería cuestionable, y busca inspiración conociendo a propietarios de coches extravagantes."
+        },
+        {
+          "inicio": "23:51",
+          "fin": "00:43",
+          "duracion": 52,
+          "titulo": "Joyas sobre ruedas: Por el mundo : República Checa: Skoda 110R",
+          "genero": "Entretenimientos",
+          "descripcion": "Mike y Elvis van a República Checa en su intento de renovar el Skoda 110R, el ícono local, con un toque de rally. Pero tras aceptar el proyecto abandonado de otra persona, pronto descubren que es un trabajo más grande y costoso de lo que pensaban."
+        }
+      ],
+      "miercoles": [
+        {
+          "inicio": "00:43",
+          "fin": "01:34",
+          "duracion": 51,
+          "titulo": "Supervivencia al desnudo : La cueva de las serpientes",
+          "genero": "Entretenimientos",
+          "descripcion": "Un veterano militar con un miedo paralizante a las serpientes y un ganadero canadiense intentan sobrevivir 21 días en la implacable jungla filipina. Un visitante misterioso los atormenta todas las noches."
+        },
+        {
+          "inicio": "01:34",
+          "fin": "02:22",
+          "duracion": 48,
+          "titulo": "Mirada policial : Desaparición letal",
+          "genero": "Entretenimientos",
+          "descripcion": "Persecución de un sospechoso de asesinato en Oregón. Robo de arte en Arizona. Ladrón de autos ataca a un comprador de un supermercado en Wisconsin."
+        },
+        {
+          "inicio": "02:22",
+          "fin": "03:05",
+          "duracion": 43,
+          "titulo": "Mirada policial : Explosión en un banco",
+          "genero": "Entretenimientos",
+          "descripcion": "Explosión de un edificio en Ohio. Ladrón de autos saca a una madre de su vehículo y se va con sus hijos en la parte trasera. Robo con una máquina para quitar nieve en Wisconsin."
+        },
+        {
+          "inicio": "03:05",
+          "fin": "03:49",
+          "duracion": 44,
+          "titulo": "Mirada policial : El gran estafador",
+          "genero": "Entretenimientos",
+          "descripcion": "En Arkansas, un camión robado y cargado con explosivos provoca un accidente. En Nuevo México, un fugitivo escapa y es visto por última vez en un hospital. Persecución a gran escala en Washington de un vehículo robado."
+        },
+        {
+          "inicio": "03:49",
+          "fin": "04:33",
+          "duracion": 44,
+          "titulo": "Mirada policial : Muéstrame tus manos",
+          "genero": "Entretenimientos",
+          "descripcion": "En Colorado, un conductor abre fuego y provoca una persecución. Además, en Ohio, un hombre inicia un tiroteo. También, en Florida, agentes buscan a un niño autista desaparecido."
+        },
+        {
+          "inicio": "04:33",
+          "fin": "05:16",
+          "duracion": 43,
+          "titulo": "Mirada policial : Hasta que los neumáticos se caigan",
+          "genero": "Entretenimientos",
+          "descripcion": "En Oklahoma, la policía persigue a un presunto traficante de drogas en una autopista. Por su parte, en Michigan, un oficial es atacado por un hombre enmascarado. Además, en Misuri, una operación encubierta falla cuando el sospechoso huye."
+        },
+        {
+          "inicio": "05:16",
+          "fin": "06:00",
+          "duracion": 44,
+          "titulo": "Mirada policial : Falsa alarma",
+          "genero": "Entretenimientos",
+          "descripcion": "En Nuevo México, un recluso que finge un ataque cardíaco y ataca a un guardia de la prisión; el sospechoso escapa en la camioneta, llevándose a dos reos más. En Nebraska, una familia que disfruta del 4 de julio es atacada con fuegos artificiales."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:44",
+          "duracion": 44,
+          "titulo": "Operación Alaska : Los últimos esfuerzos",
+          "genero": "Entretenimientos",
+          "descripcion": "Los constructores tratan de terminar la elaboración de las cabañas, tanto en tierra como sobre el agua. Sin embargo, el proyecto se detiene porque se han quedado sin pintura y clavos."
+        },
+        {
+          "inicio": "06:44",
+          "fin": "07:26",
+          "duracion": 42,
+          "titulo": "Operación Alaska : La naturaleza de Alaska",
+          "genero": "Documental",
+          "descripcion": "Llega un momento crucial para Dave, Hans y Steve. La familia de Adam termina de construir la cabaña. Mike emprende una carrera contra la nieve para terminar."
+        },
+        {
+          "inicio": "07:26",
+          "fin": "08:56",
+          "duracion": 90,
+          "titulo": "Supervivencia al desnudo: Náufragos : Abandonen el barco",
+          "genero": "Entretenimientos",
+          "descripcion": "Mientras se disparan bengalas de emergencia sobre sus cabezas, 12 participantes son evacuados y se lanzan a las aguas del mar de Filipinas. La picadura de una medusa afecta a un superviviente e impacta su desafío."
+        },
+        {
+          "inicio": "08:56",
+          "fin": "10:26",
+          "duracion": 90,
+          "titulo": "Naked and Afraid: Shipwrecked : Sin afectos en la Costa Perdida",
+          "genero": "Entretenimientos",
+          "descripcion": "Saltan chispas en varios campamentos. El refugio de Patrick es consumido por el fuego y desata una discusión. Darrin choca con sus compañeros por las prioridades de supervivencia. Dani y Jamie enfrentan problemas de salud, Adam prueba una estrategia."
+        },
+        {
+          "inicio": "10:26",
+          "fin": "12:00",
+          "duracion": 94,
+          "titulo": "Naked and Afraid: Shipwrecked : La Isla de las serpientes contraataca",
+          "genero": "Entretenimientos",
+          "descripcion": "Darrin lidera la construcción de una tubería de agua y Patrick confronta a sus compañeros. Adam se enfrenta a una víbora, Dani consigue alimento y el fuego de Jarrell se sale de control. La situación empeora cuando un superviviente debe ser evacuado."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:40",
+          "duracion": 100,
+          "titulo": "Naked and Afraid: Shipwrecked : Advertencia de tifón",
+          "genero": "Deportivo",
+          "descripcion": "Herida por las críticas de Patrick, Allison fabrica una red de pesca improvisada. Una tormenta tropical azota los campamentos y obliga a Mandy y Adam a abandonar su refugio. Mientras avanzan por la selva, dos equipos logran conseguir alimento."
+        },
+        {
+          "inicio": "13:40",
+          "fin": "15:19",
+          "duracion": 99,
+          "titulo": "Supervivencia al desnudo: Náufragos : Señales de humo y combate contra incendios",
+          "genero": "Entretenimientos",
+          "descripcion": "Al divisar humo en una costa lejana, un equipo busca otro campamento. La travesía por la selva lleva a Mandy al límite. Los estilos opuestos de supervivencia de Dani y Jarrell provocan una fuerte pelea."
+        }
+      ],
       "jueves": [],
       "viernes": [],
       "sabado": [],
       "domingo": []
     },
     "natgeo": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
+      "lunes": [
+        {
+          "inicio": "00:45",
+          "fin": "01:46",
+          "duracion": 61,
+          "titulo": "Alerta aeropuerto: Sao Paulo : No hay dos sin tres",
+          "genero": "Entretenimientos",
+          "descripcion": "El equipo de inteligencia de la Policía Federal ha detectado a dos pasajeros que podrían estar viajando con drogas, pero gracias a la labor de los oficiales, logran interceptar a cuatro sospechosos."
+        },
+        {
+          "inicio": "01:46",
+          "fin": "02:46",
+          "duracion": 60,
+          "titulo": "Alerta Aeropuerto: Madrid : Mal humor sin escalas",
+          "genero": "Entretenimientos",
+          "descripcion": "Un hombre que dice estar en camino a una reunión mayor es separado para una revisión por la división de estupefacientes. Todo indica que se tratará de una mera formalidad, pero las apariencias engañan y se descubren desafortunadas sorpresas."
+        },
+        {
+          "inicio": "02:46",
+          "fin": "03:30",
+          "duracion": 44,
+          "titulo": "Mayday: Catástrofes aéreas : Once segundos mortales",
+          "genero": "Entretenimientos",
+          "descripcion": "El vuelo 676 de China Airlines se estrella en una zona residencial después de entrar en pérdida durante 11 segundos cuando ninguno de los pilotos controla el avión."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:14",
+          "duracion": 44,
+          "titulo": "Secreto en los océanos : Pearl Harbor",
+          "genero": "Entretenimientos",
+          "descripcion": "El ataque a Pearl Harbor tomó por sorpresa a la flota estadounidense. El drenaje de las islas de Hawái muestra que la batalla comenzó mucho antes y tuvo un alcance mucho más amplio."
+        },
+        {
+          "inicio": "04:14",
+          "fin": "04:58",
+          "duracion": 44,
+          "titulo": "Solo contra el mundo: Amazonas : Selva venenosa",
+          "genero": "Entretenimientos",
+          "descripcion": "Hazen Audel lucha a través de la selva tropical en un épico desafío de supervivencia."
+        },
+        {
+          "inicio": "04:58",
+          "fin": "05:42",
+          "duracion": 44,
+          "titulo": "Alerta Aeropuerto: Madrid : Escápate si puedes",
+          "genero": "Entretenimientos",
+          "descripcion": "Un pasajero proveniente de Brasil despierta las sospechas de la policía al intentar evadir los controles de seguridad y los agentes deben encontrarlo antes de que haga conexión para revisar los contenidos de su maleta."
+        },
+        {
+          "inicio": "05:42",
+          "fin": "06:27",
+          "duracion": 45,
+          "titulo": "Alerta Aeropuerto: Madrid : Amigos son los amigos",
+          "genero": "Entretenimientos",
+          "descripcion": "La división de estupefacientes perfila a tres jóvenes que llegan desde Paraguay para visitar familia, pero su relato no les parece creíble."
+        },
+        {
+          "inicio": "06:27",
+          "fin": "07:00",
+          "duracion": 33,
+          "titulo": "Hacia lo desconocido : Cazado en el Ártico",
+          "genero": "Documental",
+          "descripcion": "Sarah McNair Landry y su hermano, Eric, cuentan la historia de su travesía en kite-ski por el paso del Noroeste en invierno, donde terminaron convirtiéndose en las presas de los osos polares."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:56",
+          "duracion": 56,
+          "titulo": "Ciudades encontradas con Albert Lin : Reino de guerreros",
+          "genero": "Entretenimientos",
+          "descripcion": "Albert Lin viaja a los desiertos de Sudán en busca de un reino olvidado."
+        },
+        {
+          "inicio": "07:56",
+          "fin": "08:51",
+          "duracion": 55,
+          "titulo": "Tesoros perdidos de Egipto : Nefertiti misteriosa",
+          "genero": "Entretenimientos",
+          "descripcion": "Los arqueólogos descubren hallazgos sorprendentes durante su búsqueda de la reina Nefertiti de Egipto."
+        },
+        {
+          "inicio": "08:51",
+          "fin": "09:54",
+          "duracion": 63,
+          "titulo": "Secreto en los océanos : Secretos nazis",
+          "genero": "Entretenimientos",
+          "descripcion": "Los secretos ocultos de los nazis son revelados cuando los océanos que los esconden son drenados con animación de CGI."
+        },
+        {
+          "inicio": "09:54",
+          "fin": "10:54",
+          "duracion": 60,
+          "titulo": "Ciudades encontradas con Albert Lin : La cuna de los Mayas",
+          "genero": "Entretenimientos",
+          "descripcion": "Albert Lin se adentra en la selva mexicana para encontrar una ciudad maya perdida."
+        },
+        {
+          "inicio": "10:54",
+          "fin": "11:55",
+          "duracion": 61,
+          "titulo": "Mayday: Catástrofes aéreas : Una tormenta perfecta",
+          "genero": "Entretenimientos",
+          "descripcion": "El 8 de febrero de 1988, el vuelo 108 de Nürnberger Flugdienst se desintegró en el aire."
+        },
+        {
+          "inicio": "11:55",
+          "fin": "12:56",
+          "duracion": 61,
+          "titulo": "Alerta Aeropuerto: Madrid : El delito en el cuerpo",
+          "genero": "Entretenimientos",
+          "descripcion": "Un pasajero pretende burlar a los policías de Antinarcóticos con un inusual método para esconder droga, aunque será otra la sorpresa que se lleven los agentes. El grupo de Extranjería debe encontrar a cuatro pasajeros que portan documentación falsa."
+        },
+        {
+          "inicio": "12:56",
+          "fin": "13:55",
+          "duracion": 59,
+          "titulo": "Gordon Ramsay: Sabores extremos : Luisiana",
+          "genero": "Documental",
+          "descripcion": "El chef Ramsay viaja a Luisiana para aprender los secretos de la gastronomía cajún. Allí conoce a Eric Cook, un chef que lo envía al pantano para buscar ingredientes."
+        },
+        {
+          "inicio": "13:55",
+          "fin": "14:55",
+          "duracion": 60,
+          "titulo": "Salvajemente famosos el desafío : Tatiana Maslany en las montañas Laramie",
+          "genero": "Entretenimientos",
+          "descripcion": "Bear le enseña a Tatiana Maslany, estrella de \"She-Hulk\" y \"Orphan Black"
+        },
+        {
+          "inicio": "14:55",
+          "fin": "15:57",
+          "duracion": 62,
+          "titulo": "Solo contra el mundo : Boda tribal",
+          "genero": "Entretenimientos",
+          "descripcion": "Hazen viaja a Papúa Nueva Guinea para conocer a la tribu Mirr y presenciar un ritual que llevan a cabo."
+        },
+        {
+          "inicio": "15:57",
+          "fin": "16:57",
+          "duracion": 60,
+          "titulo": "Mayday: Catástrofes aéreas : Decisión fatal",
+          "genero": "Entretenimientos",
+          "descripcion": "Una turbohélice del vuelo 710 de Air Illinois se estrella afectado por el mal tiempo, y los investigadores finalmente descubren una suposición fatal y una decisión mortal."
+        },
+        {
+          "inicio": "16:57",
+          "fin": "17:57",
+          "duracion": 60,
+          "titulo": "Secreto en los océanos : Apocalipsis y huracanes",
+          "genero": "Entretenimientos",
+          "descripcion": "Cómo los huracanes dieron forma al pasado de Estados Unidos y cómo podrían afectar su futuro. Desde los primeros intentos de colonización hasta cientos de vagones sumergidos del metro de Nueva York."
+        },
+        {
+          "inicio": "17:57",
+          "fin": "18:59",
+          "duracion": 62,
+          "titulo": "Ciudades encontradas con Albert Lin : Tribu de bárbaros",
+          "genero": "Entretenimientos",
+          "descripcion": "En la remota Escocia, Albert Lin utiliza la tecnología para dar caza a la base de poder de los pictos, una tribu de bárbaros que luchó contra el Imperio Romano."
+        },
+        {
+          "inicio": "18:59",
+          "fin": "19:59",
+          "duracion": 60,
+          "titulo": "Tesoros perdidos de Egipto : Los reyes sol de las pirámides",
+          "genero": "Entretenimientos",
+          "descripcion": "Los arqueólogos buscan pistas sobre la misteriosa dinastía de faraones llamados Reyes Sol, quienes gobernaron 1000 años antes de Tutankamón."
+        },
+        {
+          "inicio": "19:59",
+          "fin": "21:00",
+          "duracion": 61,
+          "titulo": "Alerta Aeropuerto: Roma : El regalo prometido",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía antidrogas investiga a una pasajera que viaja con una cantidad excesiva de pijamas. Además, la Unidad Investigativa de Fronteras se alarma ante la llegada de una supuesta pareja de turistas. Los agentes investigan a cinco mujeres moldavas."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "22:04",
+          "duracion": 64,
+          "titulo": "Contrabandistas con Mariana Van Zeller : Proxenetas",
+          "genero": "Entretenimientos",
+          "descripcion": "Mariana intenta comprender el negocio del sexo ilegal en los Estados Unidos."
+        },
+        {
+          "inicio": "22:04",
+          "fin": "23:05",
+          "duracion": 61,
+          "titulo": "Alerta Aeropuerto: Lima : Drogas y dominó",
+          "genero": "Entretenimientos",
+          "descripcion": "En el Aeropuerto Jorge Chávez, las oficiales enfrentan los más osados intentos de tráfico de drogas, desde equipajes con doble fondo hasta cocaína camuflada en empaques de alimentos."
+        },
+        {
+          "inicio": "23:05",
+          "fin": "00:05",
+          "duracion": 60,
+          "titulo": "Traficantes",
+          "genero": "Entretenimientos",
+          "descripcion": "CBP y HSI rastrean 25 000 pastillas de éxtasis con destino a Filadelfia procedentes de Alemania."
+        }
+      ],
+      "martes": [
+        {
+          "inicio": "00:05",
+          "fin": "01:07",
+          "duracion": 62,
+          "titulo": "Gordon Ramsay: Sabores extremos : Guyana",
+          "genero": "Documental",
+          "descripcion": "El chef Ramsay viaja a la selva de Guyana en busca de las raíces de la cocina guyanesa."
+        },
+        {
+          "inicio": "01:07",
+          "fin": "02:07",
+          "duracion": 60,
+          "titulo": "Salvajemente famosos : Brie Larson en el archipiélago de las Perlas",
+          "genero": "Entretenimientos",
+          "descripcion": "La actriz Brie Larson y Bear Grylls emprenden una aventura en la selva por una isla remota en el Golfo de Panamá."
+        },
+        {
+          "inicio": "02:07",
+          "fin": "02:51",
+          "duracion": 44,
+          "titulo": "Mayday: Catástrofes aéreas : Volar para sobrevivir",
+          "genero": "Entretenimientos",
+          "descripcion": "Con la cabina en llamas, los pilotos del vuelo 458 de Pilgrim Airlines se desesperan por aterrizar. Entre el humo, el calor extremo y la nula visibilidad logran aterrizar en un embalse helado en Rhode Island."
+        },
+        {
+          "inicio": "02:51",
+          "fin": "03:35",
+          "duracion": 44,
+          "titulo": "Secreto en los océanos : Muertes en Pompeya",
+          "genero": "Entretenimientos",
+          "descripcion": "Los nuevos hallazgos arqueológicos en Pompeya y Herculano revelan las identidades y los momentos finales de aquellos que quedaron atrapados durante la erupción de un volcán hace 2000 años."
+        },
+        {
+          "inicio": "03:35",
+          "fin": "04:19",
+          "duracion": 44,
+          "titulo": "Solo contra el mundo: Amazonas : Llanuras mortales",
+          "genero": "Entretenimientos",
+          "descripcion": "En la segunda etapa de su desafío, Hazen se enfrenta a una enorme anaconda, a venenosas serpientes de cascabel y a un traicionero río; todo ello mientras intenta escapar de las inminentes inundaciones."
+        },
+        {
+          "inicio": "04:19",
+          "fin": "05:03",
+          "duracion": 44,
+          "titulo": "Alerta Aeropuerto: Madrid : Extraña pareja",
+          "genero": "Entretenimientos",
+          "descripcion": "Un hombre y una mujer provenientes de Colombia harán una reveladora confesión a los oficiales, mientras dos pasajeros arribados de Dubái intentan esquivar los controles policiales."
+        },
+        {
+          "inicio": "05:03",
+          "fin": "05:48",
+          "duracion": 45,
+          "titulo": "Alerta Aeropuerto: Madrid : Reincidentes",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía nacional detecta a pasajeros sospechosos y debe revisarlos hasta confirmar o descartar sus dudas. El grupo de Extranjería investiga la verdadera identidad de una pasajera que dice ser colombiana."
+        },
+        {
+          "inicio": "05:48",
+          "fin": "06:33",
+          "duracion": 45,
+          "titulo": "Traficantes : Hierba va, hierba viene",
+          "genero": "Entretenimientos",
+          "descripcion": "La patrulla fronteriza persigue a sospechoso que huye del arresto. Se detiene la salida de marihuana de Estados Unidos."
+        },
+        {
+          "inicio": "06:33",
+          "fin": "07:00",
+          "duracion": 27,
+          "titulo": "Hacia lo desconocido : Aguas mortales",
+          "genero": "Entretenimientos",
+          "descripcion": "Las leyendas del kayak Ben Stookesberry y Chris Korbuic acumulan cientos de primeros descensos en los rápidos más peligrosos del mundo. Pero el río Lukuga, en el Congo, les ha dejado una huella particular."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "08:00",
+          "duracion": 60,
+          "titulo": "Ciudades encontradas con Albert Lin : La cuna de los Mayas",
+          "genero": "Entretenimientos",
+          "descripcion": "Albert Lin se adentra en la selva mexicana para encontrar una ciudad maya perdida."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:55",
+          "duracion": 55,
+          "titulo": "Tesoros perdidos de Egipto : Acertijos de la Esfinge",
+          "genero": "Entretenimientos",
+          "descripcion": "Los arqueólogos buscan pistas para desentrañar los misterios de la Gran Esfinge."
+        },
+        {
+          "inicio": "08:55",
+          "fin": "09:52",
+          "duracion": 57,
+          "titulo": "Secreto en los océanos : Golfo de México",
+          "genero": "Entretenimientos",
+          "descripcion": "Los secretos más peligrosos del golfo de México salen a la luz."
+        },
+        {
+          "inicio": "09:52",
+          "fin": "10:52",
+          "duracion": 60,
+          "titulo": "Ciudades perdidas con Albert Lin : La fortaleza de los templarios",
+          "genero": "Entretenimientos",
+          "descripcion": "Un viaje hasta Acre, la ciudad situada en Israel, para emprender la búsqueda de la fortuna perdida de los misteriosos Caballeros Templarios."
+        },
+        {
+          "inicio": "10:52",
+          "fin": "11:52",
+          "duracion": 60,
+          "titulo": "Mayday: Catástrofes aéreas : Aterrizaje de emergencia",
+          "genero": "Entretenimientos",
+          "descripcion": "El 18 de junio de 2007, el tren de aterrizaje del vuelo 2300 de Eagle Airways no se extiende durante la aproximación a Wellington. Los pilotos desvían el avión y realizan un aterrizaje de panza en Blenheim, salvando a las 17 personas a bordo."
+        },
+        {
+          "inicio": "11:52",
+          "fin": "12:55",
+          "duracion": 63,
+          "titulo": "Alerta aeropuerto: Sao Paulo : Billetera mata galán",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía investiga los verdaderos motivos del viaje de tres pasajeras que pretenden volar a África, y el equipo de migraciones se enfrenta al desafío de descubrir la identidad de un pasajero que deambula temeroso por el aeropuerto."
+        },
+        {
+          "inicio": "12:55",
+          "fin": "13:55",
+          "duracion": 60,
+          "titulo": "Gordon Ramsay: Sabores extremos : Aventura costera de Croacia",
+          "genero": "Entretenimientos",
+          "descripcion": "El chef Ramsay explora la península virgen de Istria, Croacia, en busca de ingredientes. Él prueba el buceo libre de oxígeno para recolectar los moluscos locales, arriesga su orgullo pescando sepias raras y persigue cabras por queso."
+        },
+        {
+          "inicio": "13:55",
+          "fin": "14:56",
+          "duracion": 61,
+          "titulo": "Salvajemente famosos : Brie Larson en el archipiélago de las Perlas",
+          "genero": "Entretenimientos",
+          "descripcion": "La actriz Brie Larson y Bear Grylls emprenden una aventura en la selva por una isla remota en el Golfo de Panamá."
+        },
+        {
+          "inicio": "14:56",
+          "fin": "15:57",
+          "duracion": 61,
+          "titulo": "Solo contra el mundo : Maestros del fuego",
+          "genero": "Entretenimientos",
+          "descripcion": "Hazen viaja a Surinam para encontrarse con la tribu Saramacca en las profundidades de la cuenca del Amazonas."
+        },
+        {
+          "inicio": "15:57",
+          "fin": "16:57",
+          "duracion": 60,
+          "titulo": "Mayday: Catástrofes aéreas : Vuelo de prueba",
+          "genero": "Entretenimientos",
+          "descripcion": "Después de que una turbohélice se estrellara en Carolina del Norte, los investigadores realizan un arriesgado vuelo de prueba para descubrir un problema de seguridad que afecta a toda la industria."
+        },
+        {
+          "inicio": "16:57",
+          "fin": "17:57",
+          "duracion": 60,
+          "titulo": "Secreto en los océanos : La batalla por el Cisne Negro",
+          "genero": "Noticiero",
+          "descripcion": "El tesoro más grande jamás encontrado bajo el agua es noticia en todo el mundo, pero pronto, la atención se centra en quién es realmente el dueño."
+        },
+        {
+          "inicio": "17:57",
+          "fin": "18:57",
+          "duracion": 60,
+          "titulo": "Ciudades encontradas con Albert Lin : El misterio de Canaán",
+          "genero": "Entretenimientos",
+          "descripcion": "El explorador Albert Lin busca en Israel la ciudad perdida de los Cananeos, una misteriosa civilización que sobrevivió a una era bíblica: el apocalipsis climático. La expedición le lleva a bucear para tratar de encontrar el tesoro de un barco."
+        },
+        {
+          "inicio": "18:57",
+          "fin": "19:59",
+          "duracion": 62,
+          "titulo": "Tesoros perdidos de Egipto : La leyenda de Cleopatra",
+          "genero": "Entretenimientos",
+          "descripcion": "Los arqueólogos investigan a la última reina legendaria de Egipto, Cleopatra."
+        },
+        {
+          "inicio": "19:59",
+          "fin": "21:00",
+          "duracion": 61,
+          "titulo": "Alerta Aeropuerto: Roma : Santos y pecadores",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía antidrogas intenta descubrir qué esconde un pasajero en sus zapatos. Las vacaciones de tres supuestos amigos se ven amenazadas. Los agentes antidrogas investigan a una pasajera que no hace más que rezar."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:55",
+          "duracion": 55,
+          "titulo": "Identidades desconocidas : El viajero",
+          "genero": "Serie / Ficción",
+          "descripcion": "Después de agotar todas las pistas, el forense Scott McCord recurre al Proyecto DNA Doe para intentar identificar a una de las víctimas del asesino en serie Larry Eyler."
+        },
+        {
+          "inicio": "21:55",
+          "fin": "22:56",
+          "duracion": 61,
+          "titulo": "Tesoros perdidos de Egipto : Los últimos faraones",
+          "genero": "Entretenimientos",
+          "descripcion": "Los arqueólogos exploran los últimos días de los faraones y revelan cómo las luchas por el poder influyeron en el destino de una de las civilizaciones más grandes del mundo. El equipo visita yacimientos arqueológicos y descubre artefactos."
+        },
+        {
+          "inicio": "22:56",
+          "fin": "23:57",
+          "duracion": 61,
+          "titulo": "Tesoros perdidos de la Biblia : Secretos de la Torre de Babel",
+          "genero": "Documental",
+          "descripcion": "Nuevas evidencias en Irak que arrojan luz sobre las influencias históricas de la historia de la Torre de Babel de la Biblia."
+        },
+        {
+          "inicio": "23:57",
+          "fin": "00:58",
+          "duracion": 61,
+          "titulo": "Gordon Ramsay: Sabores extremos : Aventura costera de Croacia",
+          "genero": "Entretenimientos",
+          "descripcion": "El chef Ramsay explora la península virgen de Istria, Croacia, en busca de ingredientes. Él prueba el buceo libre de oxígeno para recolectar los moluscos locales, arriesga su orgullo pescando sepias raras y persigue cabras por queso."
+        }
+      ],
+      "miercoles": [
+        {
+          "inicio": "00:58",
+          "fin": "01:59",
+          "duracion": 61,
+          "titulo": "Salvajemente famosos : Joel McHale en los cañones de Arizona",
+          "genero": "Entretenimientos",
+          "descripcion": "El actor Joel McHale y Bear Grylls se embarcan en una aventura por el desierto de Arizona. La pareja deberá escalar, atravesar cañones, alimentarse de lo que haya disponible y poner en práctica técnicas de supervivencia."
+        },
+        {
+          "inicio": "01:59",
+          "fin": "02:44",
+          "duracion": 45,
+          "titulo": "Mayday: Catástrofes aéreas : Ascenso fallido",
+          "genero": "Entretenimientos",
+          "descripcion": "El vuelo 9446 de Colgan Air se estrella cerca del Cabo Cod, los investigadores deben determinar qué fue lo que hizo caer en menos de tres minutos a un avión de línea regional ampliamente utilizado."
+        },
+        {
+          "inicio": "02:44",
+          "fin": "03:28",
+          "duracion": 44,
+          "titulo": "Secreto en los océanos : Dunkerque de Alemania",
+          "genero": "Documental",
+          "descripcion": "Un nuevo descubrimiento en el mar Báltico revela la historia de un tesoro perdido."
+        },
+        {
+          "inicio": "03:28",
+          "fin": "04:12",
+          "duracion": 44,
+          "titulo": "Solo contra el mundo: Amazonas : Cumbres peligrosas",
+          "genero": "Entretenimientos",
+          "descripcion": "El aventurero Hazen Audel se enfrenta a escarpadas cascadas y a la serpiente más peligrosa del mundo en la fase final de su desafío extremo en la Amazonía."
+        },
+        {
+          "inicio": "04:12",
+          "fin": "04:56",
+          "duracion": 44,
+          "titulo": "Alerta Aeropuerto: Madrid : El delito en el cuerpo",
+          "genero": "Entretenimientos",
+          "descripcion": "Un pasajero pretende burlar a los policías de Antinarcóticos con un inusual método para esconder droga, aunque será otra la sorpresa que se lleven los agentes. El grupo de Extranjería debe encontrar a cuatro pasajeros que portan documentación falsa."
+        },
+        {
+          "inicio": "04:56",
+          "fin": "05:40",
+          "duracion": 44,
+          "titulo": "Alerta Aeropuerto: Madrid : Corte y confesión",
+          "genero": "Entretenimientos",
+          "descripcion": "Un pasajero que lleva una abultada mochila de alta montaña y dos ciudadanos nigerianos llaman la atención de los agentes de estupefacientes; y un joven es investigado cuando los oficiales sospechan de su verdadera identidad."
+        },
+        {
+          "inicio": "05:40",
+          "fin": "06:24",
+          "duracion": 44,
+          "titulo": "Traficantes : Drogas dentro de la máquina",
+          "genero": "Deportivo",
+          "descripcion": "Una agencia de seguridad vigila los camiones de transporte en El Paso y descubre escondites abarrotados y ruinosos en Nuevo México. La operación conduce a la detención de contrabandistas."
+        },
+        {
+          "inicio": "06:24",
+          "fin": "07:00",
+          "duracion": 36,
+          "titulo": "Hacia lo desconocido : Luchar o morir",
+          "genero": "Entretenimientos",
+          "descripcion": "Gerd Serrasolses reflexiona sobre una misión en kayak en la que estuvo a punto de ahogarse y explica cómo ha influido en su forma de afrontar los riesgos como padre primerizo."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:56",
+          "duracion": 56,
+          "titulo": "Ciudades perdidas con Albert Lin : La fortaleza de los templarios",
+          "genero": "Entretenimientos",
+          "descripcion": "Un viaje hasta Acre, la ciudad situada en Israel, para emprender la búsqueda de la fortuna perdida de los misteriosos Caballeros Templarios."
+        },
+        {
+          "inicio": "07:56",
+          "fin": "08:51",
+          "duracion": 55,
+          "titulo": "Tesoros perdidos de Egipto : En busca de Cleopatra",
+          "genero": "Entretenimientos",
+          "descripcion": "El avance de los egiptólogos en la búsqueda de Cleopatra: descubren secretos de su hogar real."
+        },
+        {
+          "inicio": "08:51",
+          "fin": "09:49",
+          "duracion": 58,
+          "titulo": "Secreto en los océanos : Los misterios del Mediterráneo",
+          "genero": "Entretenimientos",
+          "descripcion": "Los secretos de las civilizaciones antiguas perdidas salen a la luz cuando se drena el Mediterráneo."
+        },
+        {
+          "inicio": "09:49",
+          "fin": "10:49",
+          "duracion": 60,
+          "titulo": "Ciudades perdidas con Albert Lin : El Dorado: ciudad del oro",
+          "genero": "Entretenimientos",
+          "descripcion": "Albert Lin viaja a Colombia para descubrir la verdad de la legendaria ciudad de El Dorado."
+        },
+        {
+          "inicio": "10:49",
+          "fin": "11:50",
+          "duracion": 61,
+          "titulo": "Mayday: Catástrofes aéreas : Peligro sobre Pakistán",
+          "genero": "Entretenimientos",
+          "descripcion": "El 28 de julio de 2010, el vuelo 202 de Airblue se estrelló en las colinas de Margalla mientras intentaba aterrizar en el Aeropuerto Internacional Benazir Bhutto en malas condiciones climáticas, muriendo las 152 personas a bordo."
+        },
+        {
+          "inicio": "11:50",
+          "fin": "12:51",
+          "duracion": 61,
+          "titulo": "Alerta aeropuerto: Sao Paulo : Santos estupefacientes",
+          "genero": "Entretenimientos",
+          "descripcion": "La policía revisa las pertenencias de una mujer de comportamiento singular, mientras lidian con sus problemas de salud. En la zona de registro de maletas, los agentes deben frenar la huida de un joven que viajaba a África."
+        },
+        {
+          "inicio": "12:51",
+          "fin": "13:52",
+          "duracion": 61,
+          "titulo": "Gordon Ramsay: Sabores extremos : Islandia increíble",
+          "genero": "Documental",
+          "descripcion": "Gordon visita la costa oeste de Islandia para descubrir ingredientes y técnicas de cocina que utilizan el paisaje volcánico nativo de la tierra del fuego y el hielo."
+        },
+        {
+          "inicio": "13:52",
+          "fin": "14:56",
+          "duracion": 64,
+          "titulo": "Salvajemente famosos : Joel McHale en los cañones de Arizona",
+          "genero": "Entretenimientos",
+          "descripcion": "El actor Joel McHale y Bear Grylls se embarcan en una aventura por el desierto de Arizona. La pareja deberá escalar, atravesar cañones, alimentarse de lo que haya disponible y poner en práctica técnicas de supervivencia."
+        }
+      ],
       "jueves": [],
       "viernes": [],
       "sabado": [],
       "domingo": []
     },
     "history": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
+      "lunes": [
+        {
+          "inicio": "00:26",
+          "fin": "00:50",
+          "duracion": 24,
+          "titulo": "El precio de la historia : Compras Caras",
+          "genero": "Documental",
+          "descripcion": "Una moneda Panama Pacific de oro de $70,000 de 1915. Una hidromochila cohete. Una obra de arte rara de la sensación del grafiti Keith Haring. Un exclusivo Mustang GT Hertz Penske."
+        },
+        {
+          "inicio": "00:50",
+          "fin": "01:23",
+          "duracion": 33,
+          "titulo": "El precio de la historia : Historia y fama",
+          "genero": "Documental",
+          "descripcion": "El rapero Flavor Flav lleva a la tienda una estatua de O.J. Simpson muy cara. Una carta autografiada por Winston Churchill. Un trofeo que fue entregado a P.K. Wrigley, quien fuera propietario de los Chicago Cubs. Un automóvil Mercury de 1951."
+        },
+        {
+          "inicio": "01:23",
+          "fin": "02:18",
+          "duracion": 55,
+          "titulo": "Lo mejor de El precio de la historia : Negocio de otro planeta",
+          "genero": "Documental",
+          "descripcion": "Rick se emociona al recibir increíbles artículos del programa espacial: una bandera autografiada del Apolo 16 y un asiento de inodoro del transbordador espacial."
+        },
+        {
+          "inicio": "02:18",
+          "fin": "03:05",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Reliquias de la Segunda Guerra Mundial",
+          "genero": "Documental",
+          "descripcion": "Rick, Corey, Chum y El Viejo intentan hacer grandes negocios por algunos de los objetos más increíbles relacionados con la Segunda Guerra Mundial."
+        },
+        {
+          "inicio": "03:05",
+          "fin": "04:33",
+          "duracion": 88,
+          "titulo": "El precio de la historia en la carretera : Tampa paga bien",
+          "genero": "Documental",
+          "descripcion": "Rick, Corey y Chum se lanzan a la carretera en busca de tesoros en Tampa, Florida. Al mando de un equipo de expertos, los chicos barren con todo en el Estado del Sol."
+        },
+        {
+          "inicio": "04:33",
+          "fin": "06:00",
+          "duracion": 87,
+          "titulo": "El precio de la historia en la carretera : Fortunas en Fort Worth",
+          "genero": "Documental",
+          "descripcion": "Rick, Corey y Chum montan y se adentran en el corazón de Texas. En Fort Worth, el trío desentierra un tesoro que incluye una rara guitarra Gretsch White Penguin, un revólver Smith & Wesson y un cómic de Wonder Man firmado por Stan Lee."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:47",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Dinero musical",
+          "genero": "Documental",
+          "descripcion": "Rick se da el lujo de conocer a Billy Gibbons, el líder de la icónica banda de rock ZZ Top. Además, las guitarras y recuerdos de rockeros legendarios."
+        },
+        {
+          "inicio": "06:47",
+          "fin": "07:34",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Subasta presidencial",
+          "genero": "Documental",
+          "descripcion": "Una foto autografiada de Lincoln. Una posible copia de la Declaración de la Independencia de los Estados Unidos. Una caja de puros de John F. Kennedy."
+        },
+        {
+          "inicio": "07:34",
+          "fin": "08:00",
+          "duracion": 26,
+          "titulo": "El precio de la historia : El viejo Ronald",
+          "genero": "Documental",
+          "descripcion": "Rick consulta a un experto en sorpresas para evaluar un inflador de globos de Ronald McDonald; un antiguo tintero; una lanza; retratos de Edward Curtis."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:30",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "08:30",
+          "fin": "09:00",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:53",
+          "duracion": 53,
+          "titulo": "La evidencia está entre nosotros",
+          "genero": "Entretenimientos",
+          "descripcion": "Tony Harris investiga videos, fotos y grabaciones de audio en la que afirman que se registraron bestias gigantes, ovnis, mutantes de las profundidades y otros fenómenos."
+        },
+        {
+          "inicio": "10:53",
+          "fin": "11:46",
+          "duracion": 53,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Documental",
+          "descripcion": "Laurence Fishburne investiga misterios históricos como el hundimiento del Titanic o el asesinato de Lincoln."
+        },
+        {
+          "inicio": "11:46",
+          "fin": "12:39",
+          "duracion": 53,
+          "titulo": "Inexplicable, con William Shatner : Misterios sin resolver de la tierra",
+          "genero": "Documental",
+          "descripcion": "Fenómenos naturales extraordinarios desafían la sabiduría convencional. ¿Puede la ciencia explicar todos los misterios de la Tierra?"
+        },
+        {
+          "inicio": "12:39",
+          "fin": "13:33",
+          "duracion": 54,
+          "titulo": "Misterios inexplorados con Danny Trejo",
+          "genero": "Entretenimientos",
+          "descripcion": "Algunos descubrimientos traen consigo consecuencias: un oro que arruina vidas, un naufragio maldito en el fondo del mar y una caja fuerte oculta relacionada con un famoso ladrón demuestran que el pasado puede ser tan peligroso como tentador."
+        },
+        {
+          "inicio": "13:33",
+          "fin": "14:35",
+          "duracion": 62,
+          "titulo": "Destrucción decodificada",
+          "genero": "Entretenimientos",
+          "descripcion": "Los tornados son violentas columnas de aire en rotación que pueden arrasar edificios. Su imprevisibilidad los hace aún más destructivos. Un vistazo a cómo se forman los tornados y si es posible detenerlos."
+        },
+        {
+          "inicio": "14:35",
+          "fin": "15:29",
+          "duracion": 54,
+          "titulo": "Proyecto imposible : Construir lo imposible",
+          "genero": "Entretenimientos",
+          "descripcion": "Se analiza la nueva generación de proyectos épicos de ingeniería, proyectos que parecían imposibles hace unos años, pero que, con avances en ingeniería y tecnología, hoy son posibles."
+        },
+        {
+          "inicio": "15:29",
+          "fin": "16:23",
+          "duracion": 54,
+          "titulo": "History's Greatest Machines With Dolph Lundgren",
+          "genero": "Documental",
+          "descripcion": "Dolph lleva a cualquiera tras las líneas enemigas para revelar las máquinas que se esconden tras las operaciones más audaces de la historia."
+        },
+        {
+          "inicio": "16:23",
+          "fin": "17:17",
+          "duracion": 54,
+          "titulo": "Historias Arriesgadas Con Henry Winkler",
+          "genero": "Infantil",
+          "descripcion": "Descubriendo los trabajos más peligrosos del pasado, desde fabricantes de sombreros envenenados con mercurio hasta niños arrastrándose por chimeneas y proyeccionistas huyendo de llamas ardientes."
+        },
+        {
+          "inicio": "17:17",
+          "fin": "18:11",
+          "duracion": 54,
+          "titulo": "Grandes misterios de la historia",
+          "genero": "Documental",
+          "descripcion": "El capo de la mafia Sam Giancana es asesinado a tiros. Este mafioso tenía muchos enemigos, tanto dentro de la mafia como en la CIA. ¿Fue su muerte un crimen pasional? ¿El resultado de deudas? ¿O parte de un supuesto encubrimiento gubernamental?"
+        },
+        {
+          "inicio": "18:11",
+          "fin": "19:05",
+          "duracion": 54,
+          "titulo": "Misterios inexplorados con Danny Trejo",
+          "genero": "Entretenimientos",
+          "descripcion": "Algunos hallazgos desafían toda explicación: vómito fosilizado de la era jurásica, una masa viscosa de las alcantarillas con pulso e incluso un juguete perdido hace mucho tiempo que se encontró dentro del pulmón de un hombre."
+        },
+        {
+          "inicio": "19:05",
+          "fin": "20:00",
+          "duracion": 55,
+          "titulo": "Lo mejor de El precio de la historia : Solo para Rick",
+          "genero": "Cine",
+          "descripcion": "Un cliente llega a la casa de empeño con una serie de accesorios pertenecientes a las películas de James Bond. Desde dispositivos de descifrado de códigos, hasta armas secretas de la vida real."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "20:56",
+          "duracion": 56,
+          "titulo": "Lo mejor de El precio de la historia : Historia literaria",
+          "genero": "Documental",
+          "descripcion": "La pandilla recibe algunos libros raros y valiosos que los llevan a dar un paseo por la historia literaria."
+        },
+        {
+          "inicio": "20:56",
+          "fin": "21:52",
+          "duracion": 56,
+          "titulo": "Lo mejor de El precio de la historia : Doble cuento doble trato",
+          "genero": "Documental",
+          "descripcion": "Rick descubre si la fuerza está con él, cuando un vendedor llega con un guion original de Star Wars, firmado por George Lucas. Y más tarde, Corey podría estar dejando Las Vegas cuando hace una compra impulsiva de su libro favorito."
+        },
+        {
+          "inicio": "21:52",
+          "fin": "22:48",
+          "duracion": 56,
+          "titulo": "Lo mejor de El precio de la historia : Empeños del lejano oeste",
+          "genero": "Documental",
+          "descripcion": "Un hombre entra con una Colt.45 que, según él, fue utilizada para matar a Jesse James. Un juego de herramientas antiguo para jugadores profesionales de azar. Una tarjeta de presentación del infame pistolero John Wesley Hardin."
+        },
+        {
+          "inicio": "22:48",
+          "fin": "23:35",
+          "duracion": 47,
+          "titulo": "El precio de la historia : Simplemente empeñalo",
+          "genero": "Documental",
+          "descripcion": "Rick prueba un auto deportivo Bricklin SV-1. Chum recibe una oferta enorme por una ballena de juguete. Además, junto a Corey intentan mantenerse a flote con una balsa Nike de edición limitada."
+        },
+        {
+          "inicio": "23:35",
+          "fin": "00:25",
+          "duracion": 50,
+          "titulo": "El precio de la historia : El auto de Grease",
+          "genero": "Cine",
+          "descripcion": "Rick y Corey visitan San Diego para dar una vuelta en el automóvil clásico de la película \"Grease\". Chum prueba un juego que una vez ganó el boxeador Jack Dempsey."
+        }
+      ],
+      "martes": [
+        {
+          "inicio": "00:25",
+          "fin": "01:21",
+          "duracion": 56,
+          "titulo": "Misterios inexplorados con Danny Trejo : Tesoros ocultos",
+          "genero": "Entretenimientos",
+          "descripcion": "Se exploran algunos de los tesoros más valiosos de la humanidad encontrados de las formas más improbables."
+        },
+        {
+          "inicio": "01:21",
+          "fin": "02:17",
+          "duracion": 56,
+          "titulo": "Misterios inexplorados con Danny Trejo : Descubrimientos sagrados",
+          "genero": "Entretenimientos",
+          "descripcion": "Desde antiguos textos religiosos enterrados en Egipto hasta reliquias culturales encontradas en el mar, o incluso una torre de calaveras escondida bajo tierra, estos artefactos perdidos cambian lo que se sabe sobre ciertas creencias sagradas."
+        },
+        {
+          "inicio": "02:17",
+          "fin": "03:02",
+          "duracion": 45,
+          "titulo": "Misterios inexplorados con Danny Trejo : Secretos militares",
+          "genero": "Entretenimientos",
+          "descripcion": "Desde programas clandestinos de armas nucleares hasta un búnker secreto de la Guerra Fría escondido en las montañas, o incluso tecnología de la Segunda Guerra Mundial en el fondo del mar."
+        },
+        {
+          "inicio": "03:02",
+          "fin": "03:46",
+          "duracion": 44,
+          "titulo": "MonsterQuest : Cops v. Cryptids",
+          "genero": "Entretenimientos",
+          "descripcion": "Agentes de fuerzas del orden que se enfrentan a monstruos."
+        },
+        {
+          "inicio": "03:46",
+          "fin": "04:31",
+          "duracion": 45,
+          "titulo": "MonsterQuest : Cazados",
+          "genero": "Entretenimientos",
+          "descripcion": "Relatos inquietantes de personas que aseguran haber sido perseguidas por críptidos. Desde un hombre perro en Ohio, hasta un enigmático wendigo en Wisconsin. Depredadores que acechan a humanos en bosques y caminos rurales."
+        },
+        {
+          "inicio": "04:31",
+          "fin": "05:16",
+          "duracion": 45,
+          "titulo": "MonsterQuest : Grave Mistakes",
+          "genero": "Entretenimientos",
+          "descripcion": "Encuentros aterradores con fenómenos paranormales que no ocurrieron por casualidad, sino que comenzaron con un grave error que convirtió la curiosidad en una pesadilla."
+        },
+        {
+          "inicio": "05:16",
+          "fin": "06:00",
+          "duracion": 44,
+          "titulo": "MonsterQuest : Trespassers Beware",
+          "genero": "Entretenimientos",
+          "descripcion": "Estas son las escalofriantes experiencias de personas que se adentraron en el terreno de lo inexplicable y pagaron por ello."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:47",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Subasta presidencial",
+          "genero": "Documental",
+          "descripcion": "Una foto autografiada de Lincoln. Una posible copia de la Declaración de la Independencia de los Estados Unidos. Una caja de puros de John F. Kennedy."
+        },
+        {
+          "inicio": "06:47",
+          "fin": "07:34",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Negocio de gangsters",
+          "genero": "Documental",
+          "descripcion": "Rick, Corey y Chum examinan objetos relevantes que pertenecieron a criminales célebres."
+        },
+        {
+          "inicio": "07:34",
+          "fin": "08:00",
+          "duracion": 26,
+          "titulo": "El precio de la historia : Súper trato",
+          "genero": "Documental",
+          "descripcion": "La autobiografía de P.T. Barnum; un Dodge Charger de 1966 con un motor Hemi; una espada de la Guardia Imperial de Napoleón."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:30",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "08:30",
+          "fin": "09:00",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:54",
+          "duracion": 54,
+          "titulo": "La evidencia está entre nosotros",
+          "genero": "Entretenimientos",
+          "descripcion": "Tony Harris investiga videos, fotos y grabaciones de audio en la que afirman que se registraron bestias gigantes, ovnis, mutantes de las profundidades y otros fenómenos."
+        },
+        {
+          "inicio": "10:54",
+          "fin": "11:47",
+          "duracion": 53,
+          "titulo": "Grandes misterios de la historia",
+          "genero": "Documental",
+          "descripcion": "Escondida en el desierto de Nevada, una base militar ultrasecreta sigue siendo uno de los lugares más restringidos de Estados Unidos."
+        },
+        {
+          "inicio": "11:47",
+          "fin": "12:42",
+          "duracion": 55,
+          "titulo": "Inexplicable, con William Shatner : Rituales sagrados",
+          "genero": "Documental",
+          "descripcion": "A lo largo de la historia de la humanidad, muchas culturas han utilizado rituales sagrados para expresar sus creencias espirituales y hay muchos rituales que se cree que desbloquean poderes sobrenaturales."
+        },
+        {
+          "inicio": "12:42",
+          "fin": "13:36",
+          "duracion": 54,
+          "titulo": "Misterios inexplorados con Danny Trejo : Maravillas monstruosas",
+          "genero": "Entretenimientos",
+          "descripcion": "Los monstruos que se imaginaba que acechaban bajo la cama durante la infancia no son nada en comparación con los verdaderos. Desde dinosaurios hasta bestias míticas que han dejado huellas reales bajo tierra."
+        },
+        {
+          "inicio": "13:36",
+          "fin": "14:04",
+          "duracion": 28,
+          "titulo": "Crónicas de prisión : La torre de Londres",
+          "genero": "Entretenimientos",
+          "descripcion": "Situada en el corazón de Londres, la reputación de la Torre de Londres por sus torturas y decapitaciones alimenta pesadillas. Construida originalmente como fortaleza por Guillermo el Conquistador en 1078, se convierte en prisión en 1101."
+        },
+        {
+          "inicio": "14:04",
+          "fin": "14:31",
+          "duracion": 27,
+          "titulo": "Crónicas de prisión : El gulag soviético",
+          "genero": "Entretenimientos",
+          "descripcion": "En los primeros cuarenta años de funcionamiento, el sistema soviético del Gulag encarcela al menos a 18 millones de personas y mata a más de un millón y medio. Tres relatos de la lucha por la supervivencia."
+        },
+        {
+          "inicio": "14:31",
+          "fin": "15:27",
+          "duracion": 56,
+          "titulo": "Grandes escapes con Morgan Freeman : Alcatraz",
+          "genero": "Documental",
+          "descripcion": "Cuatro hombres escapan de Alcatraz, una de las cárceles más famosas en la historia de EE. UU., pero lo que les pasó al dejar la isla permanece en misterio, a pesar del informe oficial."
+        },
+        {
+          "inicio": "15:27",
+          "fin": "16:22",
+          "duracion": 55,
+          "titulo": "Maravillas sagradas con Dennis Quaid : Armas legendarias",
+          "genero": "Documental",
+          "descripcion": "Desde espadas legendarias de reyes antiguos, hasta un arsenal divino para aniquilar monstruos. La historia está llena de historias de icónicas armas sagradas."
+        },
+        {
+          "inicio": "16:22",
+          "fin": "17:15",
+          "duracion": 53,
+          "titulo": "Inexplicable: misterios del universo con William Shatner : Terrícolas alienígenas",
+          "genero": "Entretenimientos",
+          "descripcion": "Mientras la humanidad hace planes para viajar más allá de la Luna a nuevos mundos, es necesario evaluar cómo se preparan los humanos para convertirse en extraterrestres. Se analiza cómo sobrevivirá la humanidad a este viaje a lo desconocido."
+        },
+        {
+          "inicio": "17:15",
+          "fin": "18:10",
+          "duracion": 55,
+          "titulo": "Grandes misterios de la historia : El Arca de la Alianza",
+          "genero": "Documental",
+          "descripcion": "Una reliquia religiosa de la Biblia ha estado desaparecida por más de 2000 años, mientras unos creen que el Arca de la Alianza fue destruida, muchos otros piensan que sigue perdida."
+        },
+        {
+          "inicio": "18:10",
+          "fin": "19:06",
+          "duracion": 56,
+          "titulo": "Inexplicable: Más allá de la evidencia",
+          "genero": "Entretenimientos",
+          "descripcion": "Explora los misterios más fascinantes, extraños e inexplicables del mundo."
+        },
+        {
+          "inicio": "19:06",
+          "fin": "20:01",
+          "duracion": 55,
+          "titulo": "La evidencia está entre nosotros",
+          "genero": "Entretenimientos",
+          "descripcion": "Tony Harris investiga videos, fotos y grabaciones de audio en la que afirman que se registraron bestias gigantes, ovnis, mutantes de las profundidades y otros fenómenos."
+        },
+        {
+          "inicio": "20:01",
+          "fin": "20:55",
+          "duracion": 54,
+          "titulo": "La evidencia está entre nosotros : Gusano en el cielo, restos esqueléticos misteriosos y sonidos misteriosos de tesalónica",
+          "genero": "Entretenimientos",
+          "descripcion": "Un extraño objeto con forma de gusano aparece en el cielo en un video de un televidente. Los presuntos restos de un enorme esqueleto a 825 metros bajo la superficie del Mediterráneo. Un edificio que parece encogerse al acercarse."
+        },
+        {
+          "inicio": "20:55",
+          "fin": "21:51",
+          "duracion": 56,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Entretenimientos",
+          "descripcion": "Investigadores recorren el mundo en busca de evidencias para determinar si la vida en la Tierra comenzó en el espacio y si la raza humana en la antigüedad recibió ayuda extraterrestre para avanzar en materia tecnológica."
+        },
+        {
+          "inicio": "21:51",
+          "fin": "22:50",
+          "duracion": 59,
+          "titulo": "Alienígenas ancestrales : Top diez de islas misteriosas",
+          "genero": "Entretenimientos",
+          "descripcion": "Una lista con las 10 islas más misteriosas en el mundo. Estos lugares increíbles podrían contener pruebas de visitas extraterrestres."
+        },
+        {
+          "inicio": "22:50",
+          "fin": "00:42",
+          "duracion": 112,
+          "titulo": "Alienígenas ancestrales : Regreso a Marte",
+          "genero": "Entretenimientos",
+          "descripcion": "Se analiza la posibilidad de que se produzcan encuentros con alienígenas en el futuro, cuando los humanos hayan establecido colonias en otros planetas."
+        }
+      ],
+      "miercoles": [
+        {
+          "inicio": "00:42",
+          "fin": "01:38",
+          "duracion": 56,
+          "titulo": "Inexplicable, con William Shatner : Reliquias sagradas",
+          "genero": "Entretenimientos",
+          "descripcion": "Reliquias sagradas, como dientes y lanzas, tienen fama de otorgar poderes místicos. ¿Pueden objetos aparentemente ordinarios realizar milagros?"
+        },
+        {
+          "inicio": "01:38",
+          "fin": "02:23",
+          "duracion": 45,
+          "titulo": "Inexplicable, con William Shatner : Estructuras extraordinarias",
+          "genero": "Entretenimientos",
+          "descripcion": "Por todo el mundo hay construcciones antiguas cuya arquitectura escapa a cualquier explicación posible. De hecho, con la tecnología actual sería casi inviable reproducirlas."
+        },
+        {
+          "inicio": "02:23",
+          "fin": "03:08",
+          "duracion": 45,
+          "titulo": "Inexplicable, con William Shatner : Maldiciones desatadas",
+          "genero": "Entretenimientos",
+          "descripcion": "Mucha gente tiene miedo de adentrarse en un lugar o tocar un objeto que, se dice, está maldito. Pero, ¿son meras leyendas, los hechizos existen o la verdad se difumina entre ambas afirmaciones?"
+        },
+        {
+          "inicio": "03:08",
+          "fin": "03:52",
+          "duracion": 44,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne : Roswell",
+          "genero": "Documental",
+          "descripcion": "Una franja de escombros de 200 yardas cayó cerca de Roswell, Nuevo México. Algunos creen que se trataba de una nave extraterrestre, otros que se trataba de un experimento secreto del gobierno."
+        },
+        {
+          "inicio": "03:52",
+          "fin": "04:35",
+          "duracion": 43,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Documental",
+          "descripcion": "Laurence Fishburne investiga misterios históricos como el hundimiento del Titanic o el asesinato de Lincoln."
+        },
+        {
+          "inicio": "04:35",
+          "fin": "05:17",
+          "duracion": 42,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne : La masacre de San Valentín",
+          "genero": "Documental",
+          "descripcion": "La Masacre del Día de San Valentín, un acontecimiento impactante en la historia de Chicago, ocurrió el 14 de febrero de 1929. Es un misterio sin resolver."
+        },
+        {
+          "inicio": "05:17",
+          "fin": "06:00",
+          "duracion": 43,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne : ¿Qué es el Yeti?",
+          "genero": "Documental",
+          "descripcion": "Se han registrado avistamientos del Yeti, una criatura mitológica y legendaria, durante miles de años en todo el Himalaya y las regiones circundantes: una criatura de más de dos metros de altura, cubierta de un desgreñado pelaje gris."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:47",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Negocio de gangsters",
+          "genero": "Documental",
+          "descripcion": "Rick, Corey y Chum examinan objetos relevantes que pertenecieron a criminales célebres."
+        },
+        {
+          "inicio": "06:47",
+          "fin": "07:34",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia : Vacaciones de empeño",
+          "genero": "Documental",
+          "descripcion": "Rick y el equipo atrapan a Chum organizando un amigo secreto a escondidas. Además, las aventuras de Rick en un trineo."
+        },
+        {
+          "inicio": "07:34",
+          "fin": "08:00",
+          "duracion": 26,
+          "titulo": "El precio de la historia : Historia y fama",
+          "genero": "Documental",
+          "descripcion": "El rapero Flavor Flav lleva a la tienda una estatua de O.J. Simpson muy cara. Una carta autografiada por Winston Churchill. Un trofeo que fue entregado a P.K. Wrigley, quien fuera propietario de los Chicago Cubs. Un automóvil Mercury de 1951."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:30",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "08:30",
+          "fin": "09:00",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "Programa pagado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que muestra diversos productos para la venta."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:56",
+          "duracion": 56,
+          "titulo": "La evidencia está entre nosotros",
+          "genero": "Entretenimientos",
+          "descripcion": "Tony Harris investiga videos, fotos y grabaciones de audio en la que afirman que se registraron bestias gigantes, ovnis, mutantes de las profundidades y otros fenómenos."
+        },
+        {
+          "inicio": "10:56",
+          "fin": "11:51",
+          "duracion": 55,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Documental",
+          "descripcion": "Laurence Fishburne investiga misterios históricos como el hundimiento del Titanic o el asesinato de Lincoln."
+        },
+        {
+          "inicio": "11:51",
+          "fin": "12:47",
+          "duracion": 56,
+          "titulo": "Inexplicable, con William Shatner : La edad dorada de los piratas",
+          "genero": "Cine",
+          "descripcion": "Durante la era dorada de la piratería, miles de bucaneros aterrorizaron los mares y se convirtieron en leyendas, sus hazañas dieron lugar a historias de personajes extraordinarios, robos multimillonarios y tesoros enterrados."
+        },
+        {
+          "inicio": "12:47",
+          "fin": "13:37",
+          "duracion": 50,
+          "titulo": "Misterios inexplorados con Danny Trejo",
+          "genero": "Entretenimientos",
+          "descripcion": "Danny Trejo explora los descubrimientos más importantes del mundo y las inesperadas maneras en que se encontraron."
+        },
+        {
+          "inicio": "13:37",
+          "fin": "14:30",
+          "duracion": 53,
+          "titulo": "Ciudades ocultas : Apocalipsis maya",
+          "genero": "Entretenimientos",
+          "descripcion": "Don Wildman explora las profundidades de las ruinas antiguas mientras busca pistas que indiquen el verdadero destino del imperio maya."
+        }
+      ],
       "jueves": [],
       "viernes": [],
       "sabado": [],
       "domingo": []
     },
     "elgourmet": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
+      "lunes": [
+        {
+          "inicio": "00:00",
+          "fin": "00:30",
+          "duracion": 30,
+          "titulo": "Maestros del sushi",
+          "genero": "Documental",
+          "descripcion": "Iwao viaja a Japón y conoce a un grupo de maestras de sushi. En Buenos Aires, enseña a armar un kit para hacer sushi en casa y descubre un \"kaiten sushi\". Al final, presenta a un maestro que fusiona el sushi con la cocina española."
+        },
+        {
+          "inicio": "00:30",
+          "fin": "01:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Langostinos y tomates; Pamplona",
+          "genero": "Serie / Ficción",
+          "descripcion": "En este episodio, Juli prepara unos exquisitos langostinos y tomates a la plancha. Por su parte, Feli sorprende con una pamplona con boniato y gremolata."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "Los imperdibles. Buenos Aires",
+          "genero": "Entretenimientos",
+          "descripcion": "Una tortilla rellena imperdible. Además, una paella perfeccionada durante 50 años y, por último, una milanesa tan gigante como sabrosa."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Margarita Bernal en Cartagena : Época café",
+          "genero": "Cine",
+          "descripcion": "La cocinera colombiana Margarita Bernal visita la histórica ciudad de Cartagena para mostrar sus sitios gastronómicos favoritos. Invita a visitar restaurantes exclusivos, cafeterías, bares típicos y a probar la cocina callejera."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "02:30",
+          "duracion": 30,
+          "titulo": "Dulces típicos navideños",
+          "genero": "Entretenimientos",
+          "descripcion": "Los dulces navideños españoles, como turrones y polvorones, son famosos en las mesas festivas de toda América Latina."
+        },
+        {
+          "inicio": "02:30",
+          "fin": "03:00",
+          "duracion": 30,
+          "titulo": "Productos artesanos: Argentina : Miel Fe y Esperanza; Molino Mayal",
+          "genero": "Documental",
+          "descripcion": "Todos los detalles sobre la elaboración de dos delicias presentes en todas las cocinas del continente, miel y harina orgánica. Marta produce la mejor miel de la provincia. Y Manuela, en su molino, produce la mejor harina orgánica."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "03:30",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi Colombo trae la solución para comer rico, aunque se tenga poco tiempo. Recetas infalibles, en pocos minutos: masitas de avellana, pasta express, brochette de cerdo y croquetas de zanahoria y garbanzos."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:00",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición: Córdoba : La Europea",
+          "genero": "Entretenimientos",
+          "descripcion": "Se conoce la confitería La Europea, en la ciudad de Cosquín. Un negocio que está próximo a cumplir 110 años y cuyos dueños son unos auténticos guardianes de sus recetas."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "04:30",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Langostinos y tomates; Pamplona",
+          "genero": "Serie / Ficción",
+          "descripcion": "En este episodio, Juli prepara unos exquisitos langostinos y tomates a la plancha. Por su parte, Feli sorprende con una pamplona con boniato y gremolata."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "05:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Margarita Bernal en Cartagena : Época café",
+          "genero": "Cine",
+          "descripcion": "La cocinera colombiana Margarita Bernal visita la histórica ciudad de Cartagena para mostrar sus sitios gastronómicos favoritos. Invita a visitar restaurantes exclusivos, cafeterías, bares típicos y a probar la cocina callejera."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross",
+          "genero": "Entretenimientos",
+          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "La panadería dulce de Juan Manuel : Danesa con frutas; Alfajor milhojas",
+          "genero": "Serie / Ficción",
+          "descripcion": "Juan Manuel Herrera comparte desde los clásicos de la panadería dulce hasta las delicias más sofisticadas del mundo. En este episodio: danesas con frutas y un imperdible alfajor milhojas."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "10:00",
+          "duracion": 240,
+          "titulo": "Fiesta en casa. Al aire libre : Raviolis de calabacín y gambas con aceite de tomillo",
+          "genero": "Serie / Ficción",
+          "descripcion": "Carmen López del Hierro elabora dos recetas: raviolis de calabacín y gambas con aceite de tomillo, y trenza de hojaldre de verduras de temporada."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:30",
+          "duracion": 30,
+          "titulo": "Productos artesanos: Argentina : Miel Fe y Esperanza; Molino Mayal",
+          "genero": "Documental",
+          "descripcion": "Todos los detalles sobre la elaboración de dos delicias presentes en todas las cocinas del continente, miel y harina orgánica. Marta produce la mejor miel de la provincia. Y Manuela, en su molino, produce la mejor harina orgánica."
+        },
+        {
+          "inicio": "10:30",
+          "fin": "11:00",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición: Córdoba : La Europea",
+          "genero": "Entretenimientos",
+          "descripcion": "Se conoce la confitería La Europea, en la ciudad de Cosquín. Un negocio que está próximo a cumplir 110 años y cuyos dueños son unos auténticos guardianes de sus recetas."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross",
+          "genero": "Entretenimientos",
+          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
+        },
+        {
+          "inicio": "11:30",
+          "fin": "12:00",
+          "duracion": 30,
+          "titulo": "Dulces típicos navideños",
+          "genero": "Entretenimientos",
+          "descripcion": "Los dulces navideños españoles, como turrones y polvorones, son famosos en las mesas festivas de toda América Latina."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:00",
+          "duracion": 60,
+          "titulo": "Rico y saludable con Jamie",
+          "genero": "Documental",
+          "descripcion": "Jamie comienza preparando albóndigas saludables. También cocina tortilla de salmón ahumado y una ensalada picada. Saltea arándanos para acompañar un rico pollo, y finalmente, un postre de gelatina con bayas y burbujas de flor de saúco."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "La panadería dulce de Juan Manuel : Danesa con frutas; Alfajor milhojas",
+          "genero": "Serie / Ficción",
+          "descripcion": "Juan Manuel Herrera comparte desde los clásicos de la panadería dulce hasta las delicias más sofisticadas del mundo. En este episodio: danesas con frutas y un imperdible alfajor milhojas."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Documental",
+          "descripcion": "Un programa donde con poco tiempo y algunos cuantos ingredientes, se puede cocinar algo delicioso y sano."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "14:30",
+          "duracion": 30,
+          "titulo": "Los favoritos de los Petersen en Mendoza : Vaglio",
+          "genero": "Entretenimientos",
+          "descripcion": "Los hermanos muestran sus lugares favoritos: una bodega familiar, el mejor asado de la zona, un criadero de truchas y una producción de grapa y gin."
+        },
+        {
+          "inicio": "14:30",
+          "fin": "15:00",
+          "duracion": 30,
+          "titulo": "Dulces con historia",
+          "genero": "Documental",
+          "descripcion": "Con mucha azúcar, emoción y los secretos mejor guardados de los obradores, el programa nos acerca a pastelerías centenarias, dulces únicos y sabiduría transmitida de generación en generación."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "15:30",
+          "duracion": 30,
+          "titulo": "Hermana Verónica : Dip de garbanzos",
+          "genero": "Documental",
+          "descripcion": "La Hermana Verónica abre la cocina del convento para compartir las recetas que aprendió en todos los años de su vida en comunidad. Recetas sencillas de distintos orígenes, deliciosas e ideales para una mesa compartida."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "16:00",
+          "duracion": 30,
+          "titulo": "Dulces típicos navideños",
+          "genero": "Entretenimientos",
+          "descripcion": "Los dulces navideños españoles, como turrones y polvorones, son famosos en las mesas festivas de toda América Latina."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "16:30",
+          "duracion": 30,
+          "titulo": "Las tartas de Ximena",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:30",
+          "duracion": 60,
+          "titulo": "Rico y saludable con Jamie",
+          "genero": "Documental",
+          "descripcion": "Jamie comienza preparando albóndigas saludables. También cocina tortilla de salmón ahumado y una ensalada picada. Saltea arándanos para acompañar un rico pollo, y finalmente, un postre de gelatina con bayas y burbujas de flor de saúco."
+        },
+        {
+          "inicio": "17:30",
+          "fin": "18:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de los Petersen en Mendoza : Vaglio",
+          "genero": "Entretenimientos",
+          "descripcion": "Los hermanos muestran sus lugares favoritos: una bodega familiar, el mejor asado de la zona, un criadero de truchas y una producción de grapa y gin."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "18:30",
+          "duracion": 30,
+          "titulo": "Dulces con historia",
+          "genero": "Documental",
+          "descripcion": "Con mucha azúcar, emoción y los secretos mejor guardados de los obradores, el programa nos acerca a pastelerías centenarias, dulces únicos y sabiduría transmitida de generación en generación."
+        },
+        {
+          "inicio": "18:30",
+          "fin": "19:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Documental",
+          "descripcion": "Un programa donde con poco tiempo y algunos cuantos ingredientes, se puede cocinar algo delicioso y sano."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:00",
+          "duracion": 60,
+          "titulo": "Me voy a comer el mundo : Croacia",
+          "genero": "Entretenimientos",
+          "descripcion": "Una visita a Croacia para pasear por Zagreb, elaborar platos croatas tradicionales, entrar en tabernas y visitar el mercado de Dolac. Una visita a la hermosa Dubrovnik, en la Costa Dálmata."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "20:30",
+          "duracion": 30,
+          "titulo": "Los favoritos de Margarita Bernal en Cartagena : Época café",
+          "genero": "Cine",
+          "descripcion": "La cocinera colombiana Margarita Bernal visita la histórica ciudad de Cartagena para mostrar sus sitios gastronómicos favoritos. Invita a visitar restaurantes exclusivos, cafeterías, bares típicos y a probar la cocina callejera."
+        },
+        {
+          "inicio": "20:30",
+          "fin": "21:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Lasagna al ragout bianco - Tarta de ricota",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen dos estilos distintos para cocinar, pero algo en común: a ambas les encanta recibir amigos y celebrar en casa. Julieta prepara una lasaña al ragú blanco y Feli una tarta de ricota y caramelo."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:30",
+          "duracion": 30,
+          "titulo": "Los favoritos de los Petersen en Mendoza : Vaglio",
+          "genero": "Entretenimientos",
+          "descripcion": "Los hermanos muestran sus lugares favoritos: una bodega familiar, el mejor asado de la zona, un criadero de truchas y una producción de grapa y gin."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:30",
+          "duracion": 60,
+          "titulo": "Rico y saludable con Jamie",
+          "genero": "Documental",
+          "descripcion": "Jamie comienza preparando albóndigas saludables. También cocina tortilla de salmón ahumado y una ensalada picada. Saltea arándanos para acompañar un rico pollo, y finalmente, un postre de gelatina con bayas y burbujas de flor de saúco."
+        },
+        {
+          "inicio": "22:30",
+          "fin": "23:00",
+          "duracion": 30,
+          "titulo": "Las tartas de Ximena",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición: Córdoba : La Europea",
+          "genero": "Entretenimientos",
+          "descripcion": "Se conoce la confitería La Europea, en la ciudad de Cosquín. Un negocio que está próximo a cumplir 110 años y cuyos dueños son unos auténticos guardianes de sus recetas."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "00:00",
+          "duracion": 30,
+          "titulo": "Asado gaucho",
+          "genero": "Documental",
+          "descripcion": "Una familia de gauchos restaura y conserva un antiguo rancho heredado de sus antepasados. Entre historias y tradiciones, Germán Bruno y Tupac preparan unos pollos al asador y un budín de pan."
+        }
+      ],
+      "martes": [
+        {
+          "inicio": "00:00",
+          "fin": "00:30",
+          "duracion": 30,
+          "titulo": "Maestros de la pizza",
+          "genero": "Entretenimientos",
+          "descripcion": "Roberto Petersen continúa su viaje por Argentina e Italia y conoce un auténtico pizzaiolo: Néstor Gattorna. Además, Máximo López May comparte la pot pie. Para terminar, Roberto hace una degustación de moscatos con la sommelier Flavia Rizzuto."
+        },
+        {
+          "inicio": "00:30",
+          "fin": "01:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Lasagna al ragout bianco - Tarta de ricota",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen dos estilos distintos para cocinar, pero algo en común: a ambas les encanta recibir amigos y celebrar en casa. Julieta prepara una lasaña al ragú blanco y Feli una tarta de ricota y caramelo."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "Unidos por la cocina : Asociación Civil Peldaños",
+          "genero": "Documental",
+          "descripcion": "En la Asociación Civil Peldaños, personas con discapacidad trabajan en un taller de pastas. Allí, Nico y Barby comparten sus historias y cocinan para Felicitas unos sorrentinos de jamón y mozzarella, y fideos al huevo."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Gross : Dos Escudos",
+          "genero": "Entretenimientos",
+          "descripcion": "El pastelero inicia el recorrido por \"Dos Escudos"
+        },
+        {
+          "inicio": "02:00",
+          "fin": "02:30",
+          "duracion": 30,
+          "titulo": "La Navidad con el Gourmet : Las mejores carnes para las fiestas",
+          "genero": "Entretenimientos",
+          "descripcion": "En las celebraciones de fin de año, las carnes son la mejor opción. Mauricio recomienda el carré de cerdo que prepara Christian Petersen, la pavita con salsa gravy de Felicitas Pizarro y el matambre con ensalada rusa de Marcela Lovegrove."
+        },
+        {
+          "inicio": "02:30",
+          "fin": "03:00",
+          "duracion": 30,
+          "titulo": "Productos artesanos: México : Dulces alegrías de amaranto, queso de poro",
+          "genero": "Entretenimientos",
+          "descripcion": "En este capítulo, conocerás un dulce tradicional que se elabora con el amaranto, que da como resultado un dulce delicioso. Además, el queso de poro, que es un producto artesanal que lleva muchos pasos para su elaboración y es muy popular en Tabasco."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "03:30",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Documental",
+          "descripcion": "Un programa donde con poco tiempo y algunos cuantos ingredientes, se puede cocinar algo delicioso y sano."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:00",
+          "duracion": 30,
+          "titulo": "Los fogones tradicionales Argentina : Gualeguaychú; Concepción del Uruguay",
+          "genero": "Entretenimientos",
+          "descripcion": "Luisa Renata Eckerdt enseña a preparar la prode de lechón. Doña Luisa sorprende con una torta deliciosa. Luego, el célebre asador Chango Mayoraz presenta una receta de tapa a la tacuara con verduras a las tejas."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "04:30",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Lasagna al ragout bianco - Tarta de ricota",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen dos estilos distintos para cocinar, pero algo en común: a ambas les encanta recibir amigos y celebrar en casa. Julieta prepara una lasaña al ragú blanco y Feli una tarta de ricota y caramelo."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "05:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Gross : Dos Escudos",
+          "genero": "Entretenimientos",
+          "descripcion": "El pastelero inicia el recorrido por \"Dos Escudos"
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross",
+          "genero": "Entretenimientos",
+          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "Maestros del alfajor : El boom",
+          "genero": "Entretenimientos",
+          "descripcion": "Juan Manuel conoce qué hay detrás del éxito del alfajor. Analiza el fenómeno de Capitán del Espacio; viaja a la provincia de Córdoba y visita La Costanera, una confitería centenaria. Además, en Santa Fe, conoce el alfajor santafecino Gayalí."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "10:00",
+          "duracion": 240,
+          "titulo": "Fiesta en casa. Al aire libre : Carpaccio de vieiras a los cítricos",
+          "genero": "Entretenimientos",
+          "descripcion": "Carmen López del Hierro elabora tres recetas: carpaccio de vieiras a los cítricos, arepas reina pepiada y crema fría de chocolate con frutos rojos."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:30",
+          "duracion": 30,
+          "titulo": "Productos artesanos: México : Carnes de crianza artesanal; mermeladas de piña y nopal",
+          "genero": "Entretenimientos",
+          "descripcion": "En este capítulo, se conoce la producción de carne artesanal que lleva un proceso de desarrollo natural del animal, el que crece rodeado de pastizales y manantiales. También, se conoce el proceso de elaboración de mermelada de piña y nopal con chía."
+        },
+        {
+          "inicio": "10:30",
+          "fin": "11:00",
+          "duracion": 30,
+          "titulo": "Los fogones tradicionales Argentina : Pablo Acosta; La Esperanza; Tepalqué",
+          "genero": "Cine",
+          "descripcion": "Fabián Vendemila enseña la receta de empanadas de vizcacha que le legó su abuela y le agrega queso azul al relleno. Josefa San Martín, exdocente y cocinera doméstica, deleita al público con su versión del famoso pastel de papas y batatas."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross : Budín vegano de chocolate; mouse vegano de chocolate",
+          "genero": "Documental",
+          "descripcion": "La pastelería vegana está llena de recetas muy sabrosas e infalibles, y si las cocina Gross, mucho mejor. Muestra el paso a paso de un budín de chocolate con glaseado de café y un mousse de chocolate superaireada."
+        },
+        {
+          "inicio": "11:30",
+          "fin": "12:00",
+          "duracion": 30,
+          "titulo": "La Navidad con el Gourmet : Postres para disfrutar en familia",
+          "genero": "Entretenimientos",
+          "descripcion": "Los postres son fundamentales en todas las fiestas. Por eso, Mauricio selecciona tres imprescindibles: una mousse de banana que él mismo prepara, un postre de vainillas de Diego Gera y una torre de panqueques de Estefi Colombo."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "12:30",
+          "duracion": 30,
+          "titulo": "Los grandes de España",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "12:30",
+          "fin": "13:00",
+          "duracion": 30,
+          "titulo": "Especial Salmón de Noruega",
+          "genero": "Entretenimientos",
+          "descripcion": "Analizando a profundidad las cualidades del salmón, uno de los pescados más populares del mundo. Este pescado azul es un producto con propiedades únicas, como sus beneficios para la salud por ser rico en Omega 3."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "Maestros del alfajor : Las tres partes",
+          "genero": "Entretenimientos",
+          "descripcion": "Hoy Juan Manuel devela los secretos de las partes del alfajor: masa, relleno y cobertura. Para las tapas, viaja hasta Mar del Plata. En el corazón de la provincia de Buenos Aires, descubre el mejor dulce de leche. Al fin, una cobertura perfecta."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Documental",
+          "descripcion": "¡Cocinar rápido y rico es posible! Estefi Colombo tiene la solución con recetas exprés: ensalada de couscous, pasta con limón, alcauciles y aceitunas, bocaditos de acelga y torta de chocolate sin harina."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "14:30",
+          "duracion": 30,
+          "titulo": "Carne y papa : Gramajo y porchetta",
+          "genero": "Documental",
+          "descripcion": "Christian cocina un clásico revuelto gramajo, mientras que Roberto prepara una porchetta de cerdo con papas."
+        },
+        {
+          "inicio": "14:30",
+          "fin": "15:00",
+          "duracion": 30,
+          "titulo": "Dulces con historia",
+          "genero": "Documental",
+          "descripcion": "Con mucha azúcar, emoción y los secretos mejor guardados de los obradores, el programa nos acerca a pastelerías centenarias, dulces únicos y sabiduría transmitida de generación en generación."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "15:30",
+          "duracion": 30,
+          "titulo": "Hermana Verónica : Pan integral",
+          "genero": "Documental",
+          "descripcion": "La hermana Verónica comparte la cocina junto a sus seres queridos. Primero elabora un pan integral con la Hermana Úrsula, luego realiza un panqueque coreano de vegetales y su amigo Matías sorprende con un exquisito arroz con leche."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "16:00",
+          "duracion": 30,
+          "titulo": "La Navidad con el Gourmet : Las mejores carnes para las fiestas",
+          "genero": "Entretenimientos",
+          "descripcion": "En las celebraciones de fin de año, las carnes son la mejor opción. Mauricio recomienda el carré de cerdo que prepara Christian Petersen, la pavita con salsa gravy de Felicitas Pizarro y el matambre con ensalada rusa de Marcela Lovegrove."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "16:30",
+          "duracion": 30,
+          "titulo": "Las tartas de Ximena : Tarta pithivier de trucha",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:00",
+          "duracion": 30,
+          "titulo": "Los grandes de España",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "17:00",
+          "fin": "17:30",
+          "duracion": 30,
+          "titulo": "Especial Salmón de Noruega",
+          "genero": "Entretenimientos",
+          "descripcion": "Analizando a profundidad las cualidades del salmón, uno de los pescados más populares del mundo. Este pescado azul es un producto con propiedades únicas, como sus beneficios para la salud por ser rico en Omega 3."
+        },
+        {
+          "inicio": "17:30",
+          "fin": "18:00",
+          "duracion": 30,
+          "titulo": "Carne y papa : Gramajo y porchetta",
+          "genero": "Documental",
+          "descripcion": "Christian cocina un clásico revuelto gramajo, mientras que Roberto prepara una porchetta de cerdo con papas."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "18:30",
+          "duracion": 30,
+          "titulo": "Dulces con historia",
+          "genero": "Documental",
+          "descripcion": "Con mucha azúcar, emoción y los secretos mejor guardados de los obradores, el programa nos acerca a pastelerías centenarias, dulces únicos y sabiduría transmitida de generación en generación."
+        },
+        {
+          "inicio": "18:30",
+          "fin": "19:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Documental",
+          "descripcion": "¡Cocinar rápido y rico es posible! Estefi Colombo tiene la solución con recetas exprés: ensalada de couscous, pasta con limón, alcauciles y aceitunas, bocaditos de acelga y torta de chocolate sin harina."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:00",
+          "duracion": 60,
+          "titulo": "Me voy a comer el mundo : Bogotá",
+          "genero": "Entretenimientos",
+          "descripcion": "Verónica Zumalacárregui viaja a Sudamérica para explorar Bogotá. Ella revela la extraordinaria cultura colombiana, llena de vida y con una gran variedad gastronómica, musical y dancística."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "20:30",
+          "duracion": 30,
+          "titulo": "Los favoritos de Gross : Plaza mayor",
+          "genero": "Entretenimientos",
+          "descripcion": "El restaurante \"Plaza Mayor\" y su famoso pan dulce. Además, una visita a \"Panagiotis\" en la que se develan los secretos de la mesa filo."
+        },
+        {
+          "inicio": "20:30",
+          "fin": "21:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Milanesas de cordero; Empanadas",
+          "genero": "Documental",
+          "descripcion": "Felicitas Pizarro y Julieta Oriolo nos comparten ideas novedosas y exquisitas para celebrar con invitados. Hoy Julieta cocina unas milanesas de cordero y Feli unas empanadas fritas de carne cortada a cuchillo, bien jugosas."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:30",
+          "duracion": 30,
+          "titulo": "Carne y papa : Gramajo y porchetta",
+          "genero": "Documental",
+          "descripcion": "Christian cocina un clásico revuelto gramajo, mientras que Roberto prepara una porchetta de cerdo con papas."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:00",
+          "duracion": 30,
+          "titulo": "Los grandes de España",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "22:00",
+          "fin": "22:30",
+          "duracion": 30,
+          "titulo": "Especial Salmón de Noruega",
+          "genero": "Entretenimientos",
+          "descripcion": "Analizando a profundidad las cualidades del salmón, uno de los pescados más populares del mundo. Este pescado azul es un producto con propiedades únicas, como sus beneficios para la salud por ser rico en Omega 3."
+        },
+        {
+          "inicio": "22:30",
+          "fin": "23:00",
+          "duracion": 30,
+          "titulo": "Las tartas de Ximena : Tarta pithivier de trucha",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "Los fogones tradicionales Argentina : Pablo Acosta; La Esperanza; Tepalqué",
+          "genero": "Cine",
+          "descripcion": "Fabián Vendemila enseña la receta de empanadas de vizcacha que le legó su abuela y le agrega queso azul al relleno. Josefa San Martín, exdocente y cocinera doméstica, deleita al público con su versión del famoso pastel de papas y batatas."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "00:00",
+          "duracion": 30,
+          "titulo": "Ruta 40. Norte : La Poma, Cachi, Molinos",
+          "genero": "Documental",
+          "descripcion": "Tupac Guantay prueba el anchi, visita El Viejo Almacén, una pulpería de ramos generales en Cachi, y un hotel con mucha historia."
+        }
+      ],
+      "miercoles": [
+        {
+          "inicio": "00:00",
+          "fin": "00:30",
+          "duracion": 30,
+          "titulo": "Maestros del sushi",
+          "genero": "Documental",
+          "descripcion": "Iwao investiga la historia del innovador sushi californiano. En Japón, recorre el famoso mercado de pescado Tsukiji y termina participando en una fiesta sushi en la casa de una típica familia."
+        },
+        {
+          "inicio": "00:30",
+          "fin": "01:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Milanesas de cordero; Empanadas",
+          "genero": "Documental",
+          "descripcion": "Felicitas Pizarro y Julieta Oriolo nos comparten ideas novedosas y exquisitas para celebrar con invitados. Hoy Julieta cocina unas milanesas de cordero y Feli unas empanadas fritas de carne cortada a cuchillo, bien jugosas."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "La cocina de los clubes : Porteña, Club Gimnasio Chacabuco",
+          "genero": "Documental",
+          "descripcion": "Una visita a la cantina del club P.A.C.D., la cual ofrece un menú a tenedor libre con platos típicos donde se destacan los sesos a la provenzal. Asimismo, una visita al Club Gimnasio Chabuco, destacado por su cocina porteña."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Alex Ruiz en Oaxaca",
+          "genero": "Entretenimientos",
+          "descripcion": "Alex Ruiz continúa su recorrido por la ciudad de Oaxaca. El día inicia con un desayuno en Oa Café. Luego, se conoce un lugar de Sushi al estilo Oaxaca: crudo. Además, se visita La Teca y Las empanadas del Carmen. Cierra la noche en Pitiona."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "02:30",
+          "duracion": 30,
+          "titulo": "La Navidad con... : Estefanía Colombo",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi Colombo presenta recetas para sorprender a todos los comensales con opciones dulces e irresistibles: pastel de nuez, torta galesa, tronco de chocolate y turrón duro."
+        },
+        {
+          "inicio": "02:30",
+          "fin": "03:00",
+          "duracion": 30,
+          "titulo": "Productos artesanos: Argentina : Pueblo Escondido; Abre Conservas",
+          "genero": "Documental",
+          "descripcion": "Se conocen todos los secretos de la nduja, un chacinado suave y picante a la vez, nacido en Calabria. Luego, se realiza una visita a Abre Conservas al mando de Diego Gera, un novedoso emprendimiento que encierra una cocina entera en un frasco."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "03:30",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Documental",
+          "descripcion": "¡Cocinar rápido y rico es posible! Estefi Colombo tiene la solución con recetas exprés: ensalada de couscous, pasta con limón, alcauciles y aceitunas, bocaditos de acelga y torta de chocolate sin harina."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:00",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición: Córdoba : Almacén D'Olivo",
+          "genero": "Serie / Ficción",
+          "descripcion": "En este episodio, se descubre el almacén Puesto Viejo, fundado en 1908 por don José D'Olivo. Hoy se conserva el mismo mobiliario y siguen preparando la polenta blanca, ya que es el único lugar del país donde se siembra maíz blanco para polenta."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "04:30",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Milanesas de cordero; Empanadas",
+          "genero": "Documental",
+          "descripcion": "Felicitas Pizarro y Julieta Oriolo nos comparten ideas novedosas y exquisitas para celebrar con invitados. Hoy Julieta cocina unas milanesas de cordero y Feli unas empanadas fritas de carne cortada a cuchillo, bien jugosas."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "05:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Alex Ruiz en Oaxaca",
+          "genero": "Entretenimientos",
+          "descripcion": "Alex Ruiz continúa su recorrido por la ciudad de Oaxaca. El día inicia con un desayuno en Oa Café. Luego, se conoce un lugar de Sushi al estilo Oaxaca: crudo. Además, se visita La Teca y Las empanadas del Carmen. Cierra la noche en Pitiona."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross : Budín vegano de chocolate; mouse vegano de chocolate",
+          "genero": "Documental",
+          "descripcion": "La pastelería vegana está llena de recetas muy sabrosas e infalibles, y si las cocina Gross, mucho mejor. Muestra el paso a paso de un budín de chocolate con glaseado de café y un mousse de chocolate superaireada."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "La panadería dulce de Juan Manuel : Tarta de higos secos y ciruelas; Baguette de tradición",
+          "genero": "Entretenimientos",
+          "descripcion": "Juan Manuel Herrera enseña las técnicas y comparte todos los tips de estas deliciosas recetas: tarta de higos secos y ciruelas y baguette de tradición, la receta que no puede faltar en ningún hogar."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "10:00",
+          "duracion": 240,
+          "titulo": "Fiesta en casa. Al aire libre : Tian provenzal de verduras",
+          "genero": "Entretenimientos",
+          "descripcion": "Carmen López del Hierro elabora dos recetas: tian provenzal de verduras, y solomillo de cerdo ibérico con salsa de morillas y mermelada de arándanos."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:30",
+          "duracion": 30,
+          "titulo": "Productos artesanos: Argentina : Pueblo Escondido; Abre Conservas",
+          "genero": "Documental",
+          "descripcion": "Se conocen todos los secretos de la nduja, un chacinado suave y picante a la vez, nacido en Calabria. Luego, se realiza una visita a Abre Conservas al mando de Diego Gera, un novedoso emprendimiento que encierra una cocina entera en un frasco."
+        },
+        {
+          "inicio": "10:30",
+          "fin": "11:00",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición: Córdoba : Almacén D'Olivo",
+          "genero": "Serie / Ficción",
+          "descripcion": "En este episodio, se descubre el almacén Puesto Viejo, fundado en 1908 por don José D'Olivo. Hoy se conserva el mismo mobiliario y siguen preparando la polenta blanca, ya que es el único lugar del país donde se siembra maíz blanco para polenta."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross : Torta negra; torta blanca",
+          "genero": "Entretenimientos",
+          "descripcion": "Las propuestas son en blanco y negro. Osvaldo comienza con una torta dulce realizada por completo con una base de cacao, y luego la torta blanca con coco."
+        },
+        {
+          "inicio": "11:30",
+          "fin": "12:00",
+          "duracion": 30,
+          "titulo": "La Navidad con... : Estefanía Colombo",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi Colombo presenta recetas para sorprender a todos los comensales con opciones dulces e irresistibles: pastel de nuez, torta galesa, tronco de chocolate y turrón duro."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:00",
+          "duracion": 60,
+          "titulo": "De barbacoa con Jamie Oliver",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "La panadería dulce de Juan Manuel : Tarta de higos secos y ciruelas; Baguette de tradición",
+          "genero": "Entretenimientos",
+          "descripcion": "Juan Manuel Herrera enseña las técnicas y comparte todos los tips de estas deliciosas recetas: tarta de higos secos y ciruelas y baguette de tradición, la receta que no puede faltar en ningún hogar."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi Colombo sorprende con salteado de ternera, sopa de repollo y una riquísima tortilla burger. También tienta con un flan de coco para preparar en pocos minutos."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "14:30",
+          "duracion": 30,
+          "titulo": "Los Petersen en el litoral : Yatay del Palmar",
+          "genero": "Entretenimientos",
+          "descripcion": "Los Petersen recorren el palmar de la reserva Aurora donde recolectan yatay y buscan hierbas autóctonas como la carqueja. Además, conocen un viñedo litoraleño y con los productos del lugar preparan escabeche de vizcacha en pan de masa madre de yatay."
+        }
+      ],
       "jueves": [],
       "viernes": [],
       "sabado": [],
