@@ -1,0 +1,595 @@
+{
+  "categorias": [
+    {
+      "id": "favoritos",
+      "nombre": "★ Mis Favoritos",
+      "rango": "Personalizado"
+    },
+    {
+      "id": "aire_noticias",
+      "nombre": "Aire y Noticias",
+      "rango": "Diales 8 – 36"
+    },
+    {
+      "id": "premium",
+      "nombre": "Packs Premium",
+      "rango": "Diales 123 – 264"
+    },
+    {
+      "id": "internacionales",
+      "nombre": "Internacionales",
+      "rango": "Diales 550 – 567"
+    },
+    {
+      "id": "deportes",
+      "nombre": "Deportes",
+      "rango": "Diales 100 – 134"
+    },
+    {
+      "id": "infantiles",
+      "nombre": "Infantiles",
+      "rango": "Diales 200 – 212"
+    },
+    {
+      "id": "cine_series",
+      "nombre": "Cine y Series",
+      "rango": "Diales 300 – 330"
+    },
+    {
+      "id": "documentales",
+      "nombre": "Documentales y Estilo",
+      "rango": "Diales 400 – 460"
+    }
+  ],
+  "canales": [
+    {
+      "id": "america",
+      "dial": 9,
+      "nombre": "América",
+      "categoria": "aire_noticias",
+      "color": "#e11d48",
+      "xmltv_id": "AmericaTV.ar"
+    },
+    {
+      "id": "telefe",
+      "dial": 10,
+      "nombre": "Telefe",
+      "categoria": "aire_noticias",
+      "color": "#2563eb",
+      "xmltv_id": "Telefe.ar"
+    },
+    {
+      "id": "tv_publica",
+      "dial": 11,
+      "nombre": "TV Pública",
+      "categoria": "aire_noticias",
+      "color": "#0284c7",
+      "xmltv_id": "TVPublica.ar"
+    },
+    {
+      "id": "eltrece",
+      "dial": 12,
+      "nombre": "eltrece",
+      "categoria": "aire_noticias",
+      "color": "#f97316",
+      "xmltv_id": "ElTrece.ar"
+    },
+    {
+      "id": "elnueve",
+      "dial": 13,
+      "nombre": "El Nueve",
+      "categoria": "aire_noticias",
+      "color": "#dc2626",
+      "xmltv_id": "ElNueve.ar"
+    },
+    {
+      "id": "tn",
+      "dial": 14,
+      "nombre": "TN",
+      "categoria": "aire_noticias",
+      "color": "#1d4ed8",
+      "xmltv_id": "TodoNoticias.ar"
+    },
+    {
+      "id": "a24",
+      "dial": 15,
+      "nombre": "A24",
+      "categoria": "aire_noticias",
+      "color": "#b91c1c",
+      "xmltv_id": "A24.ar"
+    },
+    {
+      "id": "c5n",
+      "dial": 16,
+      "nombre": "C5N",
+      "categoria": "aire_noticias",
+      "color": "#991b1b",
+      "xmltv_id": "C5N.ar"
+    },
+    {
+      "id": "cronica",
+      "dial": 17,
+      "nombre": "Crónica HD",
+      "categoria": "aire_noticias",
+      "color": "#dc2626",
+      "xmltv_id": "CronicaTV.ar"
+    },
+    {
+      "id": "canal26",
+      "dial": 18,
+      "nombre": "Canal 26",
+      "categoria": "aire_noticias",
+      "color": "#0369a1",
+      "xmltv_id": "Canal26.ar"
+    },
+    {
+      "id": "ln_mas",
+      "dial": 19,
+      "nombre": "LN+",
+      "categoria": "aire_noticias",
+      "color": "#1e3a8a",
+      "xmltv_id": "LaNacionMas.ar"
+    },
+    {
+      "id": "ciudad_mag",
+      "dial": 20,
+      "nombre": "Ciudad Magazine",
+      "categoria": "aire_noticias",
+      "color": "#db2777",
+      "xmltv_id": "CiudadMagazine.ar"
+    },
+    {
+      "id": "net_tv",
+      "dial": 21,
+      "nombre": "Net TV",
+      "categoria": "aire_noticias",
+      "color": "#7c3aed",
+      "xmltv_id": "NETTV.ar"
+    },
+    {
+      "id": "encuentro",
+      "dial": 22,
+      "nombre": "Encuentro",
+      "categoria": "aire_noticias",
+      "color": "#0d9488",
+      "xmltv_id": "Encuentro.ar"
+    },
+    {
+      "id": "cnn_es",
+      "dial": 23,
+      "nombre": "CNN en Español",
+      "categoria": "aire_noticias",
+      "color": "#b91c1c",
+      "xmltv_id": "CNNenEspanol.us"
+    },
+    {
+      "id": "espn_premium",
+      "dial": 123,
+      "nombre": "ESPN Premium",
+      "categoria": "premium",
+      "etiqueta": "Pack Fútbol",
+      "color": "#111827",
+      "xmltv_id": "ESPNPremium.ar"
+    },
+    {
+      "id": "tnt_sports",
+      "dial": 124,
+      "nombre": "TNT Sports",
+      "categoria": "premium",
+      "etiqueta": "Pack Fútbol",
+      "color": "#0f766e",
+      "xmltv_id": "TNTSports.ar"
+    },
+    {
+      "id": "hbo",
+      "dial": 250,
+      "nombre": "HBO",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#18181b",
+      "xmltv_id": "HBO.ar"
+    },
+    {
+      "id": "hbo2",
+      "dial": 251,
+      "nombre": "HBO 2",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#27272a",
+      "xmltv_id": "HBO2.ar"
+    },
+    {
+      "id": "hbo_plus",
+      "dial": 252,
+      "nombre": "HBO +",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#3f3f46",
+      "xmltv_id": "HBOPlus.ar"
+    },
+    {
+      "id": "hbo_mundi",
+      "dial": 254,
+      "nombre": "HBO Mundi",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#4c1d95",
+      "xmltv_id": "HBOMundi.ar"
+    },
+    {
+      "id": "hbo_pop",
+      "dial": 255,
+      "nombre": "HBO Pop",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#be185d",
+      "xmltv_id": "HBOPop.ar"
+    },
+    {
+      "id": "hbo_xtreme",
+      "dial": 256,
+      "nombre": "HBO Xtreme",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#991b1b",
+      "xmltv_id": "HBOXtreme.ar"
+    },
+    {
+      "id": "hbo_family",
+      "dial": 258,
+      "nombre": "HBO Family",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#0369a1",
+      "xmltv_id": "HBOFamily.ar"
+    },
+    {
+      "id": "hbo_signature",
+      "dial": 259,
+      "nombre": "HBO Signature",
+      "categoria": "premium",
+      "etiqueta": "HBO Pack",
+      "color": "#1e293b",
+      "xmltv_id": "HBOSignature.ar"
+    },
+    {
+      "id": "univ_premiere",
+      "dial": 260,
+      "nombre": "Universal Premiere",
+      "categoria": "premium",
+      "etiqueta": "Universal+",
+      "color": "#0f172a",
+      "xmltv_id": "UniversalPremiere.ar"
+    },
+    {
+      "id": "univ_cinema",
+      "dial": 261,
+      "nombre": "Universal Cinema",
+      "categoria": "premium",
+      "etiqueta": "Universal+",
+      "color": "#1d4ed8",
+      "xmltv_id": "UniversalCinema.ar"
+    },
+    {
+      "id": "univ_crime",
+      "dial": 262,
+      "nombre": "Universal Crime",
+      "categoria": "premium",
+      "etiqueta": "Universal+",
+      "color": "#334155",
+      "xmltv_id": "UniversalCrime.ar"
+    },
+    {
+      "id": "univ_comedy",
+      "dial": 263,
+      "nombre": "Universal Comedy",
+      "categoria": "premium",
+      "etiqueta": "Universal+",
+      "color": "#d97706",
+      "xmltv_id": "UniversalComedy.ar"
+    },
+    {
+      "id": "univ_reality",
+      "dial": 264,
+      "nombre": "Universal Reality",
+      "categoria": "premium",
+      "etiqueta": "Universal+",
+      "color": "#7c3aed",
+      "xmltv_id": "UniversalReality.ar"
+    },
+    {
+      "id": "tve",
+      "dial": 550,
+      "nombre": "TVE Internacional",
+      "categoria": "internacionales",
+      "etiqueta": "España · Español",
+      "color": "#1d4ed8",
+      "xmltv_id": "TVEInternacionalAmerica.es"
+    },
+    {
+      "id": "antena3",
+      "dial": 551,
+      "nombre": "Antena 3 Int.",
+      "categoria": "internacionales",
+      "etiqueta": "España · Español",
+      "color": "#ea580c",
+      "xmltv_id": "Antena3Internacional.es"
+    },
+    {
+      "id": "galicia_tv",
+      "dial": 552,
+      "nombre": "Galicia TV",
+      "categoria": "internacionales",
+      "etiqueta": "España · Gallego/Esp",
+      "color": "#0284c7",
+      "xmltv_id": "TVGEuropa.es"
+    },
+    {
+      "id": "rai_italia",
+      "dial": 553,
+      "nombre": "Rai Italia",
+      "categoria": "internacionales",
+      "etiqueta": "Italia · Italiano",
+      "color": "#1e40af",
+      "xmltv_id": "RaiItaliaSudAmerica.it"
+    },
+    {
+      "id": "tv5monde",
+      "dial": 554,
+      "nombre": "TV5MONDE",
+      "categoria": "internacionales",
+      "etiqueta": "Francia · Francés",
+      "color": "#be123c",
+      "xmltv_id": "TV5MondeAmeriqueLatine.fr"
+    },
+    {
+      "id": "dw_es",
+      "dial": 555,
+      "nombre": "DW Español",
+      "categoria": "internacionales",
+      "etiqueta": "Alemania · Español",
+      "color": "#0369a1",
+      "xmltv_id": "DWEspanol.de"
+    },
+    {
+      "id": "cgtn_es",
+      "dial": 556,
+      "nombre": "CGTN Español",
+      "categoria": "internacionales",
+      "etiqueta": "China · Español",
+      "color": "#b91c1c",
+      "xmltv_id": "CGTNEspanol.cn"
+    },
+    {
+      "id": "cnn_int",
+      "dial": 557,
+      "nombre": "CNN International",
+      "categoria": "internacionales",
+      "etiqueta": "EE.UU. · Inglés",
+      "color": "#991b1b",
+      "xmltv_id": "CNNInternational.us"
+    },
+    {
+      "id": "bbc_news",
+      "dial": 558,
+      "nombre": "BBC News",
+      "categoria": "internacionales",
+      "etiqueta": "Reino Unido · Inglés",
+      "color": "#7f1d1d",
+      "xmltv_id": "BBCNews.uk"
+    },
+    {
+      "id": "bloomberg",
+      "dial": 559,
+      "nombre": "Bloomberg TV",
+      "categoria": "internacionales",
+      "etiqueta": "EE.UU. · Inglés",
+      "color": "#18181b",
+      "xmltv_id": "BloombergTV.us"
+    },
+    {
+      "id": "france24",
+      "dial": 560,
+      "nombre": "France 24",
+      "categoria": "internacionales",
+      "etiqueta": "Francia · Español",
+      "color": "#0284c7",
+      "xmltv_id": "France24Spanish.fr"
+    },
+    {
+      "id": "nhk_world",
+      "dial": 561,
+      "nombre": "NHK World-Japan",
+      "categoria": "internacionales",
+      "etiqueta": "Japón · Inglés",
+      "color": "#0f172a",
+      "xmltv_id": "NHKWorldJapan.jp"
+    },
+    {
+      "id": "kbs_world",
+      "dial": 565,
+      "nombre": "KBS World",
+      "categoria": "internacionales",
+      "etiqueta": "Corea del Sur · Sub",
+      "color": "#4338ca",
+      "xmltv_id": "KBSWorld.kr"
+    },
+    {
+      "id": "ucl",
+      "dial": 567,
+      "nombre": "UCL",
+      "categoria": "internacionales",
+      "etiqueta": "Uruguay · Español",
+      "color": "#0d9488",
+      "xmltv_id": "UCL.uy"
+    },
+    {
+      "id": "deportv",
+      "dial": 100,
+      "nombre": "DeporTV",
+      "categoria": "deportes",
+      "color": "#059669",
+      "xmltv_id": "DeporTV.ar"
+    },
+    {
+      "id": "tyc",
+      "dial": 101,
+      "nombre": "TyC Sports",
+      "categoria": "deportes",
+      "color": "#0284c7",
+      "xmltv_id": "TyCSports.ar"
+    },
+    {
+      "id": "espn2",
+      "dial": 102,
+      "nombre": "ESPN 2",
+      "categoria": "deportes",
+      "color": "#b91c1c",
+      "xmltv_id": "ESPN2.ar"
+    },
+    {
+      "id": "espn",
+      "dial": 103,
+      "nombre": "ESPN",
+      "categoria": "deportes",
+      "color": "#dc2626",
+      "xmltv_id": "ESPN.ar"
+    },
+    {
+      "id": "espn3",
+      "dial": 104,
+      "nombre": "ESPN 3",
+      "categoria": "deportes",
+      "color": "#991b1b",
+      "xmltv_id": "ESPN3.ar"
+    },
+    {
+      "id": "fox_sports",
+      "dial": 106,
+      "nombre": "Fox Sports",
+      "categoria": "deportes",
+      "color": "#1e40af",
+      "xmltv_id": "FoxSports.ar"
+    },
+    {
+      "id": "dsports",
+      "dial": 109,
+      "nombre": "DSports",
+      "categoria": "deportes",
+      "color": "#0f172a",
+      "xmltv_id": "DSports.ar"
+    },
+    {
+      "id": "pakapaka",
+      "dial": 200,
+      "nombre": "Pakapaka",
+      "categoria": "infantiles",
+      "color": "#ea580c",
+      "xmltv_id": "Pakapaka.ar"
+    },
+    {
+      "id": "disney",
+      "dial": 201,
+      "nombre": "Disney Channel",
+      "categoria": "infantiles",
+      "color": "#2563eb",
+      "xmltv_id": "DisneyChannel.ar"
+    },
+    {
+      "id": "nick",
+      "dial": 202,
+      "nombre": "Nickelodeon",
+      "categoria": "infantiles",
+      "color": "#f97316",
+      "xmltv_id": "Nickelodeon.ar"
+    },
+    {
+      "id": "cartoon",
+      "dial": 203,
+      "nombre": "Cartoon Network",
+      "categoria": "infantiles",
+      "color": "#09090b",
+      "xmltv_id": "CartoonNetwork.ar"
+    },
+    {
+      "id": "dkids",
+      "dial": 205,
+      "nombre": "Discovery Kids",
+      "categoria": "infantiles",
+      "color": "#16a34a",
+      "xmltv_id": "DiscoveryKids.ar"
+    },
+    {
+      "id": "cinear",
+      "dial": 300,
+      "nombre": "CINE.AR",
+      "categoria": "cine_series",
+      "color": "#0369a1",
+      "xmltv_id": "CINEAR.ar"
+    },
+    {
+      "id": "tnt",
+      "dial": 306,
+      "nombre": "TNT",
+      "categoria": "cine_series",
+      "color": "#e11d48",
+      "xmltv_id": "TNT.ar"
+    },
+    {
+      "id": "warner",
+      "dial": 307,
+      "nombre": "Warner Channel",
+      "categoria": "cine_series",
+      "color": "#1d4ed8",
+      "xmltv_id": "WarnerChannel.ar"
+    },
+    {
+      "id": "universal",
+      "dial": 310,
+      "nombre": "Universal TV",
+      "categoria": "cine_series",
+      "color": "#0f172a",
+      "xmltv_id": "UniversalTV.ar"
+    },
+    {
+      "id": "space",
+      "dial": 315,
+      "nombre": "Space",
+      "categoria": "cine_series",
+      "color": "#4338ca",
+      "xmltv_id": "Space.ar"
+    },
+    {
+      "id": "discovery",
+      "dial": 401,
+      "nombre": "Discovery",
+      "categoria": "documentales",
+      "color": "#0284c7",
+      "xmltv_id": "DiscoveryChannel.ar"
+    },
+    {
+      "id": "natgeo",
+      "dial": 402,
+      "nombre": "Nat Geo",
+      "categoria": "documentales",
+      "color": "#eab308",
+      "xmltv_id": "NationalGeographic.ar"
+    },
+    {
+      "id": "history",
+      "dial": 403,
+      "nombre": "History",
+      "categoria": "documentales",
+      "color": "#b45309",
+      "xmltv_id": "History.ar"
+    },
+    {
+      "id": "elgourmet",
+      "dial": 409,
+      "nombre": "elgourmet",
+      "categoria": "documentales",
+      "color": "#be123c",
+      "xmltv_id": "ElGourmet.ar"
+    }
+  ]
+}

@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grilla TV Argentina — Aire, Cable, Premium & Internacionales (Flow)</title>
+  <style>
+    :root {
+      --bg: #f4f6fa;
+      --surface: #ffffff;
+      --surface-2: #eef2f7;
+      --border: #dce2ec;
+      --text: #111827;
+      --text-muted: #64748b;
+      --accent: #0ea5e9;
+      --accent-soft: rgba(14, 165, 233, 0.12);
+      --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+    html.dark {
+      --bg: #0b0f17;
+      --surface: #131a27;
+      --surface-2: #1b2436;
+      --border: #273349;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.15);
+      --shadow: 0 6px 22px rgba(0, 0, 0, 0.35);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      transition: background 0.2s, color 0.2s;
+    }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: var(--shadow);
+    }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      max-width: 1650px;
+      margin: 0 auto 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand-badge {
+      background: linear-gradient(135deg, #0284c7, #10b981);
+      color: #fff;
+      font-weight: 800;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      letter-spacing: 0.04em;
+    }
+    .brand h1 { font-size: 1.15rem; font-weight: 700; }
+    .brand small { display: block; font-size: 0.75rem; color: var(--text-muted); }
+    .controls { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    input[type="search"], select, button {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    input[type="search"] { cursor: text; min-width: 220px; }
+    button:hover { border-color: var(--accent); }
+    button.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      max-width: 1650px;
+      margin: 0 auto;
+    }
+    .tab-btn {
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .days-bar {
+      max-width: 1650px;
+      margin: 12px auto 0;
+      padding: 0 20px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .day-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    main { max-width: 1650px; margin: 14px auto 40px; padding: 0 20px; }
+
+    /* VISTA VERTICAL */
+    .grid-vertical {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(245px, 1fr));
+      gap: 14px;
+    }
+    .channel-col {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+    }
+    .channel-head {
+      padding: 11px 14px;
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      gap: 6px;
+    }
+    .dial-tag {
+      background: rgba(0,0,0,0.32);
+      padding: 2px 7px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      font-variant-numeric: tabular-nums;
+    }
+    .sub-tag {
+      display: block;
+      font-size: 0.69rem;
+      font-weight: 500;
+      opacity: 0.88;
+      margin-top: 3px;
+    }
+    .fav-star {
+      background: transparent;
+      border: none;
+      color: #fff;
+      font-size: 1.15rem;
+      padding: 0 4px;
+      cursor: pointer;
+    }
+    .prog-list { padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+    .prog-card {
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 8px 10px;
+      cursor: pointer;
+      transition: transform 0.12s;
+    }
+    .prog-card:hover { transform: translateY(-1px); }
+    .prog-time {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--accent);
+      display: flex;
+      justify-content: space-between;
+    }
+    .prog-title { font-size: 0.88rem; font-weight: 600; margin: 3px 0; }
+    .prog-genre {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 1px 6px;
+      border-radius: 4px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    /* VISTA HORIZONTAL EPG */
+    .epg-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow-x: auto;
+      box-shadow: var(--shadow);
+    }
+    .epg-row {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+      min-width: max-content;
+    }
+    .epg-channel-sticky {
+      position: sticky;
+      left: 0;
+      z-index: 10;
+      width: 215px;
+      min-width: 215px;
+      padding: 10px 12px;
+      color: #fff;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .epg-slots { display: flex; align-items: stretch; }
+    .epg-block {
+      border-right: 1px solid var(--border);
+      padding: 8px 10px;
+      background: var(--surface);
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .epg-block:hover { background: var(--surface-2); }
+
+    dialog {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 20px;
+      max-width: 480px;
+      width: 92%;
+      margin: auto;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+    }
+    dialog::backdrop { background: rgba(0,0,0,0.55); }
+    .empty-msg {
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      padding: 36px 20px;
+      text-align: center;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="top-bar">
+      <div class="brand">
+        <span class="brand-badge">FLOW EPG</span>
+        <div>
+          <h1>Grilla TV Argentina — Aire, Premium & Internacionales</h1>
+          <small id="status-update">Cargando catálogo...</small>
+        </div>
+      </div>
+      <div class="controls">
+        <input type="search" id="search-input" placeholder="Buscar programa, película, pack o país..." />
+        <select id="genre-filter">
+          <option value="">Todos los géneros</option>
+          <option value="Noticiero">Noticiero</option>
+          <option value="Deportivo">Deportivo</option>
+          <option value="Cine">Cine</option>
+          <option value="Serie / Ficción">Serie / Ficción</option>
+          <option value="Entretenimientos">Entretenimientos</option>
+          <option value="Documental">Documental</option>
+          <option value="Infantil">Infantil</option>
+        </select>
+        <button id="view-vertical" class="active">Vertical</button>
+        <button id="view-horizontal">Horizontal EPG</button>
+        <button id="theme-toggle" title="Cambiar tema">🌓 Tema</button>
+      </div>
+    </div>
+    <div class="tabs-row" id="category-tabs"></div>
+  </header>
+
+  <div class="days-bar">
+    <div class="day-pills" id="day-pills"></div>
+    <small id="count-info" style="color: var(--text-muted)"></small>
+  </div>
+
+  <main id="grid-container"></main>
+
+  <dialog id="detail-modal">
+    <div style="display:flex; justify-content:space-between; align-items:start; gap:10px; margin-bottom:10px;">
+      <div>
+        <small id="modal-channel" style="color:var(--accent); font-weight:700;"></small>
+        <h2 id="modal-title" style="font-size:1.15rem; margin-top:2px;"></h2>
+      </div>
+      <button onclick="document.getElementById('detail-modal').close()">✕</button>
+    </div>
+    <p id="modal-time" style="font-size:0.85rem; color:var(--text-muted); margin-bottom:10px;"></p>
+    <p id="modal-desc" style="font-size:0.92rem; line-height:1.5;"></p>
+  </dialog>
+
+  <script>
+    const DIAS = [
+      { id: "lunes", label: "Lunes" },
+      { id: "martes", label: "Martes" },
+      { id: "miercoles", label: "Miércoles" },
+      { id: "jueves", label: "Jueves" },
+      { id: "viernes", label: "Viernes" },
+      { id: "sabado", label: "Sábado" },
+      { id: "domingo", label: "Domingo" }
+    ];
+
+    let state = {
+      categorias: [],
+      canales: [],
+      cacheData: {},
+      categoriaActiva: "premium",
+      diaActivo: "lunes",
+      vista: "vertical",
+      busqueda: "",
+      genero: "",
+      favoritos: JSON.parse(localStorage.getItem("grilla_ar_favs_v2") || '["telefe","eltrece","hbo","univ_premiere","bbc_news","nhk_world","tve","rai_italia","tv5monde"]')
+    };
+
+    if (localStorage.getItem("grilla_ar_dark") === "1") {
+      document.documentElement.classList.add("dark");
+    }
+    document.getElementById("theme-toggle").onclick = () => {
+      document.documentElement.classList.toggle("dark");
+      localStorage.setItem("grilla_ar_dark", document.documentElement.classList.contains("dark") ? "1" : "0");
+    };
+
+    function toggleFav(canalId, e) {
+      e.stopPropagation();
+      if (state.favoritos.includes(canalId)) {
+        state.favoritos = state.favoritos.filter(id => id !== canalId);
+      } else {
+        state.favoritos.push(canalId);
+      }
+      localStorage.setItem("grilla_ar_favs_v2", JSON.stringify(state.favoritos));
+      render();
+    }
+
+    async function cargarCategoria(catId) {
+      if (catId === "favoritos") {
+        const catsNecesarias = [...new Set(
+          state.canales.filter(c => state.favoritos.includes(c.id)).map(c => c.categoria)
+        )];
+        await Promise.all(catsNecesarias.map(c => cargarCategoria(c)));
+        return;
+      }
+      if (state.cacheData[catId]) return;
+      try {
+        const res = await fetch(`data/${catId}.json`);
+        if (!res.ok) throw new Error("No disponible");
+        state.cacheData[catId] = await res.json();
+      } catch (err) {
+        state.cacheData[catId] = { actualizado: "Sin datos cargados aún", programacion: {} };
+      }
+    }
+
+    function obtenerProgramasCanal(canal) {
+      const bloque = state.cacheData[canal.categoria];
+      if (!bloque || !bloque.programacion || !bloque.programacion[canal.id]) return [];
+      return bloque.programacion[canal.id][state.diaActivo] || [];
+    }
+
+    function abrirDetalle(canal, prog) {
+      const extra = canal.etiqueta ? ` · ${canal.etiqueta}` : "";
+      document.getElementById("modal-channel").textContent = `Dial ${canal.dial} · ${canal.nombre}${extra}`;
+      document.getElementById("modal-title").textContent = prog.titulo;
+      document.getElementById("modal-time").textContent = `${prog.inicio}${prog.fin ? " a " + prog.fin : ""} · ${prog.genero}`;
+      document.getElementById("modal-desc").textContent = prog.descripcion || "Sin descripción adicional disponible en el feed EPG.";
+      document.getElementById("detail-modal").showModal();
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById("category-tabs");
+      tabsEl.innerHTML = state.categorias.map(cat => `
+        <button class="tab-btn ${state.categoriaActiva === cat.id ? "active" : ""}"
+                onclick="seleccionarCategoria('${cat.id}')">
+          ${cat.nombre} <span style="opacity:0.75;font-size:0.75rem;">(${cat.rango})</span>
+        </button>
+      `).join("");
+
+      const daysEl = document.getElementById("day-pills");
+      daysEl.innerHTML = DIAS.map(d => `
+        <button class="tab-btn ${state.diaActivo === d.id ? "active" : ""}"
+                onclick="state.diaActivo='${d.id}'; render();">
+          ${d.label}
+        </button>
+      `).join("");
+    }
+
+    function render() {
+      renderTabs();
+      const container = document.getElementById("grid-container");
+      const q = state.busqueda.trim().toLowerCase();
+
+      let canalesVisibles = state.categoriaActiva === "favoritos"
+        ? state.canales.filter(c => state.favoritos.includes(c.id))
+        : state.canales.filter(c => c.categoria === state.categoriaActiva);
+
+      canalesVisibles.sort((a, b) => a.dial - b.dial);
+
+      if (!canalesVisibles.length) {
+        container.innerHTML = `<div class="empty-msg">No hay canales seleccionados en esta vista. Tocá la estrella ★ en cualquier señal para agregarla a Favoritos.</div>`;
+        return;
+      }
+
+      let totalProgs = 0;
+
+      if (state.vista === "vertical") {
+        container.innerHTML = `<div class="grid-vertical">${canalesVisibles.map(canal => {
+          const esFav = state.favoritos.includes(canal.id);
+          const matchCanal = !q || canal.nombre.toLowerCase().includes(q) || (canal.etiqueta && canal.etiqueta.toLowerCase().includes(q));
+          const progs = obtenerProgramasCanal(canal).filter(p => {
+            const matchQ = matchCanal || p.titulo.toLowerCase().includes(q);
+            const matchG = !state.genero || p.genero === state.genero;
+            return matchQ && matchG;
+          });
+          totalProgs += progs.length;
+          return `
+            <section class="channel-col">
+              <div class="channel-head" style="background:${canal.color}">
+                <div>
+                  <span class="dial-tag">${canal.dial}</span>
+                  <span style="margin-left:6px;">${canal.nombre}</span>
+                  ${canal.etiqueta ? `<span class="sub-tag">${canal.etiqueta}</span>` : ""}
+                </div>
+                <button class="fav-star" onclick="toggleFav('${canal.id}', event)" title="Favorito">${esFav ? "★" : "☆"}</button>
+              </div>
+              <div class="prog-list">
+                ${progs.length ? progs.map(p => `
+                  <article class="prog-card" style="border-left-color:${canal.color}"
+                           onclick='abrirDetalle(${JSON.stringify(canal)}, ${JSON.stringify(p).replace(/'/g, "&apos;")})'>
+                    <div class="prog-time">
+                      <span>${p.inicio}${p.fin ? " – " + p.fin : ""}</span>
+                      <span>${p.duracion} min</span>
+                    </div>
+                    <div class="prog-title">${p.titulo}</div>
+                    <span class="prog-genre">${p.genero}</span>
+                  </article>
+                `).join("") : `<div style="padding:14px;text-align:center;color:var(--text-muted);font-size:0.82rem;">Sin emisiones cargadas para este día.<br><small>Ejecutá <code>scraper_flow_epg.py</code> para poblar la semana.</small></div>`}
+              </div>
+            </section>
+          `;
+        }).join("")}</div>`;
+      } else {
+        container.innerHTML = `<div class="epg-wrap">${canalesVisibles.map(canal => {
+          const esFav = state.favoritos.includes(canal.id);
+          const matchCanal = !q || canal.nombre.toLowerCase().includes(q) || (canal.etiqueta && canal.etiqueta.toLowerCase().includes(q));
+          const progs = obtenerProgramasCanal(canal).filter(p => {
+            const matchQ = matchCanal || p.titulo.toLowerCase().includes(q);
+            const matchG = !state.genero || p.genero === state.genero;
+            return matchQ && matchG;
+          });
+          totalProgs += progs.length;
+          return `
+            <div class="epg-row">
+              <div class="epg-channel-sticky" style="background:${canal.color}">
+                <div>
+                  <span><span class="dial-tag">${canal.dial}</span> ${canal.nombre}</span>
+                  ${canal.etiqueta ? `<span class="sub-tag">${canal.etiqueta}</span>` : ""}
+                </div>
+                <button class="fav-star" onclick="toggleFav('${canal.id}', event)">${esFav ? "★" : "☆"}</button>
+              </div>
+              <div class="epg-slots">
+                ${progs.length ? progs.map(p => {
+                  const widthPx = Math.max(135, (p.duracion || 60) * 2.4);
+                  return `
+                    <div class="epg-block" style="width:${widthPx}px"
+                         onclick='abrirDetalle(${JSON.stringify(canal)}, ${JSON.stringify(p).replace(/'/g, "&apos;")})'>
+                      <div class="prog-time"><span>${p.inicio}</span><span>${p.duracion}m</span></div>
+                      <div class="prog-title">${p.titulo}</div>
+                      <span class="prog-genre">${p.genero}</span>
+                    </div>
+                  `;
+                }).join("") : `<div class="epg-block" style="width:420px;color:var(--text-muted);font-size:0.82rem;">Sin datos cargados para este día.</div>`}
+              </div>
+            </div>
+          `;
+        }).join("")}</div>`;
+      }
+
+      document.getElementById("count-info").textContent = `${canalesVisibles.length} canales · ${totalProgs} programas`;
+    }
+
+    async function seleccionarCategoria(catId) {
+      state.categoriaActiva = catId;
+      await cargarCategoria(catId);
+      const infoCat = state.cacheData[catId];
+      if (infoCat && infoCat.actualizado) {
+        document.getElementById("status-update").textContent = `Actualizado: ${infoCat.actualizado}`;
+      }
+      render();
+    }
+
+    document.getElementById("search-input").oninput = e => { state.busqueda = e.target.value; render(); };
+    document.getElementById("genre-filter").onchange = e => { state.genero = e.target.value; render(); };
+    document.getElementById("view-vertical").onclick = () => {
+      state.vista = "vertical";
+      document.getElementById("view-vertical").classList.add("active");
+      document.getElementById("view-horizontal").classList.remove("active");
+      render();
+    };
+    document.getElementById("view-horizontal").onclick = () => {
+      state.vista = "horizontal";
+      document.getElementById("view-horizontal").classList.add("active");
+      document.getElementById("view-vertical").classList.remove("active");
+      render();
+    };
+
+    async function init() {
+      try {
+        const res = await fetch("canales_flow.json");
+        const cat = await res.json();
+        state.categorias = cat.categorias;
+        state.canales = cat.canales;
+        const hoyIdx = (new Date().getDay() + 6) % 7;
+        state.diaActivo = DIAS[hoyIdx].id;
+        await seleccionarCategoria("favoritos");
+      } catch (e) {
+        document.getElementById("status-update").textContent = "Abrí la carpeta con un servidor local (ej. python -m http.server) o subila a GitHub Pages.";
+      }
+    }
+    init();
+  </script>
+</body>
+</html>
