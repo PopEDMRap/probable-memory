@@ -1,179 +1,10 @@
 {
   "categoria": "deportes",
-  "actualizado": "2026-12-08 18:08 ART",
+  "actualizado": "2026-12-09 20:53 ART",
   "programacion": {
     "deportv": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "Despistados",
-          "genero": "Deportivo",
-          "descripcion": "Programa dedicado al mundo del automovilismo en Argentina y a nivel internacional."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "02:00",
-          "duracion": 60,
-          "titulo": "Recta principal",
-          "genero": "Deportivo",
-          "descripcion": "Las carreras más anticipadas directamente desde el lugar de la acción, con entrevistas a los pilotos y la información completa de las competencias del automovilismo."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "03:00",
-          "duracion": 60,
-          "titulo": "Capitanes",
-          "genero": "Deportivo",
-          "descripcion": "Una serie de charlas íntimas con los líderes que portaron la cinta en grandes equipos argentinos de distintos deportes. Un viaje para dimensionar la capacidad de liderazgo en la competencia de alto nivel."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "03:30",
-          "duracion": 30,
-          "titulo": "Leyendas XV",
-          "genero": "Documental",
-          "descripcion": "Un programa que resalta la historia de las figuras y los sucesos históricos del rugby argentino."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "Tierra de Fanáticos",
-          "genero": "Entretenimientos",
-          "descripcion": "Explorando los lugares en donde se aprecia el \"afuera\" y el \"adentro\" de cada disciplina deportiva. En el país, en las ciudades más grandes y en los pueblos más pequeños, se desarrollan actividades deportivas que trascienden las competencias."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "06:00",
-          "duracion": 120,
-          "titulo": "Levantamiento de Pesas : Campeonato Nacional de Pesas Concordia 2026: Día 2",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura del segundo día del Campeonato Nacional de Pesas Concordia 2026. Desde el Centro de Convenciones, en Concordia, Argentina."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "08:00",
-          "duracion": 120,
-          "titulo": "Levantamiento de Pesas : Campeonato Nacional de Pesas Concordia 2026: Día 4",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura del cuarto día del Campeonato Nacional de Pesas Concordia 2026. Desde el Centro de Convenciones, en Concordia, Argentina."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "10:00",
-          "duracion": 120,
-          "titulo": "Taekwondo : II Juegos Mundiales de Taekwon-Do ITF: Competencia júnior",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura de la competencia júnior de los Juegos Mundiales de Taekwon-Do ITF 2026. Desde el Campus de Maldonado, en Uruguay."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:00",
-          "duracion": 60,
-          "titulo": "DEPORTV textual : Fernando Ferrara",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevista con Fernando Ferrara, director técnico de la selección nacional de hockey sobre césped femenino."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "13:00",
-          "duracion": 120,
-          "titulo": "Baloncesto Argentino : FEBAMBA: Pinocho vs. El Talar",
-          "genero": "Deportivo",
-          "descripcion": "Segundo juego de las semifinales de la Liga Metropolitana Pre Federal 2026. Pinocho se enfrenta a El Talar. Desde el estadio Ernesto \"Pepe\" Magriarella, en Buenos Aires."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:00",
-          "duracion": 60,
-          "titulo": "Recta principal",
-          "genero": "Deportivo",
-          "descripcion": "Las carreras más anticipadas directamente desde el lugar de la acción, con entrevistas a los pilotos y la información completa de las competencias del automovilismo."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "DEPORTV Central",
-          "genero": "Noticiero",
-          "descripcion": "Informativo con un equipo de especialistas de distintas disciplinas, con las noticias más interesantes y el análisis de sus respectivos deportes."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "18:00",
-          "duracion": 180,
-          "titulo": "DeporTV + Tur",
-          "genero": "Deportivo",
-          "descripcion": "Un espacio de actualidad con contenidos de deporte nacional y de destinos turísticos argentinos."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "18:30",
-          "duracion": 30,
-          "titulo": "Escuela de boxeo",
-          "genero": "Deportivo",
-          "descripcion": "Los expertos se reúnen en el ring para redescubrir el deporte a través de la fusión de la práctica deportiva y el desarrollo personal."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "19:00",
-          "duracion": 30,
-          "titulo": "Abriendo pista : Chile MX 2026 Fecha 4",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recuento de los mejores momentos de la fecha 4 del Gran Nacional Chile MX 2026."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
-          "duracion": 60,
-          "titulo": "Despistados",
-          "genero": "Deportivo",
-          "descripcion": "Programa dedicado al mundo del automovilismo en Argentina y a nivel internacional."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "20:30",
-          "duracion": 30,
-          "titulo": "Deportv Gamer",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias actuales del gaming en Argentina."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "21:00",
-          "duracion": 30,
-          "titulo": "Abriendo pista : Rally de Marruecos 2026",
-          "genero": "Deportivo",
-          "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:15",
-          "duracion": 15,
-          "titulo": "Somos futbolistas",
-          "genero": "Deportivo",
-          "descripcion": "Una recopilación de entrevistas únicas a los protagonistas de la manifestación deportiva y cultural de mayor influencia en el territorio argentino: El fútbol."
-        },
-        {
-          "inicio": "21:15",
-          "fin": "23:30",
-          "duracion": 135,
-          "titulo": "Baloncesto Liga Argentina : El Ceibo (SF) vs. Unión (SF)",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la temporada regular 2026-27 de la Liga Argentina. El Ceibo de San Francisco recibe al Unión de Santa Fe en la Conferencia Norte. Desde el estadio Antonio Cena, en Córdoba."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:00",
-          "duracion": 30,
-          "titulo": "Última vuelta",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio dispuesto para la revisión de lo mejor de las carreras del fin de semana, además del clásico debate y destacados informes."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:00",
@@ -332,8 +163,8 @@
           "fin": "00:00",
           "duracion": 30,
           "titulo": "Abriendo pista : Rally de Marruecos 2026",
-          "genero": "Deportivo",
-          "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación."
+          "genero": "Entretenimientos",
+          "descripcion": "Los momentos más destacados del Rally de Marruecos, parte del Campeonato Mundial de Rally-Raid 2026. Disputado del 28 de septiembre al 3 de octubre de 2026."
         }
       ],
       "jueves": [
@@ -438,8 +269,8 @@
           "fin": "13:00",
           "duracion": 30,
           "titulo": "Abriendo pista : Rally de Marruecos 2026",
-          "genero": "Deportivo",
-          "descripcion": "Lo mejor del rally y el deporte de motor a lo largo y a lo ancho de la República Argentina. Además, perfiles de corredores de varias provincias del país, así como también una extensa cobertura del Campeonato Argentino de Navegación."
+          "genero": "Entretenimientos",
+          "descripcion": "Los momentos más destacados del Rally de Marruecos, parte del Campeonato Mundial de Rally-Raid 2026. Disputado del 28 de septiembre al 3 de octubre de 2026."
         },
         {
           "inicio": "13:00",
@@ -456,160 +287,168 @@
           "titulo": "DEPORTV Central",
           "genero": "Noticiero",
           "descripcion": "Informativo con un equipo de especialistas de distintas disciplinas, con las noticias más interesantes y el análisis de sus respectivos deportes."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "18:00",
+          "duracion": 180,
+          "titulo": "DeporTV + Tur",
+          "genero": "Deportivo",
+          "descripcion": "Un espacio de actualidad con contenidos de deporte nacional y de destinos turísticos argentinos."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "19:00",
+          "duracion": 60,
+          "titulo": "Sale X3",
+          "genero": "Noticiero",
+          "descripcion": "El programa con las últimas noticias y acontecimientos del mundo del pádel."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:00",
+          "duracion": 60,
+          "titulo": "Despistados",
+          "genero": "Deportivo",
+          "descripcion": "Programa dedicado al mundo del automovilismo en Argentina y a nivel internacional."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "21:45",
+          "duracion": 105,
+          "titulo": "Handball femenino : Primera División: Final",
+          "genero": "Deportivo",
+          "descripcion": "Cobertura de la final del Torneo Súper 8, 2026 de la Primera División Damas. Desde La Casa del Handball, en Buenos Aires."
+        },
+        {
+          "inicio": "21:45",
+          "fin": "23:30",
+          "duracion": 105,
+          "titulo": "Handball : Primera División: Final",
+          "genero": "Deportivo",
+          "descripcion": "Cobertura de la final del Torneo Súper 8, 2026 de la Primera División Caballeros. Desde La Casa del Handball, en Buenos Aires."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "00:00",
+          "duracion": 30,
+          "titulo": "Deportv Gamer",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias actuales del gaming en Argentina."
         }
       ],
-      "viernes": [],
-      "sabado": [],
-      "domingo": []
-    },
-    "tyc": {
-      "lunes": [],
-      "martes": [
+      "viernes": [
         {
           "inicio": "00:00",
           "fin": "01:00",
           "duracion": 60,
-          "titulo": "Sportia",
+          "titulo": "Despistados",
           "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "descripcion": "Programa dedicado al mundo del automovilismo en Argentina y a nivel internacional."
         },
         {
           "inicio": "01:00",
           "fin": "02:00",
           "duracion": 60,
-          "titulo": "Carburando PGM",
-          "genero": "Entretenimientos",
-          "descripcion": "El repaso de toda la actividad del fin de semana, con invitados, entrevistas, imágenes exclusivas y toda la pasión de los fierros como solo puede mostrar el equipo Carburando."
+          "titulo": "Recta principal",
+          "genero": "Deportivo",
+          "descripcion": "Las carreras más anticipadas directamente desde el lugar de la acción, con entrevistas a los pilotos y la información completa de las competencias del automovilismo."
         },
         {
           "inicio": "02:00",
           "fin": "03:00",
           "duracion": 60,
-          "titulo": "Sportia",
+          "titulo": "Capitanes",
           "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "descripcion": "Una serie de charlas íntimas con los líderes que portaron la cinta en grandes equipos argentinos de distintos deportes. Un viaje para dimensionar la capacidad de liderazgo en la competencia de alto nivel."
         },
         {
           "inicio": "03:00",
+          "fin": "03:30",
+          "duracion": 30,
+          "titulo": "Leyendas XV",
+          "genero": "Documental",
+          "descripcion": "Un programa que resalta la historia de las figuras y los sucesos históricos del rugby argentino."
+        },
+        {
+          "inicio": "03:30",
           "fin": "04:00",
-          "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "duracion": 30,
+          "titulo": "Tierra de Fanáticos",
+          "genero": "Entretenimientos",
+          "descripcion": "Explorando los lugares en donde se aprecia el \"afuera\" y el \"adentro\" de cada disciplina deportiva. En el país, en las ciudades más grandes y en los pueblos más pequeños, se desarrollan actividades deportivas que trascienden las competencias."
         },
         {
           "inicio": "04:00",
-          "fin": "05:00",
-          "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
-        },
-        {
-          "inicio": "05:00",
           "fin": "06:00",
-          "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "duracion": 120,
+          "titulo": "Levantamiento de Pesas : Campeonato Nacional: Categoría 77A y 86A Femenino",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura de las categorías femeninas 77A y 86A del Campeonato Nacional Concordia 2026. Desde el Centro de Convenciones Concordia."
         },
         {
           "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
-        },
-        {
-          "inicio": "07:00",
           "fin": "08:00",
-          "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "duracion": 120,
+          "titulo": "Levantamiento de Pesas : Campeonato Nacional de Pesas Concordia 2026: Día 6",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura de un evento de levantamiento de pesas alrededor del mundo."
         },
         {
           "inicio": "08:00",
           "fin": "09:00",
           "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "titulo": "DEPORTV textual : Fernando Ferrara",
+          "genero": "Entretenimientos",
+          "descripcion": "Entrevista con Fernando Ferrara, director técnico de la selección nacional de hockey sobre césped femenino."
         },
         {
           "inicio": "09:00",
-          "fin": "11:00",
-          "duracion": 120,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "Abriendo pista : Rally de Marruecos 2026",
+          "genero": "Entretenimientos",
+          "descripcion": "Los momentos más destacados del Rally de Marruecos, parte del Campeonato Mundial de Rally-Raid 2026. Disputado del 28 de septiembre al 3 de octubre de 2026."
         },
         {
-          "inicio": "11:00",
-          "fin": "13:00",
-          "duracion": 120,
-          "titulo": "Estudio fútbol",
+          "inicio": "09:30",
+          "fin": "11:15",
+          "duracion": 105,
+          "titulo": "Handball femenino : Primera División: Final",
           "genero": "Deportivo",
-          "descripcion": "Los estilos bien definidos le ponen pimienta al mediodía. Análisis, entrevistas, móviles y el debate futbolero de la mesa más picante de la TV de Argentina."
+          "descripcion": "Cobertura de la final del Torneo Súper 8, 2026 de la Primera División Damas. Desde La Casa del Handball, en Buenos Aires."
+        },
+        {
+          "inicio": "11:15",
+          "fin": "13:00",
+          "duracion": 105,
+          "titulo": "Handball : Primera División: Final",
+          "genero": "Deportivo",
+          "descripcion": "Cobertura de la final del Torneo Súper 8, 2026 de la Primera División Caballeros. Desde La Casa del Handball, en Buenos Aires."
         },
         {
           "inicio": "13:00",
-          "fin": "15:00",
-          "duracion": 120,
-          "titulo": "Dale al medio",
-          "genero": "Deportivo",
-          "descripcion": "Ariel Rodríguez y su equipo explican la actualidad de la Liga Profesional y las copas internacionales."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "17:00",
-          "duracion": 120,
-          "titulo": "Líbero",
-          "genero": "Entretenimientos",
-          "descripcion": "La mirada de los analistas más destacados en un espacio que combina información, debate, actualidad y los informes más originales."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "19:00",
-          "duracion": 120,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "21:00",
-          "duracion": 120,
-          "titulo": "Presión alta",
-          "genero": "Deportivo",
-          "descripcion": "Análisis, polémica y debate sobre los temas más calientes del día a día del fútbol argentino."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:00",
+          "fin": "14:00",
           "duracion": 60,
-          "titulo": "Hay Equipo",
-          "genero": "Entretenimientos",
-          "descripcion": "Varios periodistas desafían a los futbolistas con diversos temas y con humor."
+          "titulo": "Recta principal",
+          "genero": "Deportivo",
+          "descripcion": "Las carreras más anticipadas directamente desde el lugar de la acción, con entrevistas a los pilotos y la información completa de las competencias del automovilismo."
         },
         {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "La noche de TyC Sports",
+          "inicio": "14:00",
+          "fin": "14:30",
+          "duracion": 30,
+          "titulo": "Paradeportes",
           "genero": "Deportivo",
-          "descripcion": "El equipo que analiza con un toque distinto todo lo que dejó la jornada del fútbol argentino. Con información, polémicas, actualidad, notas y el debate futbolero más apasionado."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
-          "duracion": 60,
-          "titulo": "Sportia",
-          "genero": "Deportivo",
-          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+          "descripcion": "Cobertura de la actualidad en los deportes adaptados y el análisis de la trayectoria de los grandes íconos deportivos."
         }
       ],
+      "sabado": [],
+      "domingo": []
+    },
+    "tyc": {
+      "lunes": [],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:00",
@@ -844,208 +683,152 @@
           "titulo": "Dale al medio",
           "genero": "Deportivo",
           "descripcion": "Ariel Rodríguez y su equipo explican la actualidad de la Liga Profesional y las copas internacionales."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "17:00",
+          "duracion": 120,
+          "titulo": "Líbero",
+          "genero": "Entretenimientos",
+          "descripcion": "La mirada de los analistas más destacados en un espacio que combina información, debate, actualidad y los informes más originales."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "19:00",
+          "duracion": 120,
+          "titulo": "Sportia",
+          "genero": "Deportivo",
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "21:00",
+          "duracion": 120,
+          "titulo": "Presión alta",
+          "genero": "Deportivo",
+          "descripcion": "Análisis, polémica y debate sobre los temas más calientes del día a día del fútbol argentino."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "22:00",
+          "duracion": 60,
+          "titulo": "Líbero : Ariel Ortega; Kily González",
+          "genero": "Entretenimientos",
+          "descripcion": "El \"Burrito\" repasó su carrera, destacando la humildad de Maradona en el Mundial de 1994. Cristian \"Kily\" González reveló que estuvo a punto de fichar por el Real Madrid, pero lo rechazó cuando Diego Maradona lo llamó para llevarlo a Boca Juniors."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "00:00",
+          "duracion": 120,
+          "titulo": "La noche de TyC Sports",
+          "genero": "Deportivo",
+          "descripcion": "El equipo que analiza con un toque distinto todo lo que dejó la jornada del fútbol argentino. Con información, polémicas, actualidad, notas y el debate futbolero más apasionado."
         }
       ],
-      "viernes": [],
-      "sabado": [],
-      "domingo": []
-    },
-    "espn2": {
-      "lunes": [],
-      "martes": [
+      "viernes": [
         {
-          "inicio": "01:15",
-          "fin": "02:15",
+          "inicio": "00:00",
+          "fin": "01:00",
           "duracion": 60,
-          "titulo": "Bundesliga Highlights Show",
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la Bundesliga, la principal competencia de fútbol de Alemania, en la que los clubes profesionales compiten por la victoria."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
-          "inicio": "02:15",
-          "fin": "03:15",
+          "inicio": "01:00",
+          "fin": "02:00",
           "duracion": 60,
-          "titulo": "Italian Serie A Highlights",
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la jornada del fútbol Italiano."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
-          "inicio": "03:15",
-          "fin": "03:45",
-          "duracion": 30,
-          "titulo": "FIM Road Racing World Championship Highlights",
-          "genero": "Entretenimientos",
-          "descripcion": "Recopilación de los momentos más emocionantes de las carreras del campeonato mundial de motociclismo."
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "Sportia",
+          "genero": "Deportivo",
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
-          "inicio": "03:45",
+          "inicio": "03:00",
           "fin": "04:00",
-          "duracion": 15,
-          "titulo": "Fútbol internacional : PSG: Campeón UEFA Champions League 2025-2026",
+          "duracion": 60,
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "El Paris Saint-Germain (PSG) se coronó campeón de la UEFA Champions League 2025-2026 al derrotar al Arsenal 4-3 en tanda de penales. Disputado el 30 de mayo de 2026."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "04:00",
-          "fin": "04:30",
-          "duracion": 30,
-          "titulo": "Goles de la Ligue 1 : Goles de la Ligue 1: 2025-2026",
-          "genero": "Serie / Ficción",
-          "descripcion": "Las jugadas y anotaciones más destacadas de la temporada 2025-26 de la Ligue 1."
-        },
-        {
-          "inicio": "04:30",
           "fin": "05:00",
-          "duracion": 30,
-          "titulo": "Fútbol LaLiga : Goles de LaLiga 2026-27",
+          "duracion": 60,
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Recopilación de los mejores goles de la temporada 2026-27 de LaLiga."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "05:00",
           "fin": "06:00",
           "duracion": 60,
-          "titulo": "Italian Serie A Highlights",
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la jornada del fútbol Italiano."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "06:00",
           "fin": "07:00",
           "duracion": 60,
-          "titulo": "ESPN F10",
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Los fines de semana se llenan de fútbol. Tras la finalización del partido de la fecha de la Copa de la Liga Profesional del fútbol argentino, llega el mejor análisis."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "07:00",
-          "fin": "07:30",
-          "duracion": 30,
-          "titulo": "Goles de la Ligue 1 : Goles de la Ligue 1: 2025-2026",
-          "genero": "Serie / Ficción",
-          "descripcion": "Las jugadas y anotaciones más destacadas de la temporada 2025-26 de la Ligue 1."
-        },
-        {
-          "inicio": "07:30",
           "fin": "08:00",
-          "duracion": 30,
-          "titulo": "UEFA Champions League Weekly",
-          "genero": "Entretenimientos",
-          "descripcion": "Momentos destacados, entrevistas y toda la información de la jornada semanal de la UEFA Champions League."
+          "duracion": 60,
+          "titulo": "Sportia",
+          "genero": "Deportivo",
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "08:00",
           "fin": "09:00",
           "duracion": 60,
-          "titulo": "Bundesliga Highlights Show",
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la Bundesliga, la principal competencia de fútbol de Alemania, en la que los clubes profesionales compiten por la victoria."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "09:00",
-          "fin": "09:30",
-          "duracion": 30,
-          "titulo": "FIM Road Racing World Championship Highlights",
-          "genero": "Entretenimientos",
-          "descripcion": "Recopilación de los momentos más emocionantes de las carreras del campeonato mundial de motociclismo."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "Fútbol LaLiga : Goles de LaLiga 2026-27",
-          "genero": "Deportivo",
-          "descripcion": "Recopilación de los mejores goles de la temporada 2026-27 de LaLiga."
-        },
-        {
-          "inicio": "10:00",
           "fin": "11:00",
-          "duracion": 60,
-          "titulo": "Italian Serie A Highlights",
+          "duracion": 120,
+          "titulo": "Sportia",
           "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la jornada del fútbol Italiano."
+          "descripcion": "Toda la actualidad del fútbol argentino, móviles en cada club, las novedades de último momento y las voces de los protagonistas."
         },
         {
           "inicio": "11:00",
-          "fin": "12:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "12:00",
           "fin": "13:00",
-          "duracion": 60,
-          "titulo": "ESPN Compact : Premier League: Chelsea vs. Liverpool",
-          "genero": "Entretenimientos",
-          "descripcion": "Los momentos más destacados de la rivalidad Chelsea-Liverpool en la jornada 14 de la Premier League 2026-27. Desde el Stamford Bridge, en Londres. Disputado el 5 de diciembre de 2026."
+          "duracion": 120,
+          "titulo": "Estudio fútbol",
+          "genero": "Deportivo",
+          "descripcion": "Los estilos bien definidos le ponen pimienta al mediodía. Análisis, entrevistas, móviles y el debate futbolero de la mesa más picante de la TV de Argentina."
         },
         {
           "inicio": "13:00",
-          "fin": "14:00",
-          "duracion": 60,
-          "titulo": "Bundesliga Highlights Show",
-          "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la Bundesliga, la principal competencia de fútbol de Alemania, en la que los clubes profesionales compiten por la victoria."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "UEFA Champions League Weekly",
-          "genero": "Entretenimientos",
-          "descripcion": "Momentos destacados, entrevistas y toda la información de la jornada semanal de la UEFA Champions League."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "16:40",
-          "duracion": 130,
-          "titulo": "Fútbol UEFA Champions League : Viking vs. Feyenoord",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Viking busca zona de clasificación y Feyenoord romper su racha de tres derrotas."
-        },
-        {
-          "inicio": "16:40",
-          "fin": "18:55",
-          "duracion": 135,
-          "titulo": "Fútbol UEFA Champions League : Manchester United vs. RB Leipzig",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Los Red Devils buscan ganar tras empatar y Leipzig mantenerse en zona de clasificación."
-        },
-        {
-          "inicio": "18:55",
-          "fin": "20:30",
-          "duracion": 95,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "22:30",
+          "fin": "15:00",
           "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Barcelona vs. Manchester City",
+          "titulo": "Dale al medio",
           "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Barcelona busca el liderato y los Citizens mantenerse en zona de clasificación directa."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "23:30",
-          "duracion": 60,
-          "titulo": "ESPN Compact : UEFA Champions League: Roma vs. Sporting Lisboa",
-          "genero": "Deportivo",
-          "descripcion": "Compacto de la jornada 6 de la fase de liga de la UEFA Champions League 2026-27. Disputado el 8 de diciembre de 2026."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:30",
-          "duracion": 60,
-          "titulo": "UEFA Champions League Highlights",
-          "genero": "Entretenimientos",
-          "descripcion": "Resultados y las mejores jugadas de la Copa UEFA de clubes Campeones."
+          "descripcion": "Ariel Rodríguez y su equipo explican la actualidad de la Liga Profesional y las copas internacionales."
         }
       ],
+      "sabado": [],
+      "domingo": []
+    },
+    "espn2": {
+      "lunes": [],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:30",
@@ -1288,160 +1071,168 @@
           "titulo": "Inside Serie A",
           "genero": "Serie / Ficción",
           "descripcion": "Un repaso a las mejores previas y a todo el contenido de la Serie A de Italia."
-        }
-      ],
-      "viernes": [],
-      "sabado": [],
-      "domingo": []
-    },
-    "espn": {
-      "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
         },
         {
-          "inicio": "01:00",
-          "fin": "02:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "03:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "04:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "05:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "06:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "08:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "09:00",
-          "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "11:00",
-          "duracion": 120,
-          "titulo": "Buen día ESPN",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura de la actualidad deportiva con entrevistas, protagonistas y la mejor onda."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "13:00",
-          "duracion": 120,
-          "titulo": "ESPN F12",
-          "genero": "Deportivo",
-          "descripcion": "Una nueva propuesta informativa a puro fútbol con un panel destacado. Además, periodistas en vivo desde los entrenamientos de los equipos más destacados del fútbol argentino."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "15:00",
-          "duracion": 120,
-          "titulo": "ESPN F90",
-          "genero": "Entretenimientos",
-          "descripcion": "Un clásico de la televisión con toda la actualidad, el mejor análisis y un muy rico debate futbolístico."
-        },
-        {
-          "inicio": "15:00",
+          "inicio": "14:30",
           "fin": "16:40",
-          "duracion": 100,
-          "titulo": "ESPN F3",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación deportiva dedicada a la agenda futbolística, resúmenes, análisis y seguimientos que dan de qué hablar."
+          "duracion": 130,
+          "titulo": "Fútbol UEFA Europa League : Jagiellonia Bialystok vs. Crystal Palace",
+          "genero": "Deportivo",
+          "descripcion": "Sexta jornada de la UEFA Europa League 2026-27. Jagiellonia Bialystok se enfrenta a Crystal Palace. Desde el Estadio Municipal de Bialystok, en Polonia."
         },
         {
           "inicio": "16:40",
           "fin": "18:55",
           "duracion": 135,
-          "titulo": "Fútbol UEFA Champions League : Barcelona vs. Manchester City",
+          "titulo": "Fútbol UEFA Europa League : Benfica vs. OFI Creta",
           "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Barcelona busca el liderato y los Citizens mantenerse en zona de clasificación directa."
+          "descripcion": "Toda la acción de la jornada 6 de la UEFA Europa League 2026-27. Benfica (Portugal) recibe a OFI (Grecia). Desde el Estádio da Luz, en Lisboa, Portugal."
         },
         {
           "inicio": "18:55",
-          "fin": "20:30",
-          "duracion": 95,
-          "titulo": "Equipo F",
+          "fin": "20:50",
+          "duracion": 115,
+          "titulo": "Hockey sobre césped FIH Pro League : Argentina vs. Gran Bretaña",
+          "genero": "Cine",
+          "descripcion": "Acción de la primera ronda del FIH Pro League masculina 2026-27. Desde el Estadio Soledad García, en Córdoba."
+        },
+        {
+          "inicio": "20:50",
+          "fin": "21:30",
+          "duracion": 40,
+          "titulo": "FIH Pro League Intergame",
           "genero": "Entretenimientos",
-          "descripcion": "El debate de cada fecha llega a la pantalla. El mejor equipo para analizar todo lo que pasó el fin de semana."
+          "descripcion": "Intervalo entre partidos de la FIH Pro League."
         },
         {
-          "inicio": "20:30",
-          "fin": "22:00",
-          "duracion": 90,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+          "inicio": "21:30",
+          "fin": "23:20",
+          "duracion": 110,
+          "titulo": "Hockey sobre césped FIH Pro League femenina : Argentina vs. Gran Bretaña",
+          "genero": "Cine",
+          "descripcion": "Acción de la primera ronda del FIH Pro League femenina 2026-27. Desde el Estadio Municipal de Hockey de Córdoba."
         },
         {
-          "inicio": "22:00",
-          "fin": "23:00",
+          "inicio": "23:20",
+          "fin": "00:22",
+          "duracion": 62,
+          "titulo": "UEFA Europa League Highlights",
+          "genero": "Deportivo",
+          "descripcion": "Un análisis completo con los momentos destacados de los últimos partidos de la UEFA Europa League, la segunda competición internacional de fútbol europeo más importante."
+        }
+      ],
+      "viernes": [
+        {
+          "inicio": "00:22",
+          "fin": "00:55",
+          "duracion": 33,
+          "titulo": "F Táctico",
+          "genero": "Deportivo",
+          "descripcion": "Análisis detallados de jugadores profesionales, equipos, entrenadores y su trayectoria deportiva en el fútbol."
+        },
+        {
+          "inicio": "00:55",
+          "fin": "02:00",
+          "duracion": 65,
+          "titulo": "El Show de la F1",
+          "genero": "Deportivo",
+          "descripcion": "Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "04:00",
+          "duracion": 120,
+          "titulo": "Fútbol UEFA Europa League : Benfica vs. OFI Creta",
+          "genero": "Deportivo",
+          "descripcion": "Toda la acción de la jornada 6 de la UEFA Europa League 2026-27. Benfica (Portugal) recibe a OFI (Grecia). Desde el Estádio da Luz, en Lisboa, Portugal."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "04:30",
+          "duracion": 30,
+          "titulo": "F Táctico",
+          "genero": "Deportivo",
+          "descripcion": "Análisis detallados de jugadores profesionales, equipos, entrenadores y su trayectoria deportiva en el fútbol."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "05:00",
+          "duracion": 30,
+          "titulo": "Racing on the Edge",
+          "genero": "Deportivo",
+          "descripcion": "Racing on the Edge trae algo de luz sobre la liga de regatas más rápida del mundo."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "06:00",
           "duracion": 60,
-          "titulo": "SportsCenter",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+          "titulo": "El Show de la F1",
+          "genero": "Deportivo",
+          "descripcion": "Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio."
         },
         {
-          "inicio": "23:00",
-          "fin": "00:00",
+          "inicio": "06:00",
+          "fin": "07:00",
           "duracion": 60,
           "titulo": "ESPN F10",
           "genero": "Deportivo",
           "descripcion": "Los fines de semana se llenan de fútbol. Tras la finalización del partido de la fecha de la Copa de la Liga Profesional del fútbol argentino, llega el mejor análisis."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:30",
+          "duracion": 30,
+          "titulo": "Bundesliga Preview Show",
+          "genero": "Deportivo",
+          "descripcion": "Programa de especialistas dedicados a analizar cómo se presentan las fechas de la Bundesliga y sus equipos."
+        },
+        {
+          "inicio": "07:30",
+          "fin": "08:30",
+          "duracion": 60,
+          "titulo": "ESPN Compact : UEFA Europa League: Hapoel Beer-Sheva vs. Juventus",
+          "genero": "Deportivo",
+          "descripcion": "Compacto de la jornada 6 de la fase de liga de la UEFA Europa League 2026-27. Disputado el 10 de diciembre de 2026."
+        },
+        {
+          "inicio": "08:30",
+          "fin": "09:30",
+          "duracion": 60,
+          "titulo": "ESPN Compact : UEFA Europa League: Milan vs. Sunderland",
+          "genero": "Deportivo",
+          "descripcion": "Compacto de la jornada 6 de la fase de liga de la UEFA Europa League 2026-27. Disputado el 10 de diciembre de 2026."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "Acción de la NBA",
+          "genero": "Deportivo",
+          "descripcion": "Programa semanal con reportajes, entrevistas y toda la información de la liga de baloncesto más espectacular: la NBA. Incluye resúmenes de los partidos de la jornada y entrevistas a los personajes más destacados."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "14:00",
+          "duracion": 240,
+          "titulo": "Tenis Next Gen ATP Finals 2026 : Round Robin, Día 3",
+          "genero": "Deportivo",
+          "descripcion": ""
+        },
+        {
+          "inicio": "14:00",
+          "fin": "15:48",
+          "duracion": 108,
+          "titulo": "Hockey sobre césped FIH Pro League femenina : Argentina vs. Gran Bretaña",
+          "genero": "Cine",
+          "descripcion": "Acción de la primera ronda del FIH Pro League femenina 2026-27. Desde el Estadio Municipal de Hockey de Córdoba."
         }
       ],
+      "sabado": [],
+      "domingo": []
+    },
+    "espn": {
+      "lunes": [],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:00",
@@ -1684,160 +1475,160 @@
           "titulo": "ESPN F90",
           "genero": "Entretenimientos",
           "descripcion": "Un clásico de la televisión con toda la actualidad, el mejor análisis y un muy rico debate futbolístico."
-        }
-      ],
-      "viernes": [],
-      "sabado": [],
-      "domingo": []
-    },
-    "espn3": {
-      "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:30",
-          "fin": "01:30",
-          "duracion": 60,
-          "titulo": "ESPN Compact : Premier League: Chelsea vs. Liverpool",
-          "genero": "Entretenimientos",
-          "descripcion": "Los momentos más destacados de la rivalidad Chelsea-Liverpool en la jornada 14 de la Premier League 2026-27. Desde el Stamford Bridge, en Londres. Disputado el 5 de diciembre de 2026."
         },
         {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "UEFA Champions League Weekly",
-          "genero": "Entretenimientos",
-          "descripcion": "Momentos destacados, entrevistas y toda la información de la jornada semanal de la UEFA Champions League."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "04:00",
-          "duracion": 120,
-          "titulo": "ESPN KnockOut : Ángel Patrón Cruz vs. José García Rodríguez",
-          "genero": "Entretenimientos",
-          "descripcion": "Trifulca de peso pluma pactada a 10 asaltos. Ángel Patrón Cruz (20-0-0, 15 KO) choca puños con José García Rodríguez (15-3-3, 14 KO). Desde el Centro de Convenciones Yucatán Siglo XXI."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "06:00",
-          "duracion": 120,
-          "titulo": "Fútbol LaLiga : Barcelona vs. Celta Vigo",
-          "genero": "Deportivo",
-          "descripcion": "Jornada 15 de la temporada 2026-27 de LaLiga. Barcelona se enfrenta a Celta. Desde el estadio Camp Nou."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "Equipo Scrum",
-          "genero": "Entretenimientos",
-          "descripcion": "Lo mejor del mundo del Rugby en este especial que resume los acontecimientos más recientes."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "09:00",
-          "duracion": 120,
-          "titulo": "Rugby Top 14 de Francia : Stade Toulousain vs. Racing 92",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura de los partidos del campeonato Top 14 de Francia."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:30",
-          "duracion": 30,
-          "titulo": "Racing on the Edge",
-          "genero": "Deportivo",
-          "descripcion": "Racing on the Edge trae algo de luz sobre la liga de regatas más rápida del mundo."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "Aguas arriba",
-          "genero": "Entretenimientos",
-          "descripcion": "La experiencia de la pesca con mosca en Latinoamérica. La búsqueda de truchas en la Patagonia, \"sea trout\" y salmones en Chile, dorados en el norte de Argentina y las magníficas especies como \"bonefish"
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:00",
-          "duracion": 60,
-          "titulo": "ESPN Compact : Premier League: Tottenham Hotspur vs. Arsenal",
-          "genero": "Entretenimientos",
-          "descripcion": "Los momentos más destacados del partido de la jornada 14 de la Premier League 2026-27. Tottenham Hotspur recibe a Arsenal. Desde el Estadio Tottenham Hotspur, en Londres. Disputado el 6 de diciembre de 2026."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "12:00",
-          "duracion": 60,
-          "titulo": "UEFA Europa & Conference League Magazine",
-          "genero": "Noticiero",
-          "descripcion": "Noticias, entrevistas, momentos destacados, historias y análisis de los equipos de la UEFA Europa League y la UEFA Conference League."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "Italian Serie A Highlights",
-          "genero": "Deportivo",
-          "descripcion": "Lo más destacado de la jornada del fútbol Italiano."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "15:05",
-          "duracion": 125,
-          "titulo": "Rugby Top 14 de Francia : Stade Toulousain vs. Racing 92",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura de los partidos del campeonato Top 14 de Francia."
-        },
-        {
-          "inicio": "15:05",
-          "fin": "16:08",
-          "duracion": 63,
-          "titulo": "Equipo Scrum",
-          "genero": "Entretenimientos",
-          "descripcion": "Lo mejor del mundo del Rugby en este especial que resume los acontecimientos más recientes."
-        },
-        {
-          "inicio": "16:08",
+          "inicio": "14:30",
           "fin": "16:40",
-          "duracion": 32,
-          "titulo": "Goles de la Ligue 1 : Goles de la Ligue 1: 2025-2026",
-          "genero": "Serie / Ficción",
-          "descripcion": "Las jugadas y anotaciones más destacadas de la temporada 2025-26 de la Ligue 1."
+          "duracion": 130,
+          "titulo": "Fútbol UEFA Europa League : Hapoel Beer Sheva vs. Juventus",
+          "genero": "Deportivo",
+          "descripcion": "Sexta jornada de la UEFA Europa League 2026-27. Hapoel Beer Sheva se enfrenta a Juventus. Desde el Superbet Arena-Giulesti, en Bucarest, Rumania."
         },
         {
           "inicio": "16:40",
-          "fin": "19:00",
-          "duracion": 140,
-          "titulo": "Fútbol UEFA Champions League : Roma vs. Sporting Club de Portugal",
+          "fin": "18:55",
+          "duracion": 135,
+          "titulo": "Fútbol UEFA Europa League : AC Milan vs. Sunderland",
           "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Roma busca zona de clasificación y Sporting el top 8."
+          "descripcion": "Acción de la jornada 6 de la UEFA Europa League 2026-27. AC Milan recibe a Sunderland. Desde el Stadio Giuseppe Meazza, en Milán, Italia."
         },
         {
-          "inicio": "19:00",
-          "fin": "21:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Viking vs. Feyenoord",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Viking busca zona de clasificación y Feyenoord romper su racha de tres derrotas."
+          "inicio": "18:55",
+          "fin": "20:30",
+          "duracion": 95,
+          "titulo": "Equipo F",
+          "genero": "Entretenimientos",
+          "descripcion": "El debate de cada fecha llega a la pantalla. El mejor equipo para analizar todo lo que pasó el fin de semana."
         },
         {
-          "inicio": "21:00",
+          "inicio": "20:30",
+          "fin": "22:00",
+          "duracion": 90,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "22:00",
           "fin": "23:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Napoli vs. Club Brujas",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Napoli busca zona de clasificación y Brujas ganar tras perder."
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
         },
         {
           "inicio": "23:00",
           "fin": "00:00",
           "duracion": 60,
-          "titulo": "FIA Fórmula 2 : Isla de Yas: Carrera esprint",
-          "genero": "Entretenimientos",
-          "descripcion": "Cobertura de la carrera esprint de la ronda 14 de la Fórmula 2, 2026 en Isla de Yas. Desde el Circuito Yas Marina, en isla de Yas, Emiratos Árabes Unidos."
+          "titulo": "ESPN F10",
+          "genero": "Deportivo",
+          "descripcion": "Los fines de semana se llenan de fútbol. Tras la finalización del partido de la fecha de la Copa de la Liga Profesional del fútbol argentino, llega el mejor análisis."
         }
       ],
+      "viernes": [
+        {
+          "inicio": "00:00",
+          "fin": "01:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "02:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "04:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "05:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "06:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "08:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "09:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "11:00",
+          "duracion": 120,
+          "titulo": "Buen día ESPN",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura de la actualidad deportiva con entrevistas, protagonistas y la mejor onda."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "13:00",
+          "duracion": 120,
+          "titulo": "ESPN F12",
+          "genero": "Deportivo",
+          "descripcion": "Una nueva propuesta informativa a puro fútbol con un panel destacado. Además, periodistas en vivo desde los entrenamientos de los equipos más destacados del fútbol argentino."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "15:00",
+          "duracion": 120,
+          "titulo": "ESPN F90",
+          "genero": "Entretenimientos",
+          "descripcion": "Un clásico de la televisión con toda la actualidad, el mejor análisis y un muy rico debate futbolístico."
+        }
+      ],
+      "sabado": [],
+      "domingo": []
+    },
+    "espn3": {
+      "lunes": [],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:00",
@@ -1996,8 +1787,8 @@
           "fin": "23:30",
           "duracion": 150,
           "titulo": "Hockey NHL : Detroit Red Wings vs. New Jersey Devils",
-          "genero": "Cine",
-          "descripcion": "Toda la acción del hockey sobre hielo de la NHL."
+          "genero": "Serie / Ficción",
+          "descripcion": "Duelo de la Conferencia Este de la NHL. Temporada 2026-27. Red Wings enfrenta a Devils. Desde el Prudential Center."
         },
         {
           "inicio": "23:30",
@@ -2136,128 +1927,152 @@
           "titulo": "ESPN 3 Argentina",
           "genero": "Entretenimientos",
           "descripcion": "Programación deportiva."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "22:00",
+          "duracion": 240,
+          "titulo": "ESPN 3 Argentina",
+          "genero": "Entretenimientos",
+          "descripcion": "Programación deportiva."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "00:00",
+          "duracion": 120,
+          "titulo": "ESPN 3 Argentina",
+          "genero": "Entretenimientos",
+          "descripcion": "Programación deportiva."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:00",
+          "fin": "01:00",
+          "duracion": 60,
+          "titulo": "Golf : The Open Official Film, 2026",
+          "genero": "Cine",
+          "descripcion": "Acción de golf clásico de los archivos de ESPN."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "2026 AIG Women's Open Official Film",
+          "genero": "Cine",
+          "descripcion": "Recopilación de los mejores momentos del AIG Women's Open 2026. Desde el Royal Lytham and St Annes Golf Club, en Lancashire, Inglaterra."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "UEFA Europa & Conference League Magazine",
+          "genero": "Noticiero",
+          "descripcion": "Noticias, entrevistas, momentos destacados, historias y análisis de los equipos de la UEFA Europa League y la UEFA Conference League."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "ESPN 3 Argentina",
+          "genero": "Entretenimientos",
+          "descripcion": "Programación deportiva."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "03:30",
+          "duracion": 30,
+          "titulo": "F Táctico",
+          "genero": "Deportivo",
+          "descripcion": "Análisis detallados de jugadores profesionales, equipos, entrenadores y su trayectoria deportiva en el fútbol."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:00",
+          "duracion": 30,
+          "titulo": "Aguas arriba",
+          "genero": "Entretenimientos",
+          "descripcion": "La experiencia de la pesca con mosca en Latinoamérica. La búsqueda de truchas en la Patagonia, \"sea trout\" y salmones en Chile, dorados en el norte de Argentina y las magníficas especies como \"bonefish"
+        },
+        {
+          "inicio": "04:00",
+          "fin": "06:00",
+          "duracion": 120,
+          "titulo": "Fútbol UEFA Europa League : Jagiellonia Bialystok vs. Crystal Palace",
+          "genero": "Deportivo",
+          "descripcion": "Sexta jornada de la UEFA Europa League 2026-27. Jagiellonia Bialystok se enfrenta a Crystal Palace. Desde el Estadio Municipal de Bialystok, en Polonia."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:00",
+          "duracion": 60,
+          "titulo": "El Show de la F1",
+          "genero": "Deportivo",
+          "descripcion": "Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:30",
+          "duracion": 30,
+          "titulo": "FIM Road Racing World Championship Highlights",
+          "genero": "Entretenimientos",
+          "descripcion": "Recopilación de los momentos más emocionantes de las carreras del campeonato mundial de motociclismo."
+        },
+        {
+          "inicio": "07:30",
+          "fin": "09:30",
+          "duracion": 120,
+          "titulo": "Fútbol UEFA Europa League : Olympique Lyonnais vs. Union SG",
+          "genero": "Deportivo",
+          "descripcion": "Sexta jornada de la UEFA Europa League 2026-27. Lyon (Francia) se enfrenta a Saint-Gilloise (Bélgica). Desde el Groupama Stadium, en Décines-Charpieu, Francia."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "F Táctico",
+          "genero": "Deportivo",
+          "descripcion": "Análisis detallados de jugadores profesionales, equipos, entrenadores y su trayectoria deportiva en el fútbol."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "11:00",
+          "duracion": 60,
+          "titulo": "El Show de la F1",
+          "genero": "Deportivo",
+          "descripcion": "Transmisión en vivo con el equipo Sky Sports F1 del Gran Premio."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "12:00",
+          "duracion": 60,
+          "titulo": "SportsCenter",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de ESPN con la más amplia cobertura y noticias de los eventos deportivos."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:50",
+          "duracion": 110,
+          "titulo": "Hockey sobre césped FIH Pro League : Argentina vs. Gran Bretaña",
+          "genero": "Cine",
+          "descripcion": "Acción de la primera ronda del FIH Pro League masculina 2026-27. Desde el Estadio Soledad García, en Córdoba."
+        },
+        {
+          "inicio": "13:50",
+          "fin": "14:50",
+          "duracion": 60,
+          "titulo": "UEFA Europa League Highlights",
+          "genero": "Deportivo",
+          "descripcion": "Un análisis completo con los momentos destacados de los últimos partidos de la UEFA Europa League, la segunda competición internacional de fútbol europeo más importante."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "fox_sports": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "Marketing registrado",
-          "genero": "Deportivo",
-          "descripcion": "La plataforma de deportes y negocios de América Latina."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "03:00",
-          "duracion": 120,
-          "titulo": "Fútbol EFL Championship : Stoke City vs. Queens Park Rangers",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 19 de la EFL 2026-27. Stoke City busca el liderato y Queens Park Rangers romper su racha de dos empates."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "05:00",
-          "duracion": 120,
-          "titulo": "Fútbol Turco Superliga : Trabzonspor vs. Çorum FK",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 14 de la Superliga de Turquía 2026-27. Trabzonspor recibe a Corum FK. Desde el Estadio Senol Günes, en Trebisonda."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "07:00",
-          "duracion": 120,
-          "titulo": "Fútbol Turco Superliga : Besiktas vs. Samsunspor",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 14 de la Superliga de Turquía 2026-27. Besiktas se enfrenta a Samsunspor. Desde el Tüpras Stadyumu, en Estambul, Turquía."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "08:00",
-          "duracion": 60,
-          "titulo": "Máxima velocidad",
-          "genero": "Noticiero",
-          "descripcion": "El mundo del automovilismo analizado por los expertos. Se comentan las noticias de la escena local e internacional."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "10:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Arsenal vs. Borussia Dortmund",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 5 de la UEFA Champions League 2026-27. Los Gunners buscan el liderato y Dortmund su tercera victoria al hilo."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "12:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Real Madrid vs. PSV",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 5 de la UEFA Champions League 2026-27. Real Madrid busca el liderato y PSV mantenerse en zona de clasificación."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "14:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Paris Saint-Germain vs. Roma",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 5 de la UEFA Champions League 2026-27. PSG busca retener el liderato y Roma mantenerse en zona de clasificación."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "El show de la UEFA Champions League",
-          "genero": "Entretenimientos",
-          "descripcion": "Reportajes, estadísticas y resultados de la presente jornada de la máxima competición de clubes de Europa."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "16:30",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Villarreal vs. Sabah",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Villareal busca mantenerse en zona de playoffs y Sabah romper su racha de tres derrotas."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "19:00",
-          "duracion": 150,
-          "titulo": "Fútbol UEFA Champions League : Aston Villa vs. Paris Saint-Germain",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Aston Villa busca zona de clasificación directa y PSG el liderato."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "21:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Bayern Munich vs. Slavia Praha",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Los Bávaros buscan zona de clasificación directa y Slavia Praga su primera victoria."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "23:00",
-          "duracion": 120,
-          "titulo": "Fútbol EFL Championship : West Ham United vs. Middlesbrough",
-          "genero": "Deportivo",
-          "descripcion": "Desde el Estadio de Londres, en Londres, Inglaterra."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "01:00",
-          "duracion": 120,
-          "titulo": "Fútbol UEFA Champions League : Aston Villa vs. Paris Saint-Germain",
-          "genero": "Deportivo",
-          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Aston Villa busca zona de clasificación directa y PSG el liderato."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "01:00",
@@ -2281,7 +2096,7 @@
           "duracion": 120,
           "titulo": "Fútbol EFL Championship : West Ham United vs. Middlesbrough",
           "genero": "Deportivo",
-          "descripcion": "Desde el Estadio de Londres, en Londres, Inglaterra."
+          "descripcion": "Acción de la jornada 20 del Campeonato Inglés 2026-27. West Ham United enfrenta a Middlesbrough. Desde el London Stadium, en Londres."
         },
         {
           "inicio": "07:00",
@@ -2387,7 +2202,7 @@
           "duracion": 120,
           "titulo": "Fútbol EFL Championship : Southampton vs. Burnley",
           "genero": "Deportivo",
-          "descripcion": "Desde St. Mary's Stadium en Southampton, Hampshire, Inglaterra."
+          "descripcion": "Acción de la jornada 20 del Campeonato Inglés 2026-27. Southampton enfrenta a FC Burnley. Desde el St. Mary's Stadium, en Southampton."
         },
         {
           "inicio": "07:00",
@@ -2420,9 +2235,138 @@
           "titulo": "Línea de 3",
           "genero": "Deportivo",
           "descripcion": "Todas las novedades sobre la Copa Libertadores, la Champions League, Fórmula 1, la UFC y el fútbol argentino."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "17:00",
+          "duracion": 120,
+          "titulo": "Siga, siga",
+          "genero": "Deportivo",
+          "descripcion": "Juegos, desafíos, retos y toda la información del deporte en un formato ameno."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "19:00",
+          "duracion": 120,
+          "titulo": "La vuelta",
+          "genero": "Deportivo",
+          "descripcion": "Cobertura relajada y divertida de lo que sucede en el mundo del deporte."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "21:00",
+          "duracion": 120,
+          "titulo": "Todo pelota",
+          "genero": "Deportivo",
+          "descripcion": "Programa con toda la actualidad y la información más relevante del deporte."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "22:00",
+          "duracion": 60,
+          "titulo": "Ojo el caño",
+          "genero": "Deportivo",
+          "descripcion": "Programa de entrevistas y análisis del fútbol femenino argentino."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "23:00",
+          "duracion": 60,
+          "titulo": "Rugby SVNS : Ciudad del Cabo: Día 1",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura del primer día de competencias del Rugby SVNS 2026-27. Desde el DHL Stadium, en Ciudad del Cabo, Sudáfrica."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "00:00",
+          "duracion": 60,
+          "titulo": "Telemétrico",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura de lo que acontece dentro del mundo de la Fórmula 1."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:00",
+          "fin": "02:00",
+          "duracion": 120,
+          "titulo": "Fútbol UEFA Champions League : Aston Villa vs. Paris Saint-Germain",
+          "genero": "Deportivo",
+          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Aston Villa busca zona de clasificación directa y PSG el liderato."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "Ojo el caño",
+          "genero": "Deportivo",
+          "descripcion": "Programa de entrevistas y análisis del fútbol femenino argentino."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "05:00",
+          "duracion": 120,
+          "titulo": "Fútbol UEFA Champions League : Villarreal vs. Sabah",
+          "genero": "Deportivo",
+          "descripcion": "Acción de la jornada 6 de la UEFA Champions League 2026-27. Villareal busca mantenerse en zona de playoffs y Sabah romper su racha de tres derrotas."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "07:00",
+          "duracion": 120,
+          "titulo": "La vuelta",
+          "genero": "Deportivo",
+          "descripcion": "Cobertura relajada y divertida de lo que sucede en el mundo del deporte."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "09:00",
+          "duracion": 120,
+          "titulo": "Todo pelota",
+          "genero": "Deportivo",
+          "descripcion": "Programa con toda la actualidad y la información más relevante del deporte."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "10:00",
+          "duracion": 60,
+          "titulo": "Rugby SVNS : Ciudad del Cabo: Día 1",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura del primer día de competencias del Rugby SVNS 2026-27. Desde el DHL Stadium, en Ciudad del Cabo, Sudáfrica."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "11:00",
+          "duracion": 60,
+          "titulo": "Telemétrico",
+          "genero": "Entretenimientos",
+          "descripcion": "Cobertura de lo que acontece dentro del mundo de la Fórmula 1."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "12:00",
+          "duracion": 60,
+          "titulo": "Manos arriba",
+          "genero": "Noticiero",
+          "descripcion": "Las noticias más relevantes del vóley con entrevistas, resúmenes y análisis de nuestros especialistas."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:00",
+          "duracion": 60,
+          "titulo": "Ojo el caño",
+          "genero": "Deportivo",
+          "descripcion": "Programa de entrevistas y análisis del fútbol femenino argentino."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "15:00",
+          "duracion": 120,
+          "titulo": "Línea de 3",
+          "genero": "Deportivo",
+          "descripcion": "Todas las novedades sobre la Copa Libertadores, la Champions League, Fórmula 1, la UFC y el fútbol argentino."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },

@@ -1,147 +1,10 @@
 {
   "categoria": "premium",
-  "actualizado": "2026-12-08 18:08 ART",
+  "actualizado": "2026-12-09 20:53 ART",
   "programacion": {
     "espn_premium": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:30",
-          "fin": "02:20",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
-          "genero": "Deportivo",
-          "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
-        },
-        {
-          "inicio": "02:20",
-          "fin": "04:10",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Boca Juniors",
-          "genero": "Deportivo",
-          "descripcion": "Rosario Central recibe a Boca Juniors en la semifinal del Torneo Clausura 2026. En un duelo entre campeones recientes de liga, el Xeneize busca imponer su historial de tres triunfos en seis cruces desde 2022 frente a unos Canallas que juegan en casa."
-        },
-        {
-          "inicio": "04:10",
-          "fin": "04:20",
-          "duracion": 15,
-          "titulo": "Fútbol Argentino Primera División : Resumen: Semifinales",
-          "genero": "Deportivo",
-          "descripcion": "Los momentos más destacados de las semifinales del Torneo Clausura 2026 de la LPF con los encuentros: River-Independiente y Rosario Central-Boca."
-        },
-        {
-          "inicio": "04:20",
-          "fin": "06:10",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Gimnasia y Esgrima (M)",
-          "genero": "Deportivo",
-          "descripcion": "Rosario Central recibe a Gimnasia de Mendoza en los octavos de final del Torneo Clausura 2026. En su primer duelo histórico, Los Canallas, tras pelear el título de liga, recibe a un Lobo Mendocino que alcanza la liguilla en su temporada debut."
-        },
-        {
-          "inicio": "06:10",
-          "fin": "08:00",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. Independiente Rivadavia",
-          "genero": "Deportivo",
-          "descripcion": "Boca Juniors recibe al Independiente Rivadavia en los octavos de final del Torneo Clausura 2026. Tras consagrarse campeón de la liga, el Xeneize busca volver a imponerse ante los Caudillos del Parque para avanzar a la siguiente ronda."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "09:50",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : River Plate vs. Lanús",
-          "genero": "Deportivo",
-          "descripcion": "River Plate recibe a Lanús en los octavos de final del Torneo Clausura 2026. Con seis triunfos en nueve enfrentamientos directos desde 2018, El Millonario enfrenta a un Granate que busca repetir su histórica serie de la Copa Libertadores 2017."
-        },
-        {
-          "inicio": "09:50",
-          "fin": "10:15",
-          "duracion": 25,
-          "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. River Plate",
-          "genero": "Deportivo",
-          "descripcion": "El Superclásico se presenta en la fecha 15 del Torneo Clausura 2026 de la LPF entre Xeneize y El Millonario. Desde La Bombonera, en Buenos Aires."
-        },
-        {
-          "inicio": "10:15",
-          "fin": "10:20",
-          "duracion": 15,
-          "titulo": "Fútbol Argentino Primera División : Resumen: Semifinales",
-          "genero": "Deportivo",
-          "descripcion": "Los momentos más destacados de las semifinales del Torneo Clausura 2026 de la LPF con los encuentros: River-Independiente y Rosario Central-Boca."
-        },
-        {
-          "inicio": "10:20",
-          "fin": "12:10",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Argentinos Juniors vs. Independiente",
-          "genero": "Deportivo",
-          "descripcion": "Argentinos Juniors recibe al Independiente en los octavos de final del Torneo Clausura 2026. Con una victoria de ventaja en la serie histórica, El Rojo vuelve a enfrentarse a El Bicho tras más de un año para buscar el pase a cuartos de final."
-        },
-        {
-          "inicio": "12:10",
-          "fin": "14:00",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Gimnasia y Esgrima (M)",
-          "genero": "Deportivo",
-          "descripcion": "Rosario Central recibe a Gimnasia de Mendoza en los octavos de final del Torneo Clausura 2026. En su primer duelo histórico, Los Canallas, tras pelear el título de liga, recibe a un Lobo Mendocino que alcanza la liguilla en su temporada debut."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:50",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. Independiente Rivadavia",
-          "genero": "Deportivo",
-          "descripcion": "Boca Juniors recibe al Independiente Rivadavia en los octavos de final del Torneo Clausura 2026. Tras consagrarse campeón de la liga, el Xeneize busca volver a imponerse ante los Caudillos del Parque para avanzar a la siguiente ronda."
-        },
-        {
-          "inicio": "15:50",
-          "fin": "16:00",
-          "duracion": 15,
-          "titulo": "Fútbol Argentino Primera División : Resumen: Semifinales",
-          "genero": "Deportivo",
-          "descripcion": "Los momentos más destacados de las semifinales del Torneo Clausura 2026 de la LPF con los encuentros: River-Independiente y Rosario Central-Boca."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "17:50",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Barracas Central",
-          "genero": "Deportivo",
-          "descripcion": "Rosario Central recibe a Barracas Central en los cuartos de final del Torneo Clausura 2026. Tras el triunfo de Los Canallas como visitantes en la fecha 5 del certamen, El Guapo busca revancha en el Gigante de Arroyito para avanzar a semifinales."
-        },
-        {
-          "inicio": "17:50",
-          "fin": "18:45",
-          "duracion": 55,
-          "titulo": "ESPN Compact : LPF: Rosario Central vs.Boca Juniors",
-          "genero": "Deportivo",
-          "descripcion": "Los momentos más destacados del partido de la semifinal del Torneo Clausura 2026 de la LPF. Rosario Central se enfrenta a Boca Juniors. Desde el Estadio Gigante de Arroyito, en Rosario, Santa Fe. Disputado el 6 de diciembre de 2026."
-        },
-        {
-          "inicio": "18:45",
-          "fin": "21:00",
-          "duracion": 135,
-          "titulo": "Fútbol Argentino Torneo de Reserva : Talleres vs. Boca Juniors",
-          "genero": "Deportivo",
-          "descripcion": "Final del Torneo Clausura 2026 de la Proyección LPF. Se enfrentan Talleres de Córdova contra Boca Juniors. Desde el estadio Florencio Solá, en Banfield."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:50",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Boca Juniors",
-          "genero": "Deportivo",
-          "descripcion": "Rosario Central recibe a Boca Juniors en la semifinal del Torneo Clausura 2026. En un duelo entre campeones recientes de liga, el Xeneize busca imponer su historial de tres triunfos en seis cruces desde 2022 frente a unos Canallas que juegan en casa."
-        },
-        {
-          "inicio": "22:50",
-          "fin": "00:40",
-          "duracion": 110,
-          "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
-          "genero": "Deportivo",
-          "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:40",
@@ -169,19 +32,11 @@
         },
         {
           "inicio": "04:10",
-          "fin": "04:20",
-          "duracion": 15,
+          "fin": "06:00",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : River Plate vs. Lanús",
           "genero": "Deportivo",
           "descripcion": "River Plate recibe a Lanús en los octavos de final del Torneo Clausura 2026. Con seis triunfos en nueve enfrentamientos directos desde 2018, El Millonario enfrenta a un Granate que busca repetir su histórica serie de la Copa Libertadores 2017."
-        },
-        {
-          "inicio": "04:20",
-          "fin": "06:00",
-          "duracion": 100,
-          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Gimnasia y Esgrima (M)",
-          "genero": "Deportivo",
-          "descripcion": "Rosario Central recibe a Gimnasia de Mendoza en los octavos de final del Torneo Clausura 2026. En su primer duelo histórico, Los Canallas, tras pelear el título de liga, recibe a un Lobo Mendocino que alcanza la liguilla en su temporada debut."
         },
         {
           "inicio": "06:00",
@@ -195,9 +50,9 @@
           "inicio": "06:10",
           "fin": "08:00",
           "duracion": 110,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
+          "titulo": "Fútbol Argentino Primera División : Argentinos Juniors vs. Independiente",
+          "genero": "Deportivo",
+          "descripcion": "Argentinos Juniors recibe al Independiente en los octavos de final del Torneo Clausura 2026. Con una victoria de ventaja en la serie histórica, El Rojo vuelve a enfrentarse a El Bicho tras más de un año para buscar el pase a cuartos de final."
         },
         {
           "inicio": "08:00",
@@ -209,19 +64,11 @@
         },
         {
           "inicio": "09:50",
-          "fin": "10:00",
-          "duracion": 15,
+          "fin": "11:40",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. Independiente Rivadavia",
           "genero": "Deportivo",
           "descripcion": "Boca Juniors recibe al Independiente Rivadavia en los octavos de final del Torneo Clausura 2026. Tras consagrarse campeón de la liga, el Xeneize busca volver a imponerse ante los Caudillos del Parque para avanzar a la siguiente ronda."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:40",
-          "duracion": 100,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
         },
         {
           "inicio": "11:40",
@@ -233,19 +80,11 @@
         },
         {
           "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
+          "fin": "15:20",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : Argentinos Juniors vs. Independiente",
           "genero": "Deportivo",
           "descripcion": "Argentinos Juniors recibe al Independiente en los octavos de final del Torneo Clausura 2026. Con una victoria de ventaja en la serie histórica, El Rojo vuelve a enfrentarse a El Bicho tras más de un año para buscar el pase a cuartos de final."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:20",
-          "duracion": 80,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
         },
         {
           "inicio": "15:20",
@@ -257,19 +96,11 @@
         },
         {
           "inicio": "17:10",
-          "fin": "18:00",
-          "duracion": 50,
+          "fin": "19:00",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : Vélez Sársfield vs. Independiente",
           "genero": "Deportivo",
           "descripcion": "Vélez Sarsfield recibe al Independiente en los cuartos de final del Clausura 2026. Con 3 triunfos en los últimos 5 cruces directos, El Fortín llega tras eliminar a Belgrano, campeón del Apertura, mientras que El Rojo venció al Argentinos Juniors."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "19:00",
-          "duracion": 60,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
         },
         {
           "inicio": "19:00",
@@ -281,61 +112,53 @@
         },
         {
           "inicio": "20:50",
-          "fin": "22:00",
-          "duracion": 70,
+          "fin": "22:40",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
           "genero": "Deportivo",
           "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "22:40",
-          "duracion": 40,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
         },
         {
           "inicio": "22:40",
           "fin": "00:30",
           "duracion": 110,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Boca Juniors",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Boca Juniors en la semifinal del Torneo Clausura 2026. En un duelo entre campeones recientes de liga, el Xeneize busca imponer su historial de tres triunfos en seis cruces desde 2022 frente a unos Canallas que juegan en casa."
         }
       ],
       "jueves": [
         {
           "inicio": "00:30",
-          "fin": "02:00",
-          "duracion": 90,
+          "fin": "02:20",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
           "genero": "Deportivo",
           "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
         },
         {
-          "inicio": "02:00",
-          "fin": "02:20",
-          "duracion": 20,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
-        },
-        {
           "inicio": "02:20",
-          "fin": "06:00",
-          "duracion": 220,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
+          "fin": "04:10",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Boca Juniors",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Boca Juniors en la semifinal del Torneo Clausura 2026. En un duelo entre campeones recientes de liga, el Xeneize busca imponer su historial de tres triunfos en seis cruces desde 2022 frente a unos Canallas que juegan en casa."
         },
         {
-          "inicio": "06:00",
-          "fin": "06:10",
+          "inicio": "04:10",
+          "fin": "04:20",
           "duracion": 15,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
+          "titulo": "Fútbol Argentino Primera División : Resumen: Semifinales",
+          "genero": "Deportivo",
+          "descripcion": "Los momentos más destacados de las semifinales del Torneo Clausura 2026 de la LPF con los encuentros: River-Independiente y Rosario Central-Boca."
+        },
+        {
+          "inicio": "04:20",
+          "fin": "06:10",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Gimnasia y Esgrima (M)",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Gimnasia de Mendoza en los octavos de final del Torneo Clausura 2026. En su primer duelo histórico, Los Canallas, tras pelear el título de liga, recibe a un Lobo Mendocino que alcanza la liguilla en su temporada debut."
         },
         {
           "inicio": "06:10",
@@ -355,19 +178,11 @@
         },
         {
           "inicio": "09:50",
-          "fin": "10:00",
-          "duracion": 15,
+          "fin": "11:40",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : Argentinos Juniors vs. Independiente",
           "genero": "Deportivo",
           "descripcion": "Argentinos Juniors recibe al Independiente en los octavos de final del Torneo Clausura 2026. Con una victoria de ventaja en la serie histórica, El Rojo vuelve a enfrentarse a El Bicho tras más de un año para buscar el pase a cuartos de final."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:40",
-          "duracion": 100,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
         },
         {
           "inicio": "11:40",
@@ -379,22 +194,127 @@
         },
         {
           "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
+          "fin": "15:20",
+          "duracion": 110,
           "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. Independiente Rivadavia",
           "genero": "Deportivo",
           "descripcion": "Boca Juniors recibe al Independiente Rivadavia en los octavos de final del Torneo Clausura 2026. Tras consagrarse campeón de la liga, el Xeneize busca volver a imponerse ante los Caudillos del Parque para avanzar a la siguiente ronda."
         },
         {
-          "inicio": "14:00",
-          "fin": "14:20",
-          "duracion": 20,
-          "titulo": "ESPN 2 Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación por anunciarse."
+          "inicio": "15:20",
+          "fin": "17:10",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Barracas Central",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Barracas Central en los cuartos de final del Torneo Clausura 2026. Tras el triunfo de Los Canallas como visitantes en la fecha 5 del certamen, El Guapo busca revancha en el Gigante de Arroyito para avanzar a semifinales."
+        },
+        {
+          "inicio": "17:10",
+          "fin": "19:00",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. Gimnasia (LP)",
+          "genero": "Deportivo",
+          "descripcion": "Cuartos de final del Clausura 2026 de la Primera División. Boca Juniors enfrenta a Gimnasia LP por el boleto a semifinal. Desde La Bombonera, en Buenos Aires."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:50",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
+          "genero": "Deportivo",
+          "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
+        },
+        {
+          "inicio": "20:50",
+          "fin": "22:40",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Boca Juniors",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Boca Juniors en la semifinal del Torneo Clausura 2026. En un duelo entre campeones recientes de liga, el Xeneize busca imponer su historial de tres triunfos en seis cruces desde 2022 frente a unos Canallas que juegan en casa."
+        },
+        {
+          "inicio": "22:40",
+          "fin": "00:30",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
+          "genero": "Deportivo",
+          "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:30",
+          "fin": "02:20",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Boca Juniors",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Boca Juniors en la semifinal del Torneo Clausura 2026. En un duelo entre campeones recientes de liga, el Xeneize busca imponer su historial de tres triunfos en seis cruces desde 2022 frente a unos Canallas que juegan en casa."
+        },
+        {
+          "inicio": "02:20",
+          "fin": "04:10",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : River Plate vs. Independiente",
+          "genero": "Deportivo",
+          "descripcion": "El Clásico Independiente-River se presenta en la semifinal del Torneo Clausura 2026 de la LPF. En su primer cruce directo del torneo, El Millonario busca imponer su dominio de esta rivalidad, mientras que El Rojo llega de eliminar a Vélez."
+        },
+        {
+          "inicio": "04:10",
+          "fin": "06:00",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : River Plate vs. Lanús",
+          "genero": "Deportivo",
+          "descripcion": "River Plate recibe a Lanús en los octavos de final del Torneo Clausura 2026. Con seis triunfos en nueve enfrentamientos directos desde 2018, El Millonario enfrenta a un Granate que busca repetir su histórica serie de la Copa Libertadores 2017."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:10",
+          "duracion": 15,
+          "titulo": "Fútbol Argentino Primera División : Resumen: Semifinales",
+          "genero": "Deportivo",
+          "descripcion": "Los momentos más destacados de las semifinales del Torneo Clausura 2026 de la LPF con los encuentros: River-Independiente y Rosario Central-Boca."
+        },
+        {
+          "inicio": "06:10",
+          "fin": "08:00",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Argentinos Juniors vs. Independiente",
+          "genero": "Deportivo",
+          "descripcion": "Argentinos Juniors recibe al Independiente en los octavos de final del Torneo Clausura 2026. Con una victoria de ventaja en la serie histórica, El Rojo vuelve a enfrentarse a El Bicho tras más de un año para buscar el pase a cuartos de final."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "09:50",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Rosario Central vs. Gimnasia y Esgrima (M)",
+          "genero": "Deportivo",
+          "descripcion": "Rosario Central recibe a Gimnasia de Mendoza en los octavos de final del Torneo Clausura 2026. En su primer duelo histórico, Los Canallas, tras pelear el título de liga, recibe a un Lobo Mendocino que alcanza la liguilla en su temporada debut."
+        },
+        {
+          "inicio": "09:50",
+          "fin": "11:40",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Boca Juniors vs. Independiente Rivadavia",
+          "genero": "Deportivo",
+          "descripcion": "Boca Juniors recibe al Independiente Rivadavia en los octavos de final del Torneo Clausura 2026. Tras consagrarse campeón de la liga, el Xeneize busca volver a imponerse ante los Caudillos del Parque para avanzar a la siguiente ronda."
+        },
+        {
+          "inicio": "11:40",
+          "fin": "13:30",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : River Plate vs. Lanús",
+          "genero": "Deportivo",
+          "descripcion": "River Plate recibe a Lanús en los octavos de final del Torneo Clausura 2026. Con seis triunfos en nueve enfrentamientos directos desde 2018, El Millonario enfrenta a un Granate que busca repetir su histórica serie de la Copa Libertadores 2017."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "15:20",
+          "duracion": 110,
+          "titulo": "Fútbol Argentino Primera División : Argentinos Juniors vs. Independiente",
+          "genero": "Deportivo",
+          "descripcion": "Argentinos Juniors recibe al Independiente en los octavos de final del Torneo Clausura 2026. Con una victoria de ventaja en la serie histórica, El Rojo vuelve a enfrentarse a El Bicho tras más de un año para buscar el pase a cuartos de final."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
@@ -409,104 +329,7 @@
     },
     "hbo": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:16",
-          "fin": "02:17",
-          "duracion": 121,
-          "titulo": "Mortal Kombat II",
-          "genero": "Entretenimientos",
-          "descripcion": "Johnny Cage se une a otros luchadores en la batalla definitiva, sin límites, para derrotar el oscuro dominio de Shao Kahn, un poderoso tirano que amenaza la existencia misma del Reino de la Tierra y de sus defensores."
-        },
-        {
-          "inicio": "02:17",
-          "fin": "03:59",
-          "duracion": 102,
-          "titulo": "Breeder",
-          "genero": "Entretenimientos",
-          "descripcion": "Una excéntrica criadora de caniches atrae a un estudiante universitario sin dinero a su remoto rancho con la promesa de financiar su investigación, pero descubre que hay un truco."
-        },
-        {
-          "inicio": "03:59",
-          "fin": "06:00",
-          "duracion": 121,
-          "titulo": "Atómica",
-          "genero": "Entretenimientos",
-          "descripcion": "En un futuro no muy lejano, una inspectora de seguridad viaja a una central nuclear aislada para restaurar el suministro de energía y restablecer así las comunicaciones. Cuando llega a la central, lo que halla la desconcierta."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:51",
-          "duracion": 111,
-          "titulo": "Rápido y furioso",
-          "genero": "Serie / Ficción",
-          "descripcion": "El policía encubierto Brian O'Conner investiga una serie de secuestros de camiones mientras se infiltra en una red de carreras ilegales en Los Ángeles."
-        },
-        {
-          "inicio": "07:51",
-          "fin": "09:55",
-          "duracion": 124,
-          "titulo": "Pasante de moda",
-          "genero": "Entretenimientos",
-          "descripcion": "Un hombre mayor revoluciona un negocio online del mundo de la moda al empezar a trabajar como pasante, volviéndose indispensable y muy querido por sus compañeros, incluida la jefa, que al principio se oponía a su presencia."
-        },
-        {
-          "inicio": "09:55",
-          "fin": "11:40",
-          "duracion": 105,
-          "titulo": "Rascacielos: Rescate en las alturas",
-          "genero": "Entretenimientos",
-          "descripcion": "Will Sawyer es injustamente acusado de haber provocado un incendio en un rascacielos. Fugado, Sawyer tratará de limpiar su reputación mientras salva a su familia de morir calcinada en el edificio más alto del mundo."
-        },
-        {
-          "inicio": "11:40",
-          "fin": "13:27",
-          "duracion": 107,
-          "titulo": "El gato con botas: El último deseo",
-          "genero": "Entretenimientos",
-          "descripcion": "El Gato con Botas descubre que, debido a su pasión por la aventura, ha gastado ya 8 de sus 9 vidas. Por tanto, emprende un peligroso viaje en busca del legendario Último Deseo para solicitar que le restauren las vidas que ya perdió."
-        },
-        {
-          "inicio": "13:27",
-          "fin": "15:54",
-          "duracion": 147,
-          "titulo": "Spider-Man: Un nuevo día",
-          "genero": "Entretenimientos",
-          "descripcion": "Tras perderlo todo, Peter Parker se dedica a combatir el crimen como Spider-Man en una Nueva York que lo ha olvidado, mientras lidia con una transformación interna que podría destruirlo y una nueva amenaza imposible de ver."
-        },
-        {
-          "inicio": "15:54",
-          "fin": "17:45",
-          "duracion": 111,
-          "titulo": "El Grinch",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuando todos deciden hacer que la fiesta sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas."
-        },
-        {
-          "inicio": "17:45",
-          "fin": "20:19",
-          "duracion": 154,
-          "titulo": "Harry Potter y el misterio del príncipe",
-          "genero": "Serie / Ficción",
-          "descripcion": "Harry descubre un poderoso libro y, mientras trata de descubrir sus orígenes, colabora con Dumbledore en la búsqueda de una serie de objetos mágicos que ayudarán en la destrucción de Lord Voldemort."
-        },
-        {
-          "inicio": "20:19",
-          "fin": "22:00",
-          "duracion": 101,
-          "titulo": "El final de la Calle Oak",
-          "genero": "Entretenimientos",
-          "descripcion": "Una anomalía cósmica sacude los suburbios y una familia debe permanecer unida para sobrevivir a una aventura que desafía la realidad, donde el tiempo se desmorona y el caos invade el vecindario."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "00:29",
-          "duracion": 149,
-          "titulo": "Spider-Man: Un nuevo día",
-          "genero": "Entretenimientos",
-          "descripcion": "Tras perderlo todo, Peter Parker se dedica a combatir el crimen como Spider-Man en una Nueva York que lo ha olvidado, mientras lidia con una transformación interna que podría destruirlo y una nueva amenaza imposible de ver."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:29",
@@ -626,7 +449,7 @@
           "inicio": "03:36",
           "fin": "04:10",
           "duracion": 34,
-          "titulo": "Oobah: Scams for a Better Tomorrow",
+          "titulo": "Oobah: Scams for a Better Tomorrow : Citas",
           "genero": "Entretenimientos",
           "descripcion": "Oobah crea una app para la era de la inteligencia artificial en la que los usuarios creen que se comunican con un supuesto chatbot totalmente consciente, sin saber que, en realidad, están hablando con una persona de verdad."
         },
@@ -669,104 +492,128 @@
           "titulo": "Cómo entrenar a tu dragón",
           "genero": "Entretenimientos",
           "descripcion": "Un niño vikingo llamado Hipo desafía la tradición al hacerse amigo de un dragón llamado Chimuelo. Cuando surge una antigua amenaza que pone en peligro a ambas especies, la amistad de Hipo con Chimuelo se convierte en la clave para un nuevo futuro."
+        },
+        {
+          "inicio": "14:34",
+          "fin": "15:29",
+          "duracion": 55,
+          "titulo": "Cidade de Deus: A Luta Não Para",
+          "genero": "Entretenimientos",
+          "descripcion": "Para demostrar su lealtad, Delano ayuda a los traficantes a irrumpir en la empresa de seguridad de Jerusa y a robar armas. La policía llega a la fiesta funk de Leka en busca del arsenal y la fiesta se sumerge en el caos."
+        },
+        {
+          "inicio": "15:29",
+          "fin": "17:50",
+          "duracion": 141,
+          "titulo": "Matrix",
+          "genero": "Entretenimientos",
+          "descripcion": "Un experto en computadoras descubre que su mundo es una simulación total creada con maliciosas intenciones por parte de la ciberinteligencia."
+        },
+        {
+          "inicio": "17:50",
+          "fin": "19:59",
+          "duracion": 129,
+          "titulo": "Aquaman y el reino perdido",
+          "genero": "Deportivo",
+          "descripcion": "Arthur se ve obligado a sacar de prisión a su hermanastro, Orm, para que lo ayude a detener a Kane, quien ha atacado Atlantis tras encontrar un tridente negro que lo posee y le da la fuerza para vengar la muerte de su padre."
+        },
+        {
+          "inicio": "19:59",
+          "fin": "22:00",
+          "duracion": 121,
+          "titulo": "Fred Claus: El hermano de Santa",
+          "genero": "Entretenimientos",
+          "descripcion": "Santa Claus saca de la cárcel a Fred, su inepto hermano, y lo lleva con él al Polo Norte para fabricar juguetes, pero Fred le regresa el favor robándose la Navidad."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "00:11",
+          "duracion": 131,
+          "titulo": "Cómo entrenar a tu dragón",
+          "genero": "Entretenimientos",
+          "descripcion": "Un niño vikingo llamado Hipo desafía la tradición al hacerse amigo de un dragón llamado Chimuelo. Cuando surge una antigua amenaza que pone en peligro a ambas especies, la amistad de Hipo con Chimuelo se convierte en la clave para un nuevo futuro."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:11",
+          "fin": "01:54",
+          "duracion": 103,
+          "titulo": "Breeder",
+          "genero": "Entretenimientos",
+          "descripcion": "Una excéntrica criadora de caniches atrae a un estudiante universitario sin dinero a su remoto rancho con la promesa de financiar su investigación, pero descubre que hay un truco."
+        },
+        {
+          "inicio": "01:54",
+          "fin": "03:50",
+          "duracion": 116,
+          "titulo": "Evil Dead Burn",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras la muerte de su marido, una mujer busca el desahogo con sus suegros en una casa lejos de todo. Sin embargo, todo se convierte en una reunión demoníaca después de que el Libro de la muerte libera fuerzas malignas."
+        },
+        {
+          "inicio": "03:50",
+          "fin": "06:00",
+          "duracion": 130,
+          "titulo": "La huérfana",
+          "genero": "Serie / Ficción",
+          "descripcion": "Una serie de eventos alarmantes llevan a una mujer a creer que algo endemoniado se oculta detrás del rostro angelical de su hija recién adoptada."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:20",
+          "duracion": 80,
+          "titulo": "Cuando las luces se apagan",
+          "genero": "Cine",
+          "descripcion": "Rebecca pensaba que al marcharse de casa, los terrores nocturnos habían desaparecido de su vida. Pero cuando su hermano pequeño comienza a experimentar aquello por lo que ella pasó, sabe que la criatura que la atormentaba por las noches ha vuelto."
+        },
+        {
+          "inicio": "07:20",
+          "fin": "09:05",
+          "duracion": 105,
+          "titulo": "Never Let Go",
+          "genero": "Infantil",
+          "descripcion": "Dos niños viven con su madre en una cabaña solitaria en el bosque. Si salen, deben mantenerse en contacto con la vivienda, atados por cuerdas, o, según la madre, el mal los devorará. Un día, uno de los niños, quien duda de ella, se suelta."
+        },
+        {
+          "inicio": "09:05",
+          "fin": "11:08",
+          "duracion": 123,
+          "titulo": "Identidad desconocida",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras ser rescatado por un barco pesquero, y sin ningún recuerdo, un hombre intenta reconstruir su antigua vida con la ayuda de una mujer, mientras evita ser asesinado por enemigos del pasado."
+        },
+        {
+          "inicio": "11:08",
+          "fin": "13:07",
+          "duracion": 119,
+          "titulo": "Cómplices del engaño",
+          "genero": "Entretenimientos",
+          "descripcion": "Gary trabaja como agente encubierto fingiendo ser un sicario para tender trampas a las personas que contratan sus servicios. Sin embargo, se enamora irremediablemente de la mujer que quiere que mate a su marido."
+        },
+        {
+          "inicio": "13:07",
+          "fin": "13:41",
+          "duracion": 34,
+          "titulo": "Oobah Butler Project",
+          "genero": "Documental",
+          "descripcion": "Butler recurre a identidades falsas, historias inventadas y acciones virales para poner al descubierto el bombo publicitario y la manipulación en las principales industrias e instituciones."
+        },
+        {
+          "inicio": "13:41",
+          "fin": "15:35",
+          "duracion": 114,
+          "titulo": "La leyenda de Tarzán",
+          "genero": "Entretenimientos",
+          "descripcion": "Muchos años después de haber dejado África, Tarzán regresa al Congo para servir como un emisario comercial, sin saber que en realidad es un peón del malévolo plan que ha trazado un capitán belga."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo2": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:19",
-          "fin": "02:07",
-          "duracion": 108,
-          "titulo": "No te sueltes",
-          "genero": "Infantil",
-          "descripcion": "Dos niños viven con su madre en una cabaña solitaria en el bosque. Si salen, deben mantenerse en contacto con la vivienda, atados por cuerdas, o, según la madre, el mal los devorará. Un día, uno de los niños, quien duda de ella, se suelta."
-        },
-        {
-          "inicio": "02:07",
-          "fin": "04:03",
-          "duracion": 116,
-          "titulo": "Sé lo que hicieron el verano pasado",
-          "genero": "Entretenimientos",
-          "descripcion": "Cinco amigos causan un accidente automovilístico y, en lugar de asumir la culpa, deciden silenciar su implicación con un pacto."
-        },
-        {
-          "inicio": "04:03",
-          "fin": "06:00",
-          "duracion": 117,
-          "titulo": "Sector 9",
-          "genero": "Entretenimientos",
-          "descripcion": "Un agente de campo de una compañía que vigila a los refugiados extraterrestres contrae un virus misterioso que empieza a transformar su ADN."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "08:06",
-          "duracion": 126,
-          "titulo": "Oblivion",
-          "genero": "Entretenimientos",
-          "descripcion": "Jack Harper y Victoria Olsen son los únicos habitantes de la Tierra, destruida hace sesenta años. Harper, un mecánico de aviación, rescata a una mujer antes de abandonar la Tierra para siempre e inicia una batalla para salvar a la humanidad."
-        },
-        {
-          "inicio": "08:06",
-          "fin": "10:09",
-          "duracion": 123,
-          "titulo": "Mortal Kombat II",
-          "genero": "Entretenimientos",
-          "descripcion": "Johnny Cage se une a otros luchadores en la batalla definitiva, sin límites, para derrotar el oscuro dominio de Shao Kahn, un poderoso tirano que amenaza la existencia misma del Reino de la Tierra y de sus defensores."
-        },
-        {
-          "inicio": "10:09",
-          "fin": "14:20",
-          "duracion": 251,
-          "titulo": "El señor de los anillos: El retorno del rey",
-          "genero": "Entretenimientos",
-          "descripcion": "Frodo, Sam y Gollum se acercan al monte del Destino, donde destruirán el anillo o perecerán en el intento. Mientras, Aragorn y sus compañeros se enfrentan a las monstruosas tropas de Sauron."
-        },
-        {
-          "inicio": "14:20",
-          "fin": "16:58",
-          "duracion": 158,
-          "titulo": "Batman: El caballero de la noche",
-          "genero": "Entretenimientos",
-          "descripcion": "Batman tiene que mantener el equilibrio entre el heroísmo y el vigilantismo para pelear contra un vil criminal conocido como el Guasón, que pretende orillar a Ciudad Gótica a la anarquía."
-        },
-        {
-          "inicio": "16:58",
-          "fin": "19:09",
-          "duracion": 131,
-          "titulo": "Cómo entrenar a tu dragón",
-          "genero": "Entretenimientos",
-          "descripcion": "Un niño vikingo llamado Hipo desafía la tradición al hacerse amigo de un dragón llamado Chimuelo. Cuando surge una antigua amenaza que pone en peligro a ambas especies, la amistad de Hipo con Chimuelo se convierte en la clave para un nuevo futuro."
-        },
-        {
-          "inicio": "19:09",
-          "fin": "21:04",
-          "duracion": 115,
-          "titulo": "Supergirl",
-          "genero": "Entretenimientos",
-          "descripcion": "Un adversario inesperado y despiadado ataca demasiado cerca de casa. Kara Zor-El, también conocida como Supergirl, une fuerzas a regañadientes con un compañero improbable en un épico viaje interestelar de venganza y justicia."
-        },
-        {
-          "inicio": "21:04",
-          "fin": "21:58",
-          "duracion": 54,
-          "titulo": "City of God: The Fight Rages On",
-          "genero": "Entretenimientos",
-          "descripcion": "Para demostrar su lealtad, Delano ayuda a los traficantes a irrumpir en la empresa de seguridad de Jerusa y a robar armas. La policía llega a la fiesta funk de Leka en busca del arsenal y la fiesta se sumerge en el caos."
-        },
-        {
-          "inicio": "21:58",
-          "fin": "00:01",
-          "duracion": 123,
-          "titulo": "Mortal Kombat II",
-          "genero": "Entretenimientos",
-          "descripcion": "Johnny Cage se une a otros luchadores en la batalla definitiva, sin límites, para derrotar el oscuro dominio de Shao Kahn, un poderoso tirano que amenaza la existencia misma del Reino de la Tierra y de sus defensores."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:01",
@@ -929,112 +776,112 @@
           "titulo": "Never Let Go",
           "genero": "Infantil",
           "descripcion": "Dos niños viven con su madre en una cabaña solitaria en el bosque. Si salen, deben mantenerse en contacto con la vivienda, atados por cuerdas, o, según la madre, el mal los devorará. Un día, uno de los niños, quien duda de ella, se suelta."
+        },
+        {
+          "inicio": "14:35",
+          "fin": "17:08",
+          "duracion": 153,
+          "titulo": "Spider-Man: Un nuevo día",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras perderlo todo, Peter Parker se dedica a combatir el crimen como Spider-Man en una Nueva York que lo ha olvidado, mientras lidia con una transformación interna que podría destruirlo y una nueva amenaza imposible de ver."
+        },
+        {
+          "inicio": "17:08",
+          "fin": "18:14",
+          "duracion": 66,
+          "titulo": "The Gilded Age : El tema del momento",
+          "genero": "Entretenimientos",
+          "descripcion": "Bertha y Larry ayudan a George durante una crisis, Marian se enfrenta a una elección y Peggy conoce a los amigos de William."
+        },
+        {
+          "inicio": "18:14",
+          "fin": "20:02",
+          "duracion": 108,
+          "titulo": "The Breadwinner",
+          "genero": "Entretenimientos",
+          "descripcion": "Para Nate y sus tres hijos, Katie es la supermamá. Pero cuando su invento doméstico le consigue un trato único en Shark Tank y la lleva a un largo viaje de trabajo, Nate debe evitar que la casa se venga abajo, literalmente."
+        },
+        {
+          "inicio": "20:02",
+          "fin": "22:00",
+          "duracion": 118,
+          "titulo": "La leyenda de Tarzán",
+          "genero": "Entretenimientos",
+          "descripcion": "Muchos años después de haber dejado África, Tarzán regresa al Congo para servir como un emisario comercial, sin saber que en realidad es un peón del malévolo plan que ha trazado un capitán belga."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "00:23",
+          "duracion": 143,
+          "titulo": "Cumbres Borrascosas",
+          "genero": "Entretenimientos",
+          "descripcion": "La tragedia surge después de que Heathcliff se enamora de Catherine Earnshaw, de una familia adinerada en la Inglaterra del siglo XVIII."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:23",
+          "fin": "02:56",
+          "duracion": 153,
+          "titulo": "Spider-Man: Un nuevo día",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras perderlo todo, Peter Parker se dedica a combatir el crimen como Spider-Man en una Nueva York que lo ha olvidado, mientras lidia con una transformación interna que podría destruirlo y una nueva amenaza imposible de ver."
+        },
+        {
+          "inicio": "02:56",
+          "fin": "06:00",
+          "duracion": 184,
+          "titulo": "Batman",
+          "genero": "Serie / Ficción",
+          "descripcion": "Batman explora la corrupción existente en la ciudad de Gotham y el vínculo de esta con su propia familia. Además, entra en conflicto con un asesino en serie conocido como \"el Acertijo\"."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "08:08",
+          "duracion": 128,
+          "titulo": "La huérfana",
+          "genero": "Serie / Ficción",
+          "descripcion": "Una serie de eventos alarmantes llevan a una mujer a creer que algo endemoniado se oculta detrás del rostro angelical de su hija recién adoptada."
+        },
+        {
+          "inicio": "08:08",
+          "fin": "09:53",
+          "duracion": 105,
+          "titulo": "Agente Salt",
+          "genero": "Entretenimientos",
+          "descripcion": "Después de que un desertor la acusa de espiar para los rusos, una agente de la CIA decide huir e intenta encontrar la forma de probar su inocencia."
+        },
+        {
+          "inicio": "09:53",
+          "fin": "11:40",
+          "duracion": 107,
+          "titulo": "Hasta que el cuerpo aguante",
+          "genero": "Entretenimientos",
+          "descripcion": "Cinco amigas que están celebrando la salvaje despedida de soltera de una de ellas en Miami se meten en graves problemas cuando el estríper que contrataron muere en su casa. A partir de entonces, cada decisión que tomen irá empeorando las cosas."
+        },
+        {
+          "inicio": "11:40",
+          "fin": "13:24",
+          "duracion": 104,
+          "titulo": "Película",
+          "genero": "Cine",
+          "descripcion": "Arte cinematográfico mundial."
+        },
+        {
+          "inicio": "13:24",
+          "fin": "14:27",
+          "duracion": 63,
+          "titulo": "The Gilded Age : El tema del momento",
+          "genero": "Entretenimientos",
+          "descripcion": "Bertha y Larry ayudan a George durante una crisis, Marian se enfrenta a una elección y Peggy conoce a los amigos de William."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo_plus": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:01",
-          "fin": "02:30",
-          "duracion": 149,
-          "titulo": "Matrix: Resurrecciones",
-          "genero": "Entretenimientos",
-          "descripcion": "Acosado por extraños recuerdos, la vida de Neo toma un giro inesperado al encontrarse, nuevamente, dentro de la Matrix."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "04:40",
-          "duracion": 130,
-          "titulo": "Parque Jurásico 2: El mundo perdido",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuatro años después del desastre en el Parque Jurásico, Ian Malcolm llega a una isla situada en Costa Rica donde los dinosaurios, modificados genéticamente, viven y se reproducen en libertad."
-        },
-        {
-          "inicio": "04:40",
-          "fin": "06:00",
-          "duracion": 80,
-          "titulo": "Juega o muere",
-          "genero": "Deportivo",
-          "descripcion": "En Salem, unos adolescentes encuentran un cuchillo maldito que libera a un demonio que los obliga a participar en un juego macabro que replica los juegos de su infancia, pero, en esta ocasión, el que pierde, muere."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:40",
-          "duracion": 100,
-          "titulo": "La torre oscura",
-          "genero": "Entretenimientos",
-          "descripcion": "Roland Deschain, el último pistolero, persigue a Walter O'Dim, quien pretende destruir la Torre Oscura, un edificio mágico cuya desaparición acarrearía la desintegración del universo. Su batalla representa la lucha definitiva del bien contra el mal."
-        },
-        {
-          "inicio": "07:40",
-          "fin": "09:40",
-          "duracion": 120,
-          "titulo": "Al filo del mañana",
-          "genero": "Cine",
-          "descripcion": "Un soldado muerto en acción mientras combatía contra unos alienígenas que invadieron la Tierra entra en un bucle temporal en el cual revive y vuelve constantemente a intentar salvar el planeta, acercándose cada vez más a la victoria."
-        },
-        {
-          "inicio": "09:40",
-          "fin": "11:15",
-          "duracion": 95,
-          "titulo": "No descansarás",
-          "genero": "Deportivo",
-          "descripcion": "El médico obliga a Julie a guardar reposo absoluto durante el embarazo, pero, entonces, ella empieza a experimentar sucesos paranormales y ver figuras fantasmagóricas mientras está tumbada en la cama."
-        },
-        {
-          "inicio": "11:15",
-          "fin": "13:51",
-          "duracion": 156,
-          "titulo": "Demon Slayer: Kimetsu No Yaiba Castillo Infinito",
-          "genero": "Entretenimientos",
-          "descripcion": "El Cuerpo de Exterminio de Demonios es llevado al Castillo Infinito para la batalla final contra Muzan. Tanjiro y los Hashira se enfrentan a demonios de las Lunas Superiores en una pelea."
-        },
-        {
-          "inicio": "13:51",
-          "fin": "15:30",
-          "duracion": 99,
-          "titulo": "Así en la Tierra como en el infierno",
-          "genero": "Entretenimientos",
-          "descripcion": "Kilómetros y kilómetros de tortuosas catacumbas yacen bajo las calles de París, plagadas de incontables almas. Cuando un equipo de exploradores se aventura en este desconocido laberinto, se descubre cuál fue la verdadera función de esta ciudad."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "18:04",
-          "duracion": 154,
-          "titulo": "El origen",
-          "genero": "Entretenimientos",
-          "descripcion": "Un ladrón que entra a los sueños de la gente y les roba sus secretos obtiene la oportunidad de redimir sus crímenes cuando le encargan una tarea tan peligrosa que parece imposible: plantar una idea en el subconsciente de una persona."
-        },
-        {
-          "inicio": "18:04",
-          "fin": "20:00",
-          "duracion": 116,
-          "titulo": "La monja 2",
-          "genero": "Entretenimientos",
-          "descripcion": "Francia, 1956. El asesinato de un sacerdote provoca que un mal demoníaco se extienda sin control. La hermana Irene deberá enfrentarse, de nuevo, a la monja satánica Valak."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "22:16",
-          "duracion": 136,
-          "titulo": "Máquinas mortales",
-          "genero": "Deportivo",
-          "descripcion": "En un mundo postapocalíptico, miles de años después de la destrucción de la civilización, una misteriosa joven debe destruir Londres, una ciudad gigantesca que se transporta sobre ruedas y devora a su paso a todos los pueblos móviles más pequeños."
-        },
-        {
-          "inicio": "22:16",
-          "fin": "00:01",
-          "duracion": 105,
-          "titulo": "Evil Dead: El despertar",
-          "genero": "Entretenimientos",
-          "descripcion": "En un edificio de apartamentos de Los Ángeles, dos hermanas luchan contra los demonios sedientos de sangre que han salido de un libro antiguo."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:01",
@@ -1205,120 +1052,112 @@
           "titulo": "Warcraft: El primer encuentro de dos mundos",
           "genero": "Entretenimientos",
           "descripcion": "El pacífico reino de Azeroth está a punto de entrar en guerra contra unos terribles invasores que han dejado su destruido reino para colonizar otro. Dos héroes están a punto de chocar y cambiar el destino de su familia, su pueblo y su hogar."
+        },
+        {
+          "inicio": "15:45",
+          "fin": "17:35",
+          "duracion": 110,
+          "titulo": "Birthrite",
+          "genero": "Entretenimientos",
+          "descripcion": "Una mujer embarazada hereda una casa de una mujer mayor desconocida. Ella y su novia se mudan para prepararse para el nacimiento de su hijo, pero pronto descubren que algo extraño sucede en el pueblo."
+        },
+        {
+          "inicio": "17:35",
+          "fin": "19:50",
+          "duracion": 135,
+          "titulo": "El Hombre Araña 2",
+          "genero": "Entretenimientos",
+          "descripcion": "El atormentado Peter Parker lucha contra un científico siniestro que utiliza sus tentáculos mecánicos con fines destructivos."
+        },
+        {
+          "inicio": "19:50",
+          "fin": "22:00",
+          "duracion": 130,
+          "titulo": "La momia",
+          "genero": "Entretenimientos",
+          "descripcion": "El arqueólogo estadounidense Richard O'Connell descubre por casualidad la tumba de Imhotep durante unas excavaciones en la antigua ciudad. Con ello, desata un caos que no solo afecta a la tumba, sino a todo el país."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "23:40",
+          "duracion": 100,
+          "titulo": "Renfield: Asistente de vampiro",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras siglos de servidumbre, Renfield por fin está listo para abandonar a su tóxico y narcisista jefe, Drácula."
+        },
+        {
+          "inicio": "23:40",
+          "fin": "01:40",
+          "duracion": 120,
+          "titulo": "El conjuro 3: El diablo me obligó a hacerlo",
+          "genero": "Entretenimientos",
+          "descripcion": "Los investigadores de fenómenos paranormales Ed y Lorraine Warren se enfrentan a un nuevo caso: el de un hombre acusado de un terrible asesinato, que asegura haber sido poseído por un demonio."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "01:40",
+          "fin": "03:30",
+          "duracion": 110,
+          "titulo": "Hombres de negro 3",
+          "genero": "Entretenimientos",
+          "descripcion": "El agente J viaja al pasado y une fuerzas con un joven agente K para salvar a su compañero, la agencia y el futuro de la humanidad."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "06:00",
+          "duracion": 150,
+          "titulo": "El origen",
+          "genero": "Entretenimientos",
+          "descripcion": "Un ladrón que entra a los sueños de la gente y les roba sus secretos obtiene la oportunidad de redimir sus crímenes cuando le encargan una tarea tan peligrosa que parece imposible: plantar una idea en el subconsciente de una persona."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:40",
+          "duracion": 100,
+          "titulo": "Se dice de mí",
+          "genero": "Entretenimientos",
+          "descripcion": "La joven Olive ha sido objeto de una de las peores bromas que se puede sufrir en la escuela secundaria: alguien ha difundido el rumor de que ha perdido la virginidad; pero, tras el susto inicial, percibe que puede usar el bulo en su beneficio."
+        },
+        {
+          "inicio": "07:40",
+          "fin": "09:35",
+          "duracion": 115,
+          "titulo": "Ex Machina",
+          "genero": "Documental",
+          "descripcion": "Un joven programador que trabaja en una compañía de Internet es elegido para evaluar las capacidades y la conciencia de un hermoso y sofisticado robot."
+        },
+        {
+          "inicio": "09:35",
+          "fin": "11:45",
+          "duracion": 130,
+          "titulo": "Black Adam",
+          "genero": "Entretenimientos",
+          "descripcion": "Unos arqueólogos liberan de su tumba a Black Adam, quien llevaba 5000 años preso tras haber recibido los poderes de los dioses. De nuevo entre los humanos, Black Adam se dispone a imponer su justicia, muy diferente a la del mundo en el que despertó."
+        },
+        {
+          "inicio": "11:45",
+          "fin": "13:40",
+          "duracion": 115,
+          "titulo": "The Boy",
+          "genero": "Entretenimientos",
+          "descripcion": "Un niño de nueve años llamado Ted Henley y su padre John son los propietarios de Vista Motel, un complejo ubicado en las montañas del oeste americano. En este lugar solitario, surgen en Ted los impulsos más sombríos y se siente atraído por la muerte."
+        },
+        {
+          "inicio": "13:40",
+          "fin": "16:05",
+          "duracion": 145,
+          "titulo": "El Hombre Araña 3",
+          "genero": "Entretenimientos",
+          "descripcion": "Peter Parker sufre una terrible transformación cuando su traje de Hombre Araña se vuelve negro y libera una personalidad oscura y vengativa."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo_mundi": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "01:00",
-          "fin": "03:40",
-          "duracion": 160,
-          "titulo": "La chica del dragón tatuado",
-          "genero": "Entretenimientos",
-          "descripcion": "Un periodista financiero y la agente de una compañía de seguridad investigan un asesinato ocurrido hace 40 años."
-        },
-        {
-          "inicio": "03:40",
-          "fin": "06:00",
-          "duracion": 140,
-          "titulo": "Río místico",
-          "genero": "Entretenimientos",
-          "descripcion": "Jimmy, Sean y Dave, amigos de la infancia, se reencuentran de adultos tras el asesinato de la hija de uno de ellos. Los rencores del pasado envenenan la investigación que llevan a cabo de forma paralela a la de la policía para hallar al asesino."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:51",
-          "duracion": 51,
-          "titulo": "7 días en el infierno",
-          "genero": "Deportivo",
-          "descripcion": "Los campeones de tenis Aarón Williams y Charles Poole juegan un partido de tenis épico que dura siete días."
-        },
-        {
-          "inicio": "06:51",
-          "fin": "08:45",
-          "duracion": 114,
-          "titulo": "El rebelde oculto",
-          "genero": "Serie / Ficción",
-          "descripcion": "El autor J.D. Salinger lleva un estilo de vida solitario después del éxito de su popular y polémica novela El guardián entre el centeno."
-        },
-        {
-          "inicio": "08:45",
-          "fin": "10:24",
-          "duracion": 99,
-          "titulo": "Nada entre los dos",
-          "genero": "Entretenimientos",
-          "descripcion": "Un encuentro casual en el trabajo da pie a una relación apasionada que hace cuestionar a Guillermo y Mechi las vidas que habían construido."
-        },
-        {
-          "inicio": "10:24",
-          "fin": "12:33",
-          "duracion": 129,
-          "titulo": "El amigo",
-          "genero": "Entretenimientos",
-          "descripcion": "La cómoda vida neoyorquina de Iris se desordena cuando su mejor amiga y mentora le deja un gran danés llamado Apolo. Sin embargo, cuando Iris se encuentra inesperadamente unida a Apolo, comienza a aceptar su pasado."
-        },
-        {
-          "inicio": "12:33",
-          "fin": "14:45",
-          "duracion": 132,
-          "titulo": "El gran pez",
-          "genero": "Documental",
-          "descripcion": "El joven William Bloom regresa a su casa para cuidar a su padre enfermo, quien cuenta interminables historias sobre su pasado."
-        },
-        {
-          "inicio": "14:45",
-          "fin": "16:30",
-          "duracion": 105,
-          "titulo": "Mal de ojo",
-          "genero": "Infantil",
-          "descripcion": "Nala y su familia viajan a la casa de su abuela para curar la misteriosa enfermedad de su hermana pequeña. Allí, aprende sobre leyendas de brujas que se alimentan de sangre de niños para permanecer jóvenes, y cree que su abuela podría ser una bruja."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "18:16",
-          "duracion": 106,
-          "titulo": "El susurro",
-          "genero": "Cine",
-          "descripcion": "Aterrorizados por el legado vampírico de su padre, los hermanos Lucía y Adrián se refugian en una casa aislada en el bosque y pronto descubren que una amenaza aún más sangrienta los acecha en la casa de al lado."
-        },
-        {
-          "inicio": "18:16",
-          "fin": "19:59",
-          "duracion": 103,
-          "titulo": "Black Bag",
-          "genero": "Entretenimientos",
-          "descripcion": "Kathryn, la esposa de George Woodhouse, agente de Inteligencia, es acusada de haber traicionado a la patria. Ahora, George debe elegir entre la lealtad a su país o a su mujer."
-        },
-        {
-          "inicio": "19:59",
-          "fin": "22:09",
-          "duracion": 130,
-          "titulo": "Un poeta",
-          "genero": "Entretenimientos",
-          "descripcion": "Óscar Restrepo se ha obsesionado tanto con la poesía que ha acuñado el cliché de un poeta desvirtuado. Todo cambia cuando conoce a una adolescente y le ayuda a cultivar su talento."
-        },
-        {
-          "inicio": "22:09",
-          "fin": "23:00",
-          "duracion": 51,
-          "titulo": "Ravalear",
-          "genero": "Entretenimientos",
-          "descripcion": "El restaurante Can Mosques del barrio barcelonés del Raval se enfrenta a una inminente adquisición por parte de un fondo de inversión."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "01:49",
-          "duracion": 169,
-          "titulo": "Blade Runner 2049",
-          "genero": "Entretenimientos",
-          "descripcion": "En el año 2049 el oficial K, un nuevo replicante de la policía de Los Ángeles, emprende la búsqueda del replicante Rick Deckard, desaparecido 30 años antes. K piensa que en Deckard reside la clave que podría permitir salvar a la sociedad del caos."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "01:49",
@@ -1457,136 +1296,120 @@
           "titulo": "Jumanji",
           "genero": "Documental",
           "descripcion": "La historia de un juego mágico que libera una estampida de peligros de la selva contra sus jugadores y un hombre que desapareció en 1969 mientras jugaba."
+        },
+        {
+          "inicio": "14:10",
+          "fin": "15:30",
+          "duracion": 80,
+          "titulo": "Petite maman",
+          "genero": "Entretenimientos",
+          "descripcion": "Nelly tiene 8 años y acaba de perder a su abuela. Mientras ayuda a sus padres a vaciar la casa en la que su madre creció, explora con intriga el bosque que la rodea, donde su mamá solía jugar de pequeña."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "17:35",
+          "duracion": 125,
+          "titulo": "Cónclave",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras la muerte del Papa, el cardenal Lawrence, partícipe en el cónclave en el que se elige al sucesor, descubre un secreto que pondrá en peligro los cimientos de la Iglesia católica."
+        },
+        {
+          "inicio": "17:35",
+          "fin": "21:00",
+          "duracion": 205,
+          "titulo": "The Brutalist",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras huir de la Europa de posguerra, un arquitecto visionario llega a América para rehacer su vida. Solo, en un nuevo y extraño país, un rico industrial reconoce su talento, pero el poder y el legado vienen con un precio que pagar."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "23:00",
+          "duracion": 120,
+          "titulo": "Corazón borrado",
+          "genero": "Entretenimientos",
+          "descripcion": "Jared, el hijo de un predicador baptista de un pequeño pueblo, admite a sus padres que es homosexual. Estos dan a Jared un ultimátum: o se somete a una terapia para modificar su condición sexual o será expulsado de la familia para siempre."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "01:20",
+          "duracion": 140,
+          "titulo": "Llámame por tu nombre",
+          "genero": "Entretenimientos",
+          "descripcion": "En Italia, en la década de 1980, en medio del esplendor del verano, Elio y Oliver descubren la embriagadora belleza de un deseo naciente que va a alterar sus vidas para siempre."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "01:20",
+          "fin": "03:05",
+          "duracion": 105,
+          "titulo": "La mitad que falta",
+          "genero": "Entretenimientos",
+          "descripcion": "Román y Dennis buscan consuelo e identidad propia y se vuelven inseparables fuera del grupo. Pero cuando salen a la luz secretos del pasado, todo resulta ser distinto de lo que parecía, ya que cada uno oculta verdades que podrían desmoronarlo todo."
+        },
+        {
+          "inicio": "03:05",
+          "fin": "03:55",
+          "duracion": 50,
+          "titulo": "Hollywood One on One",
+          "genero": "Entretenimientos",
+          "descripcion": "Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos."
+        },
+        {
+          "inicio": "03:55",
+          "fin": "06:00",
+          "duracion": 125,
+          "titulo": "The Alto Knights",
+          "genero": "Documental",
+          "descripcion": "La historia de Frank Costello y Vito Genovese, dos de los jefes criminales más conocidos de Nueva York, y cómo sus propios caminos hacia el poder los llevaron a un enfrentamiento mortal."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:15",
+          "duracion": 75,
+          "titulo": "La novia de Frankenstein",
+          "genero": "Documental",
+          "descripcion": "La continuación de la historia de Mary Shelley en la cual el monstruo quiere que el Barón le fabrique una compañera."
+        },
+        {
+          "inicio": "07:15",
+          "fin": "08:40",
+          "duracion": 85,
+          "titulo": "Clika",
+          "genero": "Entretenimientos",
+          "descripcion": "Chito, un aspirante a músico, está decidido a triunfar. Cuando un video suyo se vuelve viral, aprovecha la oportunidad para hacerse un lugar en la nueva ola de música mexicoamericana. Finalmente, se ve atrapado en un juego peligroso."
+        },
+        {
+          "inicio": "08:40",
+          "fin": "10:40",
+          "duracion": 120,
+          "titulo": "28 Days Later",
+          "genero": "Entretenimientos",
+          "descripcion": "Un pequeño grupo de sobrevivientes trata de escapar de humanos asesinos que han sido infectados con una poderosa variante del virus de la rabia. Los infectados han tomado las calles de Londres y escapar es casi imposible."
+        },
+        {
+          "inicio": "10:40",
+          "fin": "12:50",
+          "duracion": 130,
+          "titulo": "Roman J. Israel, Esq.",
+          "genero": "Entretenimientos",
+          "descripcion": "Roman J. Israel es un abogado idealista que ha dedicado su carrera al activismo. Después de morir su jefe, se une a otro bufete de abogados, donde experimenta una crisis moral cuando tiene que defender a un joven acusado de homicidio."
+        },
+        {
+          "inicio": "12:50",
+          "fin": "14:45",
+          "duracion": 115,
+          "titulo": "Sombras de un crimen",
+          "genero": "Entretenimientos",
+          "descripcion": "El detective Philip Marlowe se adentra en una investigación relacionada con una familia de la alta sociedad de Bay City, California, después de que una hermosa rubia lo contratara para encontrar a su ex amante."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo_pop": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:06",
-          "fin": "01:50",
-          "duracion": 104,
-          "titulo": "Noche de juegos",
-          "genero": "Entretenimientos",
-          "descripcion": "Un grupo de amigos que se reúne una vez a la semana para jugar cambia su rutina y decide resolver un falso asesinato, pero, a medida que la partida avanza, se dan cuenta de que esta vez lo que está ocurriendo es real."
-        },
-        {
-          "inicio": "01:50",
-          "fin": "04:12",
-          "duracion": 142,
-          "titulo": "Mickey 17",
-          "genero": "Entretenimientos",
-          "descripcion": "Mickey 17 es un \"prescindible\" en una expedición humana enviada para colonizar el mundo helado de Niflheim. Tras morir durante la misión, se regenera en un nuevo cuerpo con la mayoría de sus recuerdos intactos."
-        },
-        {
-          "inicio": "04:12",
-          "fin": "06:00",
-          "duracion": 108,
-          "titulo": "Entre besos y tiros",
-          "genero": "Cine",
-          "descripcion": "Un ladrón aprende técnicas de investigación de un detective para poder obtener un papel cinematográfico."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "08:15",
-          "duracion": 135,
-          "titulo": "Corazón de caballero",
-          "genero": "Entretenimientos",
-          "descripcion": "Anacronismos acerca de un cuento popular sobre un joven campesino que mejora su suerte cuando se disfraza de caballero."
-        },
-        {
-          "inicio": "08:15",
-          "fin": "10:09",
-          "duracion": 114,
-          "titulo": "Definitivamente, tal vez",
-          "genero": "Entretenimientos",
-          "descripcion": "A petición de su joven hija, un hombre a punto de divorciarse recuerda sus romances del pasado y le cuenta acerca de la mujer que se convirtió en su madre."
-        },
-        {
-          "inicio": "10:09",
-          "fin": "11:46",
-          "duracion": 97,
-          "titulo": "Mi novia Polly",
-          "genero": "Entretenimientos",
-          "descripcion": "Un hombre encuentra consuelo en los brazos de otra mujer, cuando su esposa se va con otro en plena luna de miel."
-        },
-        {
-          "inicio": "11:46",
-          "fin": "13:45",
-          "duracion": 119,
-          "titulo": "Materialists",
-          "genero": "Entretenimientos",
-          "descripcion": "Una joven y ambiciosa casamentera de Nueva York se encuentra dividida entre la pareja perfecta y su imperfecto ex."
-        },
-        {
-          "inicio": "13:45",
-          "fin": "15:30",
-          "duracion": 105,
-          "titulo": "Son como niños",
-          "genero": "Infantil",
-          "descripcion": "Un grupo de amigos y excompañeros descubren que envejecer no siempre significa madurar cuando se reúnen para honrar la memoria de su entrenador de baloncesto."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "16:59",
-          "duracion": 89,
-          "titulo": "La estrella de Belén",
-          "genero": "Documental",
-          "descripcion": "Un burrito valiente, acompañado por una oveja amable y una paloma aventurera, se convierten en los héroes de la primera Navidad de la historia mientras siguen una estrella. Por el camino conocen a otros animales excéntricos."
-        },
-        {
-          "inicio": "16:59",
-          "fin": "19:01",
-          "duracion": 122,
-          "titulo": "Una esposa de mentira",
-          "genero": "Entretenimientos",
-          "descripcion": "El cirujano Danny decide contratar a su ayudante Katherine, una madre soltera con hijos, para que finjan ser su familia. Su intención es demostrarle a Palmer que su amor por ella es tan grande que está a punto de divorciarse de su mujer."
-        },
-        {
-          "inicio": "19:01",
-          "fin": "19:32",
-          "duracion": 31,
-          "titulo": "Oobah: Scams for a Better Tomorrow",
-          "genero": "Entretenimientos",
-          "descripcion": "Oobah crea una app para la era de la inteligencia artificial en la que los usuarios creen que se comunican con un supuesto chatbot totalmente consciente, sin saber que, en realidad, están hablando con una persona de verdad."
-        },
-        {
-          "inicio": "19:32",
-          "fin": "21:24",
-          "duracion": 112,
-          "titulo": "Amigos con beneficios",
-          "genero": "Entretenimientos",
-          "descripcion": "Dos amantes deciden averiguar qué sucede si ellos mantienen las emociones alejadas de su relación física."
-        },
-        {
-          "inicio": "21:24",
-          "fin": "23:01",
-          "duracion": 97,
-          "titulo": "Mi novia Polly",
-          "genero": "Entretenimientos",
-          "descripcion": "Un hombre encuentra consuelo en los brazos de otra mujer, cuando su esposa se va con otro en plena luna de miel."
-        },
-        {
-          "inicio": "23:01",
-          "fin": "23:57",
-          "duracion": 56,
-          "titulo": "The Gilded Age : El tema del momento",
-          "genero": "Entretenimientos",
-          "descripcion": "Bertha y Larry ayudan a George durante una crisis, Marian se enfrenta a una elección y Peggy conoce a los amigos de William."
-        },
-        {
-          "inicio": "23:57",
-          "fin": "02:07",
-          "duracion": 130,
-          "titulo": "Downton Abbey: The Grand Finale",
-          "genero": "Entretenimientos",
-          "descripcion": "La familia Crawley y su personal entran en la década de 1930, aceptando el cambio y dando la bienvenida a un nuevo capítulo mientras guían a Downton Abbey hacia el futuro."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "02:07",
@@ -1765,128 +1588,136 @@
           "titulo": "¡Shazam!",
           "genero": "Entretenimientos",
           "descripcion": "Billy Batson, un astuto joven de 14 años, se transforma en el superhéroe Shazam, pero sus poderes son puestos a prueba cuando se enfrenta al mal."
+        },
+        {
+          "inicio": "14:05",
+          "fin": "16:00",
+          "duracion": 115,
+          "titulo": "American Pie: El reencuentro",
+          "genero": "Entretenimientos",
+          "descripcion": "Jim, Stifler y sus antiguos compañeros de escuela secundaria se reúnen trece años después para comprobar cómo han evolucionado sus vidas y, por supuesto, pasarla en grande."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "17:35",
+          "duracion": 95,
+          "titulo": "Buenos vecinos 2",
+          "genero": "Entretenimientos",
+          "descripcion": "Los Radner, que esperan otro hijo, han firmado un contrato para vender su casa y poder mudarse a una más adecuada para su creciente familia. Ahora solo necesitan que nada salga mal durante un mes para que los compradores no se echen atrás."
+        },
+        {
+          "inicio": "17:35",
+          "fin": "19:20",
+          "duracion": 105,
+          "titulo": "17 otra vez",
+          "genero": "Entretenimientos",
+          "descripcion": "Mike, un hombre de 37 años, recibe una segunda oportunidad para cambiar su vida cuando, una mañana, se despierta teniendo diecisiete años otra vez."
+        },
+        {
+          "inicio": "19:20",
+          "fin": "21:00",
+          "duracion": 100,
+          "titulo": "Oso intoxicado",
+          "genero": "Cine",
+          "descripcion": "El avión de un narco cae en el bosque y un gran oso negro ingiere enormes cantidades de cocaína. Enloquecido por la droga, el animal siembra el terror entre turistas, policías y criminales."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "23:00",
+          "duracion": 120,
+          "titulo": "Loco y estúpido amor",
+          "genero": "Entretenimientos",
+          "descripcion": "Un seductor de mujeres que tiene un estilo propio le enseña a un hombre cuarentón que se queda soltero inesperadamente a tener mucho éxito con las damas."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "Oobah: Scams for a Better Tomorrow : Citas",
+          "genero": "Entretenimientos",
+          "descripcion": "Oobah crea una app para la era de la inteligencia artificial en la que los usuarios creen que se comunican con un supuesto chatbot totalmente consciente, sin saber que, en realidad, están hablando con una persona de verdad."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "01:30",
+          "duracion": 120,
+          "titulo": "Una esposa de mentira",
+          "genero": "Entretenimientos",
+          "descripcion": "El cirujano Danny decide contratar a su ayudante Katherine, una madre soltera con hijos, para que finjan ser su familia. Su intención es demostrarle a Palmer que su amor por ella es tan grande que está a punto de divorciarse de su mujer."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Oobah: Scams for a Better Tomorrow : Citas",
+          "genero": "Entretenimientos",
+          "descripcion": "Oobah crea una app para la era de la inteligencia artificial en la que los usuarios creen que se comunican con un supuesto chatbot totalmente consciente, sin saber que, en realidad, están hablando con una persona de verdad."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "04:15",
+          "duracion": 135,
+          "titulo": "¡Shazam!",
+          "genero": "Entretenimientos",
+          "descripcion": "Billy Batson, un astuto joven de 14 años, se transforma en el superhéroe Shazam, pero sus poderes son puestos a prueba cuando se enfrenta al mal."
+        },
+        {
+          "inicio": "04:15",
+          "fin": "06:00",
+          "duracion": 105,
+          "titulo": "Ricki and the Flash: Entre la fama y la familia",
+          "genero": "Entretenimientos",
+          "descripcion": "Ricki, una cantante de rock, regresa a su casa de Indiana para reconciliarse con su familia, a la que abandonó por la música. Ahora, deberá lidiar con su ex y sus hijos: la problemática Julie y Josh, quien está preparándose para el matrimonio."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:45",
+          "duracion": 105,
+          "titulo": "La muerte le sienta bien",
+          "genero": "Entretenimientos",
+          "descripcion": "Helen y Madeline, enemigas acérrimas, depositan su confianza en su cirujano plástico que les ofrece el secreto de la vida eterna. Cuando ambas se vuelven inmortales, nada volverá a ser lo mismo."
+        },
+        {
+          "inicio": "07:45",
+          "fin": "09:35",
+          "duracion": 110,
+          "titulo": "La pareja del año",
+          "genero": "Entretenimientos",
+          "descripcion": "Un asistente busca a la hermana de una estrella para que lo apoye en la publicidad, y para reunirla con su raro esposo."
+        },
+        {
+          "inicio": "09:35",
+          "fin": "11:15",
+          "duracion": 100,
+          "titulo": "Nuestro video prohibido",
+          "genero": "Entretenimientos",
+          "descripcion": "Tras diez años de matrimonio y dos hijos, Jay y Annie siguen muy enamorados, aunque la antigua pasión se ha enfriado un poco. Para recuperarla, deciden grabarse en una maratoniana sesión de sexo, pero la grabación ha acabado en las manos equivocadas."
+        },
+        {
+          "inicio": "11:15",
+          "fin": "13:25",
+          "duracion": 130,
+          "titulo": "Cincuenta sombras de Grey",
+          "genero": "Entretenimientos",
+          "descripcion": "Una estudiante de literatura inicia un romance atrevido con un hombre de negocios controlador cuyos gustos sexuales se encuentran en la frontera del dolor y el placer."
+        },
+        {
+          "inicio": "13:25",
+          "fin": "15:00",
+          "duracion": 95,
+          "titulo": "Mi gran boda griega 2",
+          "genero": "Entretenimientos",
+          "descripcion": "La familia Portokalos se reúne de nuevo con motivo de la boda de los padres de Toula, quienes acaban de descubrir que su matrimonio nunca fue declarado oficial. ¡Una nueva boda, más grande y más griega!"
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo_xtreme": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "01:00",
-          "fin": "03:12",
-          "duracion": 132,
-          "titulo": "Titanes del Pacífico",
-          "genero": "Entretenimientos",
-          "descripcion": "Un expiloto fracasado y un aprendiz dirigen un viejo y obsoleto robot en un último esfuerzo para repeler a una fuerza letal de invasores monstruosos."
-        },
-        {
-          "inicio": "03:12",
-          "fin": "05:08",
-          "duracion": 116,
-          "titulo": "Godzilla vs. Kong",
-          "genero": "Entretenimientos",
-          "descripcion": "Godzilla y Kong, dos de las fuerzas más poderosas de un planeta habitado por aterradoras criaturas, se enfrentan en un espectacular combate que sacude los cimientos de la humanidad."
-        },
-        {
-          "inicio": "05:08",
-          "fin": "06:00",
-          "duracion": 52,
-          "titulo": "Monsters of God",
-          "genero": "Entretenimientos",
-          "descripcion": "La cría de animales raros genéticamente modificados alcanza precios astronómicos. Las autoridades estadounidenses desmantelan una vasta red de tráfico que involucra a comerciantes y a importantes zoológicos en el comercio mundial de vida silvestre."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:56",
-          "duracion": 116,
-          "titulo": "Niños del hombre",
-          "genero": "Infantil",
-          "descripcion": "Hace décadas que no nacen bebés en la Tierra y el mundo, excepto Inglaterra, que ahora es un Estado totalitario, es un caos. Un hombre lucha por salvar a una joven embarazada mientras se ve inmerso en el conflicto entre el Gobierno y los rebeldes."
-        },
-        {
-          "inicio": "07:56",
-          "fin": "09:52",
-          "duracion": 116,
-          "titulo": "Criaturas de la noche",
-          "genero": "Entretenimientos",
-          "descripcion": "Horribles criaturas acechan a los sobrevivientes de una nave espacial estrellada en su búsqueda de un lugar seguro."
-        },
-        {
-          "inicio": "09:52",
-          "fin": "11:56",
-          "duracion": 124,
-          "titulo": "The Chronicles of Riddick",
-          "genero": "Entretenimientos",
-          "descripcion": "Mientras huye de mercenarios, un fugitivo termina en un planeta amenazado por un dictador y su violento ejército."
-        },
-        {
-          "inicio": "11:56",
-          "fin": "13:36",
-          "duracion": 100,
-          "titulo": "Sting: Araña asesina",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlotte, una niña rebelde de 12 años, encuentra una arañita en su edificio. La guarda en un frasco, pero el insecto empieza a crecer de manera antinatural y a mostrar un apetito insaciable por la carne humana."
-        },
-        {
-          "inicio": "13:36",
-          "fin": "14:35",
-          "duracion": 59,
-          "titulo": "C.B. Strike : Troubled Blood",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una mujer se acerca a Strike y le pide ayuda para encontrar a su madre, Margot Bamborough, quien desapareció en 1974 cuando un asesino en serie psicópata acechaba en las calles."
-        },
-        {
-          "inicio": "14:35",
-          "fin": "15:34",
-          "duracion": 59,
-          "titulo": "C.B. Strike : Troubled Blood",
-          "genero": "Entretenimientos",
-          "descripcion": "La investigación da un giro peligroso cuando una prueba inquietante lleva a Robin y Strike al inframundo de Londres, donde Robin arriesga su vida persiguiendo a un sospechoso vicioso."
-        },
-        {
-          "inicio": "15:34",
-          "fin": "17:30",
-          "duracion": 116,
-          "titulo": "Noche sin paz",
-          "genero": "Entretenimientos",
-          "descripcion": "Un grupo de mercenarios de élite irrumpe en la casa de una familia rica en la noche de Navidad. Lo que no esperaban encontrar era al enemigo más improbable, sin embargo violento, posible: Santa Claus."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "18:58",
-          "duracion": 88,
-          "titulo": "Anaconda: selva maldita",
-          "genero": "Entretenimientos",
-          "descripcion": "El nuevo jefe convence a los miembros del circo para que viajen a Tailandia. Mientras atraviesan las selvas tropicales del sudeste asiático, son atacados repentinamente por una anaconda."
-        },
-        {
-          "inicio": "18:58",
-          "fin": "20:30",
-          "duracion": 92,
-          "titulo": "Tiburón de guerra",
-          "genero": "Deportivo",
-          "descripcion": "Durante la Segunda Guerra Mundial, un cazasubmarinos japonés hunde un buque de guerra australiano. Aferrados a una balsa improvisada, unos pocos soldados se ven obligados a luchar por su supervivencia mientras un gran tiburón blanco los acecha."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "22:04",
-          "duracion": 94,
-          "titulo": "Sting: Araña asesina",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlotte, una niña rebelde de 12 años, encuentra una arañita en su edificio. La guarda en un frasco, pero el insecto empieza a crecer de manera antinatural y a mostrar un apetito insaciable por la carne humana."
-        },
-        {
-          "inicio": "22:04",
-          "fin": "00:02",
-          "duracion": 118,
-          "titulo": "Noche sin paz",
-          "genero": "Entretenimientos",
-          "descripcion": "Un grupo de mercenarios de élite irrumpe en la casa de una familia rica en la noche de Navidad. Lo que no esperaban encontrar era al enemigo más improbable, sin embargo violento, posible: Santa Claus."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:02",
@@ -2073,128 +1904,128 @@
           "titulo": "Beast of War",
           "genero": "Deportivo",
           "descripcion": "Durante la Segunda Guerra Mundial, un cazasubmarinos japonés hunde un buque de guerra australiano. Aferrados a una balsa improvisada, unos pocos soldados se ven obligados a luchar por su supervivencia mientras un gran tiburón blanco los acecha."
+        },
+        {
+          "inicio": "15:28",
+          "fin": "16:58",
+          "duracion": 90,
+          "titulo": "Anaconda",
+          "genero": "Cine",
+          "descripcion": "Los mejores amigos Griff y Doug se dirigen a la selva amazónica para filmar una nueva versión de su película favorita, \"Anaconda\". Sin embargo, la vida pronto imita al arte cuando una anaconda gigante sedienta de sangre comienza a cazarlos."
+        },
+        {
+          "inicio": "16:58",
+          "fin": "17:58",
+          "duracion": 60,
+          "titulo": "C.B. Strike : The Running Grave: Part 1",
+          "genero": "Entretenimientos",
+          "descripcion": "Un funcionario jubilado solicita la ayuda de la agencia para sacar a su hijo de la Iglesia Humanitaria Universal, una presunta secta. A pesar de una inquietante conexión personal, Strike acepta el caso."
+        },
+        {
+          "inicio": "17:58",
+          "fin": "18:58",
+          "duracion": 60,
+          "titulo": "C.B. Strike",
+          "genero": "Entretenimientos",
+          "descripcion": "Robin se infiltra en la sede de la Iglesia Humanitaria Universal en Norfolk. Strike investiga la muerte sospechosa de la hija del líder de la iglesia."
+        },
+        {
+          "inicio": "18:58",
+          "fin": "20:31",
+          "duracion": 93,
+          "titulo": "Beast of War",
+          "genero": "Deportivo",
+          "descripcion": "Durante la Segunda Guerra Mundial, un cazasubmarinos japonés hunde un buque de guerra australiano. Aferrados a una balsa improvisada, unos pocos soldados se ven obligados a luchar por su supervivencia mientras un gran tiburón blanco los acecha."
+        },
+        {
+          "inicio": "20:31",
+          "fin": "22:32",
+          "duracion": 121,
+          "titulo": "Megalodón 2: El gran abismo",
+          "genero": "Entretenimientos",
+          "descripcion": "Jonás Taylor lidera un equipo de investigación en las profundidades del océano. Acorralados por colosales tiburones prehistóricos y despiadados bandidos, los científicos intentan sobrevivir a toda costa."
+        },
+        {
+          "inicio": "22:32",
+          "fin": "00:00",
+          "duracion": 88,
+          "titulo": "Anaconda",
+          "genero": "Cine",
+          "descripcion": "Los mejores amigos Griff y Doug se dirigen a la selva amazónica para filmar una nueva versión de su película favorita, \"Anaconda\". Sin embargo, la vida pronto imita al arte cuando una anaconda gigante sedienta de sangre comienza a cazarlos."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:00",
+          "fin": "01:33",
+          "duracion": 93,
+          "titulo": "Lucy",
+          "genero": "Deportivo",
+          "descripcion": "Lucy, una joven que ejerce de \"mula\" para unos narcotraficantes, adquiere poderes sobrenaturales tras romperse una de las bolsas de droga que transporta y absorber los estupefacientes."
+        },
+        {
+          "inicio": "01:33",
+          "fin": "03:46",
+          "duracion": 133,
+          "titulo": "El contador",
+          "genero": "Entretenimientos",
+          "descripcion": "Un agente del tesoro persigue a un contador que trabaja para varias organizaciones criminales. Mientras más cerca de su nuca siente a la justicia, el contador va tomando medidas más drásticas para mantener a salvo su doble vida y su libertad."
+        },
+        {
+          "inicio": "03:46",
+          "fin": "06:00",
+          "duracion": 134,
+          "titulo": "El plan perfecto",
+          "genero": "Entretenimientos",
+          "descripcion": "Una mujer enigmática amenaza con complicar una toma de rehenes y el enfrentamiento entre un ladrón de bancos y un detective. Un peligroso juego lleno de planes ocultos y sorpresas explosivas."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:35",
+          "duracion": 95,
+          "titulo": "Inframundo 3: La rebelión de los Lycans",
+          "genero": "Entretenimientos",
+          "descripcion": "El joven licántropo Lucian consigue el apoyo de su gente para luchar contra Viktor, el rey de los vampiros. Estalla así una batalla que llevará a los hombres lobo a librarse del yugo de los vampiros o a morir en el intento."
+        },
+        {
+          "inicio": "07:35",
+          "fin": "09:10",
+          "duracion": 95,
+          "titulo": "El rey escorpión",
+          "genero": "Entretenimientos",
+          "descripcion": "El líder de una banda de mercenarios del desierto, Mathayus, es contratado por tribus nómadas para matar a un gobernante déspota que quiere destruirlos, así como a su hechicera clarividente."
+        },
+        {
+          "inicio": "09:10",
+          "fin": "11:07",
+          "duracion": 117,
+          "titulo": "Godzilla vs. Kong",
+          "genero": "Entretenimientos",
+          "descripcion": "Godzilla y Kong, dos de las fuerzas más poderosas de un planeta habitado por aterradoras criaturas, se enfrentan en un espectacular combate que sacude los cimientos de la humanidad."
+        },
+        {
+          "inicio": "11:07",
+          "fin": "13:16",
+          "duracion": 129,
+          "titulo": "Oblivion: El tiempo del olvido",
+          "genero": "Entretenimientos",
+          "descripcion": "Jack Harper y Victoria Olsen son los únicos habitantes de la Tierra, destruida hace sesenta años. Harper, un mecánico de aviación, rescata a una mujer antes de abandonar la Tierra para siempre e inicia una batalla para salvar a la humanidad."
+        },
+        {
+          "inicio": "13:16",
+          "fin": "15:50",
+          "duracion": 154,
+          "titulo": "Furiosa",
+          "genero": "Entretenimientos",
+          "descripcion": "La joven Furiosa es arrebatada del Paraje Verde de las Muchas Madres por una horda de motociclistas. El señor de la guerra que dirige su grupo se enfrenta a otro tirano y, mientras tanto, Furiosa aprovecha la batalla para intentar volver a casa."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo_family": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "01:44",
-          "fin": "03:25",
-          "duracion": 101,
-          "titulo": "Nanny McPhee: La nana mágica",
-          "genero": "Infantil",
-          "descripcion": "Un hombre viudo contrata a una mujer misteriosa que usa la magia para controlar a sus siete niños desobedientes."
-        },
-        {
-          "inicio": "03:25",
-          "fin": "05:13",
-          "duracion": 108,
-          "titulo": "Gremlins 2: la nueva generación",
-          "genero": "Entretenimientos",
-          "descripcion": "Un rascacielos moderno es el trasfondo de la continuación satírica de la horda de Gremlins, los destructivos diablillos."
-        },
-        {
-          "inicio": "05:13",
-          "fin": "07:03",
-          "duracion": 110,
-          "titulo": "Sing: ¡Ven y canta!",
-          "genero": "Entretenimientos",
-          "descripcion": "Un cerdo, un ratón, un puerco espín, un gorila, un elefante y otros animales se reúnen en un teatro para una competencia de canto."
-        },
-        {
-          "inicio": "07:03",
-          "fin": "09:00",
-          "duracion": 117,
-          "titulo": "El hermano de Santa",
-          "genero": "Entretenimientos",
-          "descripcion": "Santa Claus saca de la cárcel a Fred, su inepto hermano, y lo lleva con él al Polo Norte para fabricar juguetes, pero Fred le regresa el favor robándose la Navidad."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "11:01",
-          "duracion": 121,
-          "titulo": "Volver al futuro III",
-          "genero": "Entretenimientos",
-          "descripcion": "Doc está en 1885, la época del salvaje oeste, y su máquina se ha averiado. Aunque le dice a Marty que prefiere quedarse para siempre en ese lugar y tiempo, él descubre que su amigo va a ser asesinado, por lo que viaja al pasado para salvarlo."
-        },
-        {
-          "inicio": "11:01",
-          "fin": "12:34",
-          "duracion": 93,
-          "titulo": "Kung Fu Panda 2",
-          "genero": "Entretenimientos",
-          "descripcion": "Po debe descubrir los secretos de su pasado con el fin de vencer a un formidable villano que planea acabar con el kung-fu y conquistar China."
-        },
-        {
-          "inicio": "12:34",
-          "fin": "13:56",
-          "duracion": 82,
-          "titulo": "Mágica Navidad",
-          "genero": "Infantil",
-          "descripcion": "Dos niños descubren una bolsa llena de dinero en el centro comercial local. Sin embargo, los delincuentes que falsificaron el dinero los perseguirán."
-        },
-        {
-          "inicio": "13:56",
-          "fin": "15:27",
-          "duracion": 91,
-          "titulo": "Las aventuras de Dog Man",
-          "genero": "Entretenimientos",
-          "descripcion": "Una operación une a un policía y a su fiel perro policía, dando nacimiento a Dog Man, quien debe aprender a aceptar su nueva identidad y evitar que el supervillano felino Petey el Gato se clone a sí mismo y realice una ola de crímenes."
-        },
-        {
-          "inicio": "15:27",
-          "fin": "17:26",
-          "duracion": 119,
-          "titulo": "Wonka",
-          "genero": "Entretenimientos",
-          "descripcion": "Armado únicamente con muchos sueños y ganas de aventura, el joven chocolatero Willy Wonka conoce a los Oompa Loompas y se dispone a cambiar el mundo."
-        },
-        {
-          "inicio": "17:26",
-          "fin": "18:54",
-          "duracion": 88,
-          "titulo": "El Grinch",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuando todos deciden hacer que la Navidad sea más grande, más ruidosa y más brillante, el descontento Grinch trama un plan para hacerse pasar por Santa Claus, robar la Navidad y silenciar la alegría festiva de una vez por todas."
-        },
-        {
-          "inicio": "18:54",
-          "fin": "20:28",
-          "duracion": 94,
-          "titulo": "Kung Fu Panda",
-          "genero": "Entretenimientos",
-          "descripcion": "Un panda fanático del Kung-fu es elegido para cumplir una antigua profecía: debe convertirse en el Guerrero Dragón y defender a su gente de un poderoso enemigo."
-        },
-        {
-          "inicio": "20:28",
-          "fin": "22:01",
-          "duracion": 93,
-          "titulo": "Kung Fu Panda 2",
-          "genero": "Entretenimientos",
-          "descripcion": "Po debe descubrir los secretos de su pasado con el fin de vencer a un formidable villano que planea acabar con el kung-fu y conquistar China."
-        },
-        {
-          "inicio": "22:01",
-          "fin": "23:47",
-          "duracion": 106,
-          "titulo": "Last christmas: Otra oportunidad para amar",
-          "genero": "Entretenimientos",
-          "descripcion": "Una mujer joven a quien persigue la mala suerte acepta trabajar en Navidad en un almacén. Este trabajo como elfo de Santa cambiará su suerte y le permitirá conocer a Tom."
-        },
-        {
-          "inicio": "23:47",
-          "fin": "02:26",
-          "duracion": 159,
-          "titulo": "Harry Potter y la Piedra Filosofal",
-          "genero": "Entretenimientos",
-          "descripcion": "Durante su primer año en la escuela de magia y hechicería de Hogwarts, Harry Potter descubre que un malévolo y poderoso mago llamado Voldemort está en busca de una piedra filosofal que alarga la vida de quien la posee."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "02:26",
@@ -2365,152 +2196,128 @@
           "titulo": "Space Jam: Una nueva era",
           "genero": "Entretenimientos",
           "descripcion": "Atrapado en el espacio digital, la superestrella del baloncesto LeBron James se une a la banda de los Looney Tunes para derrotar al Goon Squad en un juego de baloncesto y salvar a su hijo."
+        },
+        {
+          "inicio": "15:46",
+          "fin": "17:26",
+          "duracion": 100,
+          "titulo": "Hotel Transylvania 3: Summer Vacation",
+          "genero": "Entretenimientos",
+          "descripcion": "Drácula se enamora de una mujer misteriosa durante un crucero en el que toda la familia de monstruos se ha embarcado para disfrutar de unas vacaciones. ¡Lo que no sabe es que es la descendiente de una saga de cazadores de vampiros!"
+        },
+        {
+          "inicio": "17:26",
+          "fin": "18:55",
+          "duracion": 89,
+          "titulo": "La estrella de Belén",
+          "genero": "Documental",
+          "descripcion": "Un burrito valiente, acompañado por una oveja amable y una paloma aventurera, se convierten en los héroes de la primera Navidad de la historia mientras siguen una estrella. Por el camino conocen a otros animales excéntricos."
+        },
+        {
+          "inicio": "18:55",
+          "fin": "20:31",
+          "duracion": 96,
+          "titulo": "Shrek the Third",
+          "genero": "Entretenimientos",
+          "descripcion": "Shrek y sus amigos van en busca del verdadero heredero de la Tierra Muy Muy Lejana, mientras la Princesa Fiona intenta evitar que el Príncipe Encantador ocupe el trono."
+        },
+        {
+          "inicio": "20:31",
+          "fin": "22:00",
+          "duracion": 89,
+          "titulo": "La vida secreta de tus mascotas",
+          "genero": "Entretenimientos",
+          "descripcion": "La vida secreta de seis mascotas y todo lo que hacen cuando sus dueños salen de la casa, desde mirar la televisión hasta vaciar la heladera, hasta que todo queda al descubierto."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "23:30",
+          "duracion": 90,
+          "titulo": "A Christmas Spark",
+          "genero": "Entretenimientos",
+          "descripcion": "Molly, recientemente viuda, acepta a regañadientes el trabajo de dirigir un espectáculo navideño, lo que no sabía era que se enamoraría de Hank, el protagonista y el soltero más codiciado de la ciudad."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "02:10",
+          "duracion": 160,
+          "titulo": "Harry Potter y el cáliz de fuego",
+          "genero": "Deportivo",
+          "descripcion": "Hogwarts se prepara para el Torneo de los Tres Magos, en el que competirán tres escuelas de hechicería. Para sorpresa de todos, Harry Potter es elegido para participar en la competencia, en la que deberá enfrentarse a sus mayores miedos."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "02:10",
+          "fin": "04:07",
+          "duracion": 117,
+          "titulo": "El cazador y la reina del hielo",
+          "genero": "Entretenimientos",
+          "descripcion": "Mucho antes de ser apuñalada y vencida por Blancanieves, la malvada reina Ravenna fue testigo de cómo su hermana Freya sufría una desgarradora traición y huía del reino. Freya vive desde entonces en un lejano palacio invernal donde prohíbe el amor."
+        },
+        {
+          "inicio": "04:07",
+          "fin": "05:56",
+          "duracion": 109,
+          "titulo": "Gremlins 2: la nueva generación",
+          "genero": "Entretenimientos",
+          "descripcion": "Un rascacielos moderno es el trasfondo de la continuación satírica de la horda de Gremlins, los destructivos diablillos."
+        },
+        {
+          "inicio": "05:56",
+          "fin": "07:27",
+          "duracion": 91,
+          "titulo": "Zoom y los superhéroes",
+          "genero": "Entretenimientos",
+          "descripcion": "Un ex superhéroe regresa a trabajar en una academia privada para entrenar a un grupo de jóvenes y convertirlos en la nueva generación de héroes."
+        },
+        {
+          "inicio": "07:27",
+          "fin": "09:00",
+          "duracion": 93,
+          "titulo": "Una Navidad en Hollywood",
+          "genero": "Cine",
+          "descripcion": "Jessica es una joven y prometedora cineasta de Hollywood que es famosa por dirigir películas navideñas. Sin embargo, cuando Christopher, un apuesto ejecutivo de televisión, aparece amenazando con detener la producción de su última película, Reena."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "10:44",
+          "duracion": 104,
+          "titulo": "LEGO Ninjago: La película",
+          "genero": "Cine",
+          "descripcion": "Un grupo de guerreros ninja defiende su ciudad, Ninjago, de un malvado señor de la guerra llamado Garmadon, quien además es el padre de uno de los guerreros que se oponen a él."
+        },
+        {
+          "inicio": "10:44",
+          "fin": "12:12",
+          "duracion": 88,
+          "titulo": "Emoji: La película",
+          "genero": "Cine",
+          "descripcion": "Gene, un emoji con varias expresiones, pide a su amigo Hi-5 y al desencriptador Jailbreak que le ayuden a convertirse en un emoji de una cara, como todos sus amigos. Durante su aventura descubren que el teléfono en el que viven está en peligro."
+        },
+        {
+          "inicio": "12:12",
+          "fin": "13:54",
+          "duracion": 102,
+          "titulo": "El mejor espectáculo navideño de todos los tiempos",
+          "genero": "Infantil",
+          "descripcion": "Los Herdman son los peores niños del mundo, y han tomado el control de la obra de Navidad. Es la primera vez que Grace dirige, pero ella y su familia deben enfrentarse a un pueblo que quiere deshacerse de los Herdman."
+        },
+        {
+          "inicio": "13:54",
+          "fin": "15:38",
+          "duracion": 104,
+          "titulo": "Tom y Jerry",
+          "genero": "Entretenimientos",
+          "descripcion": "Jerry se muda a un hotel de Nueva York, pero un desesperado planificador de bodas contrata a Tom para deshacerse de él."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
     "hbo_signature": {
       "lunes": [],
-      "martes": [
-        {
-          "inicio": "00:25",
-          "fin": "02:03",
-          "duracion": 98,
-          "titulo": "De la escuela a la prisión: Relatos desde el terreno",
-          "genero": "Entretenimientos",
-          "descripcion": "Se denuncia que los chicos de familias pobres son encarcelados en mayor proporción que los que nacen con mejores oportunidades. Estudiantes, padres, profesores y administradores públicos ofrecen su opinión sobre este fenómeno estadounidense."
-        },
-        {
-          "inicio": "02:03",
-          "fin": "03:53",
-          "duracion": 110,
-          "titulo": "Agnelli",
-          "genero": "Entretenimientos",
-          "descripcion": "Un retrato biográfico de Gianni Agnelli, el legendario industrial, playboy y líder de opinión italiano, contado por familiares, amigos, amantes, confidentes, empleados e incluso rivales."
-        },
-        {
-          "inicio": "03:53",
-          "fin": "06:00",
-          "duracion": 127,
-          "titulo": "Mary Tyler Moore: La dama de la Tv",
-          "genero": "Entretenimientos",
-          "descripcion": "Una crónica de la carrera vanguardista de Mary Tyler Moore, entrelazando su narrativa personal con el ritmo de sus logros profesionales, destacando sus papeles innovadores y el impacto indeleble que tuvo en las posteriores generaciones de mujeres."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:42",
-          "duracion": 102,
-          "titulo": "La líder del Bling Ring: los robos de Hollywood Hills",
-          "genero": "Documental",
-          "descripcion": "Documental sobre Rachel Lee, la líder del grupo de ladrones de Hollywood conocido como Bling Ring, que en 2009 irrumpieron en las casas de varios famosos, llegando a robarse unos tres millones de dólares en efectivo y pertenencias."
-        },
-        {
-          "inicio": "07:42",
-          "fin": "09:28",
-          "duracion": 106,
-          "titulo": "537 votos",
-          "genero": "Entretenimientos",
-          "descripcion": "Estrategas políticos discuten las circunstancias que rodean el resultado sin precedentes y potencialmente controvertido de las elecciones presidenciales de los Estados Unidos del año 2000."
-        },
-        {
-          "inicio": "09:28",
-          "fin": "11:24",
-          "duracion": 116,
-          "titulo": "Temple Grandin",
-          "genero": "Documental",
-          "descripcion": "La historia de este científico que se convierte en defensor de las personas autistas y del buen trato del ganado."
-        },
-        {
-          "inicio": "11:24",
-          "fin": "13:00",
-          "duracion": 96,
-          "titulo": "Faye: Entre luces y sombras",
-          "genero": "Entretenimientos",
-          "descripcion": "La leyenda de Hollywood Faye Dunaway habla con franqueza de los triunfos y desafíos de su ilustre carrera. A través de esas reflexiones, se conoce sobre sus descubrimientos personales y su lucha con problemas de salud mental y trastorno bipolar."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:31",
-          "duracion": 91,
-          "titulo": "Fake Famous: Un experimento social irreal",
-          "genero": "Entretenimientos",
-          "descripcion": "En Los Ángeles, tres personas con pocos seguidores intentan volverse celebridades de las redes sociales comprando seguidores falsos y un ejército de bots."
-        },
-        {
-          "inicio": "14:31",
-          "fin": "15:11",
-          "duracion": 40,
-          "titulo": "El diablo no descansa",
-          "genero": "Entretenimientos",
-          "descripcion": "Tracii trabaja para garantizar la seguridad de las mujeres que buscan un aborto ante nuevas restricciones. Acompaña al personal que continúa brindando diversos servicios médicos en un entorno donde las clínicas a menudo enfrentan amenazas diarias."
-        },
-        {
-          "inicio": "15:11",
-          "fin": "16:56",
-          "duracion": 105,
-          "titulo": "Grey Gardens: Diva por siempre",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de Edith Bouvier Beale y su hija Edie, tía y prima de Jacqueline Kennedy Onassis."
-        },
-        {
-          "inicio": "16:56",
-          "fin": "18:01",
-          "duracion": 65,
-          "titulo": "Mare of Easttown : Miss Lady Hawk Herself",
-          "genero": "Entretenimientos",
-          "descripcion": "Mientras su vida se desmorona, Mare Sheehan, una detective de Pensilvania, investiga un asesinato local."
-        },
-        {
-          "inicio": "18:01",
-          "fin": "19:00",
-          "duracion": 59,
-          "titulo": "Mare of Easttown : Fathers",
-          "genero": "Entretenimientos",
-          "descripcion": "Mare visita la espeluznante escena de un crimen antes de informar al enfurecido padre de la víctima. Aparece un video de la noche del crimen, Mare interroga a los sospechosos en el caso y recibe al detective del condado con frialdad."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:05",
-          "duracion": 65,
-          "titulo": "Mare of Easttown : Enter Number Two",
-          "genero": "Entretenimientos",
-          "descripcion": "Mientras Mare y Colin analizan nueva evidencia, los registros telefónicos conducen a un sospechoso poco probable. Después de arremeter contra Helen por la custodia de Drew, Mare recibe un consejo inesperado de Richard."
-        },
-        {
-          "inicio": "20:05",
-          "fin": "21:04",
-          "duracion": 59,
-          "titulo": "Mare of Easttown : Poor Sisyphus",
-          "genero": "Entretenimientos",
-          "descripcion": "Mare debe alejarse del caso y Colin interroga a un sacerdote local sobre las circunstancias que motivaron su traslado a la parroquia. Una llamada anónima le da a Dawn la esperanza de que Katie todavía esté viva."
-        },
-        {
-          "inicio": "21:04",
-          "fin": "22:10",
-          "duracion": 66,
-          "titulo": "Mare of Easttown : Illusions",
-          "genero": "Entretenimientos",
-          "descripcion": "Durante la terapia, Mare habla con sinceridad de los problemas mentales que ha habido en su familia. Mientras tanto, Lori trata de averiguar toda la verdad concerniente a lo que le ocurrió a su hijo en la escuela."
-        },
-        {
-          "inicio": "22:10",
-          "fin": "23:15",
-          "duracion": 65,
-          "titulo": "Mare of Easttown : Sore Must Be the Storm",
-          "genero": "Entretenimientos",
-          "descripcion": "Después de un heroico rescate que la conduce al hospital, Mare se despierta con el dolor de la pérdida de un amigo. Luego, Mare recibe una segunda oportunidad por parte del jefe Charter."
-        },
-        {
-          "inicio": "23:15",
-          "fin": "00:29",
-          "duracion": 74,
-          "titulo": "Mare of Easttown : Sacrament",
-          "genero": "Entretenimientos",
-          "descripcion": "El caso da un giro devastador. La familia y los amigos de Mare procesan las consecuencias mientras ella intenta encontrar su propio camino."
-        }
-      ],
+      "martes": [],
       "miercoles": [
         {
           "inicio": "00:29",
@@ -2713,9 +2520,146 @@
           "titulo": "Grey Gardens: Diva por siempre",
           "genero": "Entretenimientos",
           "descripcion": "La vida de Edith Bouvier Beale y su hija Edie, tía y prima de Jacqueline Kennedy Onassis."
+        },
+        {
+          "inicio": "14:44",
+          "fin": "16:11",
+          "duracion": 87,
+          "titulo": "Quad Gods: Fuerza Inquebrantable",
+          "genero": "Deportivo",
+          "descripcion": "Se siguen las vidas de tres neoyorquinos con cuadriplejía que se reúnen en un laboratorio de rehabilitación neurológica, donde crean el primer equipo de deportes electrónicos totalmente cuadripléjico del mundo."
+        },
+        {
+          "inicio": "16:11",
+          "fin": "17:25",
+          "duracion": 74,
+          "titulo": "Task: Unidad Especial : Caminos cruzados",
+          "genero": "Deportivo",
+          "descripcion": "Tras una tragedia familiar, el agente especial Tom Brandis se ve obligado a regresar al trabajo de campo y lidera un nuevo grupo que investiga una serie de robos."
+        },
+        {
+          "inicio": "17:25",
+          "fin": "18:29",
+          "duracion": 64,
+          "titulo": "Task: Unidad Especial : Declaraciones familiares",
+          "genero": "Entretenimientos",
+          "descripcion": "La familia de Tom se prepara para el juicio. Robbie se enfrenta a un dilema. Maeve toma una decisión crucial que podría cambiar las cosas."
+        },
+        {
+          "inicio": "18:29",
+          "fin": "19:33",
+          "duracion": 64,
+          "titulo": "Task: Unidad Especial : Nadie es más fuerte que el perdón",
+          "genero": "Entretenimientos",
+          "descripcion": "Robbie y Cliff intentan encontrar un posible comprador. Tom y Grasso se sinceran con los Corazones Oscuros. Aleah y Lizzie interrogan a los excompañeros de trabajo de Peaches. Una redada lleva a Tom a una revelación impactante."
+        },
+        {
+          "inicio": "19:33",
+          "fin": "20:41",
+          "duracion": 68,
+          "titulo": "Task: Unidad Especial : Todos los caminos",
+          "genero": "Entretenimientos",
+          "descripcion": "Tom cuestiona la lealtad de su equipo de fuerza especial. Perry investiga a su propia pandilla en busca de respuestas y descubre una verdad impactante."
+        },
+        {
+          "inicio": "20:41",
+          "fin": "21:50",
+          "duracion": 69,
+          "titulo": "Task: Unidad Especial : Errantes",
+          "genero": "Entretenimientos",
+          "descripcion": "Con la ayuda de un testigo ocular, Tom y su equipo se acercan cada vez más a resolver el caso. Perry visita a Maeve, mientras Robbie pone en marcha su plan. Más tarde, Tom sigue una pista que lo lleva por un camino peligroso."
+        },
+        {
+          "inicio": "21:50",
+          "fin": "22:55",
+          "duracion": 65,
+          "titulo": "Task: Unidad Especial : Más allá de las ideas del bien y el mal, existe un río",
+          "genero": "Entretenimientos",
+          "descripcion": "La Unidad Especial, los Dark Hearts y Robbie convergen en el bosque, lo que da lugar a un dramático enfrentamiento con consecuencias de gran alcance."
+        },
+        {
+          "inicio": "22:55",
+          "fin": "00:00",
+          "duracion": 65,
+          "titulo": "Task: Unidad Especial : Una voz apacible y delicada",
+          "genero": "Serie / Ficción",
+          "descripcion": "Brad Ingelsby presenta esta serie original de HBO protagonizada por Mark Ruffalo como Tom Brandis, un agente del FBI radicado en los suburbios de Filadelfia cuya vida ha sido recientemente trastocada por una tragedia."
         }
       ],
-      "viernes": [],
+      "viernes": [
+        {
+          "inicio": "00:00",
+          "fin": "01:40",
+          "duracion": 100,
+          "titulo": "La vida inmortal de Henrietta Lacks",
+          "genero": "Documental",
+          "descripcion": "La historia de Henrietta Lacks, una mujer pobre de quien se lucró la industria cuando, tras morir en 1951 a causa de un tumor maligno uterino, extrajeron sin su consentimiento pedazos del tumor para emplearlos en investigaciones médicas."
+        },
+        {
+          "inicio": "01:40",
+          "fin": "02:50",
+          "duracion": 70,
+          "titulo": "Lil Rel Howery: En vivo desde Crenshaw",
+          "genero": "Cine",
+          "descripcion": "El actor y comediante, Lil Rel Howery, relata sus experiencias personales y comenta sobre algunas de sus inquietudes más profundas."
+        },
+        {
+          "inicio": "02:50",
+          "fin": "04:20",
+          "duracion": 90,
+          "titulo": "Arte negro: En ausencia de la luz",
+          "genero": "Entretenimientos",
+          "descripcion": "Una introducción al trabajo de algunos de los artistas visuales afroamericanos más importantes, incluidos Theaster Gates, Kerry James Marshall, Faith Ringgold, Amy Sherald y Carrie Mae Weems."
+        },
+        {
+          "inicio": "04:20",
+          "fin": "06:00",
+          "duracion": 100,
+          "titulo": "Siempre, Luis",
+          "genero": "Entretenimientos",
+          "descripcion": "La vida del migrante puertorriqueño e incansable activista Luis Miranda (padre de la mente maestra detrás de \"Hamilton"
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:45",
+          "duracion": 105,
+          "titulo": "Fuiste mi primer amor",
+          "genero": "Cine",
+          "descripcion": "La cineasta Cecilia Aldarondo recuerda su adolescencia durante los años 90, una generación que pensaba que había quedado olvidada."
+        },
+        {
+          "inicio": "07:45",
+          "fin": "09:30",
+          "duracion": 105,
+          "titulo": "Say Hey, Willie Mays! Un gigante del béisbol",
+          "genero": "Entretenimientos",
+          "descripcion": "La estrella Willie Mays se convierte en una de las primeras celebridades negras en los Estados Unidos en romper las barreras raciales."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "11:25",
+          "duracion": 115,
+          "titulo": "O.G.",
+          "genero": "Entretenimientos",
+          "descripcion": "Louis se encuentra en las últimas semanas de su condena en prisión, pero conocer a Beech, un joven que le ofrece su amistad, le traerá varios problemas."
+        },
+        {
+          "inicio": "11:25",
+          "fin": "13:40",
+          "duracion": 135,
+          "titulo": "Tony Hawk: Hasta que las ruedas aguanten",
+          "genero": "Deportivo",
+          "descripcion": "Entrevistas con patinadores profesionales e imágenes de archivo ponen de relieve la vida de Tony Hawk, su legendaria carrera y su relación con el deporte del que es un exponente desde hace décadas."
+        },
+        {
+          "inicio": "13:40",
+          "fin": "16:00",
+          "duracion": 140,
+          "titulo": "El mago de las mentiras",
+          "genero": "Documental",
+          "descripcion": "Bernie Madoff, corredor de bolsa y asesor financiero, fue detenido en 2008 por ser el autor del mayor fraude económico de la historia de los EE. UU. Su arresto destapó una estafa con consecuencias profundas y trágicas en todo el planeta."
+        }
+      ],
       "sabado": [],
       "domingo": []
     },
