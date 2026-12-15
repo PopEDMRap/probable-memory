@@ -1,333 +1,107 @@
 {
   "categoria": "cine_series",
-  "actualizado": "2026-12-13 21:31 ART",
+  "actualizado": "2026-12-15 03:07 ART",
   "programacion": {
     "cinear": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
           "fin": "02:00",
           "duracion": 120,
-          "titulo": "Testigo íntimo",
+          "titulo": "Llamen a Joe",
           "genero": "Entretenimientos",
-          "descripcion": "Facundo es un prominente abogado que aparenta llevar adelante una vida normal, pero mantiene una relación clandestina con Violeta, la novia de su mejor amigo, Rafael. Una noche, Violeta aparece muerta y todas las sospechas recaen en él."
+          "descripcion": "Convictos, estafados, adictos, músicos en problemas: todos buscan a Joe Stefanolo, el abogado penalista que hace más de cuatro décadas lucha por llevar a la justicia el espíritu y los ideales del rock."
         },
         {
           "inicio": "02:00",
           "fin": "04:00",
           "duracion": 120,
-          "titulo": "Todo por el ascenso",
+          "titulo": "El tío",
           "genero": "Deportivo",
-          "descripcion": "Se viene la Gran Final del Torneo Federal de Fútbol Argentino entre el Club Gimnasia y Esgrima de Mendoza y el Club Atlético Saavedra y quien gane pasará de Categoría. Para dos hinchas del Atlético significa el partido de sus vidas."
+          "descripcion": "A Dalmiro, la muerte de su hermano, lo obliga a ocuparse de su cuñada, sus sobrinos y de saldar una deuda de dinero que quedó pendiente. ¿Podrá?"
         },
         {
           "inicio": "04:00",
           "fin": "06:00",
           "duracion": 120,
-          "titulo": "Testigo íntimo",
+          "titulo": "Llamen a Joe",
           "genero": "Entretenimientos",
-          "descripcion": "Facundo es un prominente abogado que aparenta llevar adelante una vida normal, pero mantiene una relación clandestina con Violeta, la novia de su mejor amigo, Rafael. Una noche, Violeta aparece muerta y todas las sospechas recaen en él."
+          "descripcion": "Convictos, estafados, adictos, músicos en problemas: todos buscan a Joe Stefanolo, el abogado penalista que hace más de cuatro décadas lucha por llevar a la justicia el espíritu y los ideales del rock."
         },
         {
           "inicio": "06:00",
           "fin": "08:00",
-          "duracion": 120,
-          "titulo": "El señor de los pingüinos",
-          "genero": "Cine",
-          "descripcion": "Durante más de 30 años, se ha dedicado a proteger y concientizar sobre las 18 especies de pingüinos que existen en todo el mundo. La película narra el trabajo del conservacionista Pablo García Borboroglu."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "10:00",
-          "duracion": 120,
-          "titulo": "Algunos días sin música",
-          "genero": "Entretenimientos",
-          "descripcion": "Sebastián es un niño de 10 años que acaba de mudarse a un barrio suburbano junto a su familia, y quien muy pronto comenzará una amistad con Guzmán y Email, un par de pícaros compañeros siempre dispuestos a las más audaces travesuras."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "12:00",
-          "duracion": 120,
-          "titulo": "Casamiento en Buenos Aires",
-          "genero": "Cine",
-          "descripcion": "Dos amigas sufren el alejamiento de sus hombres tentados por los encantos de dos vampiresas. Una de las más recordadas comedias de la actriz, con disparatadas actuaciones."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "14:00",
-          "duracion": 120,
-          "titulo": "El señor de los pingüinos",
-          "genero": "Cine",
-          "descripcion": "Durante más de 30 años, se ha dedicado a proteger y concientizar sobre las 18 especies de pingüinos que existen en todo el mundo. La película narra el trabajo del conservacionista Pablo García Borboroglu."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "16:00",
-          "duracion": 120,
-          "titulo": "Algunos días sin música",
-          "genero": "Entretenimientos",
-          "descripcion": "Sebastián es un niño de 10 años que acaba de mudarse a un barrio suburbano junto a su familia, y quien muy pronto comenzará una amistad con Guzmán y Email, un par de pícaros compañeros siempre dispuestos a las más audaces travesuras."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "18:00",
-          "duracion": 120,
-          "titulo": "Milagro de amor",
-          "genero": "Entretenimientos",
-          "descripcion": "Margarita, una monja de clausura, es seducida por un Don Juan que la convence para que abandone los hábitos y se vaya con él. Años más tarde regresa al convento, pero descubre que alguien inesperado ocupó su lugar."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "20:00",
           "duracion": 120,
           "titulo": "Macongo, la Córdoba africana",
           "genero": "Entretenimientos",
           "descripcion": "Un investigador viaja por la provincia de Córdoba para rescatar las raíces africanas olvidadas."
         },
         {
-          "inicio": "20:00",
-          "fin": "22:00",
+          "inicio": "08:00",
+          "fin": "10:00",
           "duracion": 120,
           "titulo": "Una noche sin luna",
           "genero": "Entretenimientos",
           "descripcion": "Durante la noche de Fin de Año, tres personajes solitarios llegan a un pequeño pueblo perdido en el campo uruguayo donde tendrán una oportunidad para cambiar su destino."
-        }
-      ],
-      "martes": [],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "02:00",
-          "duracion": 120,
-          "titulo": "Porno para principiantes",
-          "genero": "Deportivo",
-          "descripcion": "Victor, un cineasta aficionado, es obligado por un mafioso local a dirigir una versión porno de \"La novia de Frankenstein\". Pero todo empeora cuando Víctor se enamora de la protagonista, una estrella porno internacional."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "04:00",
-          "duracion": 120,
-          "titulo": "El pozo",
-          "genero": "Entretenimientos",
-          "descripcion": "Pilar, autista, no se comunica con los otros y vive en su propio mundo de fantasía. Cuando su familia la interna, ella encuentra otra forma de vivir, pero una decisión extraordinaria cambiará la vida de todos."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "06:00",
-          "duracion": 120,
-          "titulo": "Porno para principiantes",
-          "genero": "Deportivo",
-          "descripcion": "Victor, un cineasta aficionado, es obligado por un mafioso local a dirigir una versión porno de \"La novia de Frankenstein\". Pero todo empeora cuando Víctor se enamora de la protagonista, una estrella porno internacional."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "08:00",
-          "duracion": 120,
-          "titulo": "El navegante solitario",
-          "genero": "Documental",
-          "descripcion": "Cuatro travesías épicas entre 1931 y 1955 encumbraron a Vito Dumas como el mayor navegante solitario de la historia y un auténtico ídolo popular. Pero la envidia y el odio de algunos lo convirtieron en el hecho maldito de la náutica."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "10:00",
-          "duracion": 120,
-          "titulo": "Cetáceos",
-          "genero": "Serie / Ficción",
-          "descripcion": "Clara y Alejandro se mudan a una casa nueva. Pocos días después, él viaja por trabajo y ella se queda sola, rodeada de cajas cerradas. Ese desorden la impulsa a aceptar una serie de invitaciones azarosas que la alejarán del mundo hermético."
         },
         {
           "inicio": "10:00",
           "fin": "12:00",
           "duracion": 120,
-          "titulo": "Prisioneros de una noche",
+          "titulo": "Milagro de amor",
           "genero": "Entretenimientos",
-          "descripcion": "Una sola noche es suficiente para que dos almas perdidas se condenen a un encuentro fugaz y esperanzador. En un lapso de pocas horas un peón y una bailarina se encuentran, se enamoran y se separan por culpa de un hombre."
+          "descripcion": "Margarita, una monja de clausura, es seducida por un Don Juan que la convence para que abandone los hábitos y se vaya con él. Años más tarde regresa al convento, pero descubre que alguien inesperado ocupó su lugar."
         },
         {
           "inicio": "12:00",
           "fin": "14:00",
           "duracion": 120,
-          "titulo": "El navegante solitario",
-          "genero": "Documental",
-          "descripcion": "Cuatro travesías épicas entre 1931 y 1955 encumbraron a Vito Dumas como el mayor navegante solitario de la historia y un auténtico ídolo popular. Pero la envidia y el odio de algunos lo convirtieron en el hecho maldito de la náutica."
+          "titulo": "Macongo, la Córdoba africana",
+          "genero": "Entretenimientos",
+          "descripcion": "Un investigador viaja por la provincia de Córdoba para rescatar las raíces africanas olvidadas."
         },
         {
           "inicio": "14:00",
           "fin": "16:00",
           "duracion": 120,
-          "titulo": "Cetáceos",
-          "genero": "Serie / Ficción",
-          "descripcion": "Clara y Alejandro se mudan a una casa nueva. Pocos días después, él viaja por trabajo y ella se queda sola, rodeada de cajas cerradas. Ese desorden la impulsa a aceptar una serie de invitaciones azarosas que la alejarán del mundo hermético."
+          "titulo": "Una noche sin luna",
+          "genero": "Entretenimientos",
+          "descripcion": "Durante la noche de Fin de Año, tres personajes solitarios llegan a un pequeño pueblo perdido en el campo uruguayo donde tendrán una oportunidad para cambiar su destino."
         },
         {
           "inicio": "16:00",
           "fin": "18:00",
           "duracion": 120,
-          "titulo": "Casamiento en Buenos Aires",
-          "genero": "Cine",
-          "descripcion": "Dos amigas sufren el alejamiento de sus hombres tentados por los encantos de dos vampiresas. Una de las más recordadas comedias de la actriz, con disparatadas actuaciones."
+          "titulo": "El ladrón canta boleros",
+          "genero": "Entretenimientos",
+          "descripcion": "Un cantante de boleros, decepcionado porque ha tenido poco éxito con su carrera. Tras hacerse pasar por muerto consigue el éxito póstumo, pero ya no puede disfrutar de la fama."
         },
         {
           "inicio": "18:00",
           "fin": "20:00",
           "duracion": 120,
-          "titulo": "El señor de los pingüinos",
-          "genero": "Cine",
-          "descripcion": "Durante más de 30 años, se ha dedicado a proteger y concientizar sobre las 18 especies de pingüinos que existen en todo el mundo. La película narra el trabajo del conservacionista Pablo García Borboroglu."
+          "titulo": "Paternal",
+          "genero": "Documental",
+          "descripcion": "Documental sobre la vuelta de dos hermanos al barrio de Paternal, donde vivieron con su familia, y en el que reviven juntos recuerdos de la infancia."
         },
         {
           "inicio": "20:00",
           "fin": "22:00",
           "duracion": 120,
-          "titulo": "Algunos días sin música",
+          "titulo": "Soleada",
           "genero": "Entretenimientos",
-          "descripcion": "Sebastián es un niño de 10 años que acaba de mudarse a un barrio suburbano junto a su familia, y quien muy pronto comenzará una amistad con Guzmán y Email, un par de pícaros compañeros siempre dispuestos a las más audaces travesuras."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "00:00",
-          "duracion": 120,
-          "titulo": "Todo por el ascenso",
-          "genero": "Deportivo",
-          "descripcion": "Se viene la Gran Final del Torneo Federal de Fútbol Argentino entre el Club Gimnasia y Esgrima de Mendoza y el Club Atlético Saavedra y quien gane pasará de Categoría. Para dos hinchas del Atlético significa el partido de sus vidas."
-        }
-      ]
-    },
-    "tnt": {
-      "lunes": [
-        {
-          "inicio": "00:08",
-          "fin": "02:49",
-          "duracion": 161,
-          "titulo": "Duna",
-          "genero": "Entretenimientos",
-          "descripcion": "Paul Atreides, un joven brillante y talentoso, debe viajar a Arrakis, también llamado 'Dune', que se ha convertido en el planeta más importante del universo. Su misión: asegurar el futuro de su familia y su pueblo. Una gigantesca lucha que acabará en una guerra interestelar."
-        },
-        {
-          "inicio": "02:49",
-          "fin": "05:32",
-          "duracion": 163,
-          "titulo": "Duna - Parte dos",
-          "genero": "Entretenimientos",
-          "descripcion": "En su travesía mítica, Paul Atreides se alía con Chani y los fremen en busca de venganza y decide luchar por impedir un futuro terrible que solo él puede prever."
-        },
-        {
-          "inicio": "05:32",
-          "fin": "05:47",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "05:47",
-          "fin": "06:00",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:38",
-          "duracion": 38,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:38",
-          "fin": "06:54",
-          "duracion": 16,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:54",
-          "fin": "07:07",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "07:07",
-          "fin": "08:43",
-          "duracion": 96,
-          "titulo": "Un juego entre amigos",
-          "genero": "Deportivo",
-          "descripcion": "Cuando un grupo de amigos hace una pausa en sus vidas atareadas para emborracharse mientras juegan a un extraño juego de mesa, sus secretos más oscuros salen a la luz y las situaciones más disparatadas los obligan a enfrentarse a su pasado."
-        },
-        {
-          "inicio": "08:43",
-          "fin": "10:38",
-          "duracion": 115,
-          "titulo": "El Grinch",
-          "genero": "Serie / Ficción",
-          "descripcion": "Es malvado, verde y no le gusta ni un poco la temporada decembrina. Desde lo más alto del monte Crumpit, el Grinch observa a los residentes de Villaquién prepararse alegremente para celebrar la Navidad. El Grinch nació en Villaquién hace muchos años pero, tras ser desterrado por su temible apariencia y tener un amor no correspondido por Martha May Whovier, se ha vuelto amargado. Finalmente, el Grinch decide acabar con toda la felicidad y, con la ayuda de su perro Max, planea robar la navidad de Villaquién, haciendo desaparecer los regalos, decoraciones, árboles y todo lo que se usa para alegrar la temporada. En su camino, conoce a una niña que tampoco siente el espíritu navideño. Ambos tienen muchas cosas en común y juntos van a descubrirlas."
-        },
-        {
-          "inicio": "10:38",
-          "fin": "12:34",
-          "duracion": 116,
-          "titulo": "El tesoro del Amazonas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un aspirante a chef es contratado para llevar a casa al hijo de un mafioso del Amazonas, pero se ve involucrado en la lucha contra un tiránico opresor de la ciudad y la búsqueda de un tesoro legendario."
-        },
-        {
-          "inicio": "12:34",
-          "fin": "14:56",
-          "duracion": 142,
-          "titulo": "Una tormenta perfecta",
-          "genero": "Entretenimientos",
-          "descripcion": "El Andrea Gail es un barco de pesca capitaneado por Billy Tyne, un veterano pescador cuyas últimas salidas se han saldado con paupérrimas capturas. Buscando un golpe de suerte que haga cambiar esta mala racha, se interna en el Flemish Cap, un lugar más allá de las zonas frecuentadas por los pescadores. Lo que ignora es que, a la zona donde faena, se está aproximando la tormenta más aterradora y destructiva que se pueda concebir."
-        },
-        {
-          "inicio": "14:56",
-          "fin": "16:54",
-          "duracion": 118,
-          "titulo": "Cry Macho",
-          "genero": "Entretenimientos",
-          "descripcion": "Una exestrella de rodeo y criador de caballos retirado acepta un encargo de un antiguo jefe que consiste en traer a su hijo pequeño desde México de vuelta a casa para alejarlo de su madre alcohólica. En el viaje, ambos se embarcarán en una inesperada aventura."
-        },
-        {
-          "inicio": "16:54",
-          "fin": "18:41",
-          "duracion": 107,
-          "titulo": "Trolls",
-          "genero": "Entretenimientos",
-          "descripcion": "Conocidos por sus locos y mágicos cabellos de colores, los Trolls son las criaturas más felices y alegres que irrumpen en la música. Pero su entorno de arco iris y pasteles cambiará para siempre cuando su líder, Poppy, deba embarcarse en una misión de rescate que la llevará muy lejos del único mundo que siempre ha conocido."
-        },
-        {
-          "inicio": "18:41",
-          "fin": "20:32",
-          "duracion": 111,
-          "titulo": "Trolls 2 World Tour",
-          "genero": "Entretenimientos",
-          "descripcion": "En una aventura que les llevará más allá de todo lo que habían conocido, Poppy y Branch descubren que su tribu de Trolls es solo una de las seis que existen, que el resto están repartidas en seis reinos y consagradas a seis tipos distintos de música: funk, country, tecno, clásica, pop y rock. La reina Bárbara, miembro de la realeza del hard rock, y su padre, el Rey Metal, quieren acabar con el resto de géneros musicales e imponer el reinado del rock. Con el destino del mundo en juego, Poppy y Branch, junto con el resto de la pandilla - Grandullón, Chanelle, Satén, Cooper y Guy Diamante -, visitarán los demás reinos para unir a los Trolls contra los planes de Barb de eclipsarlos a todos."
-        },
-        {
-          "inicio": "20:32",
-          "fin": "22:03",
-          "duracion": 91,
-          "titulo": "Masterchef Celebrity Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Esta edición de MasterChef contará con participantes famosos. Ellos tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Serán evaluados por un exigente jurado conformado por Maru Botana, Damián Betular y Germán Martitegui."
-        },
-        {
-          "inicio": "22:03",
-          "fin": "00:58",
-          "duracion": 175,
-          "titulo": "Duna",
-          "genero": "Entretenimientos",
-          "descripcion": "Paul Atreides, un joven brillante y talentoso, debe viajar a Arrakis, también llamado 'Dune', que se ha convertido en el planeta más importante del universo. Su misión: asegurar el futuro de su familia y su pueblo. Una gigantesca lucha que acabará en una guerra interestelar."
+          "descripcion": "Adriana tiene dos hijos adolescentes, un marido y el sueño cumplido de la casa de verano en la que se instalan. Sin embargo, Adriana emprende un camino de introspección que la lleva a preguntarse si está viviendo la vida que quiere."
         }
       ],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "tnt": {
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:58",
@@ -336,402 +110,137 @@
           "titulo": "Duna - Parte dos",
           "genero": "Entretenimientos",
           "descripcion": "En su travesía mítica, Paul Atreides se alía con Chani y los fremen en busca de venganza y decide luchar por impedir un futuro terrible que solo él puede prever."
-        }
-      ],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
-        {
-          "inicio": "01:50",
-          "fin": "03:43",
-          "duracion": 113,
-          "titulo": "1917",
-          "genero": "Entretenimientos",
-          "descripcion": "En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible. En una carrera contrarreloj, deberán atravesar el territorio enemigo para entregar un mensaje que evitará un mortífero ataque contra cientos de soldados, entre ellos el propio hermano de Blake."
         },
         {
           "inicio": "03:43",
-          "fin": "05:22",
-          "duracion": 99,
-          "titulo": "Sniper: Fuego oculto",
-          "genero": "Cine",
-          "descripcion": "Los francotiradores de élite Brandon Beckett y Richard Miller deben proteger un gaseoducto que buscan un grupo de terroristas. Cuando varios francotiradores son asesinados por un tirador fantasma que conoce exactamente su localización, la situación comienza a complicarse."
+          "fin": "05:31",
+          "duracion": 108,
+          "titulo": "Cry Macho",
+          "genero": "Entretenimientos",
+          "descripcion": "Una exestrella de rodeo y criador de caballos retirado acepta un encargo de un antiguo jefe que consiste en traer a su hijo pequeño desde México de vuelta a casa para alejarlo de su madre alcohólica. En el viaje, ambos se embarcarán en una inesperada aventura."
         },
         {
-          "inicio": "05:22",
+          "inicio": "05:31",
+          "fin": "05:40",
+          "duracion": 15,
+          "titulo": "Hollywood One on One",
+          "genero": "Entretenimientos",
+          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
+        },
+        {
+          "inicio": "05:40",
+          "fin": "05:56",
+          "duracion": 16,
+          "titulo": "Hollywood One on One",
+          "genero": "Entretenimientos",
+          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
+        },
+        {
+          "inicio": "05:56",
           "fin": "06:00",
-          "duracion": 38,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:12",
           "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:12",
-          "fin": "06:22",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:22",
-          "fin": "06:35",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:35",
-          "fin": "08:32",
-          "duracion": 117,
-          "titulo": "El cazador y la reina del hielo",
-          "genero": "Entretenimientos",
-          "descripcion": "Mucho antes de ser apuñalada y vencida por Blancanieves, la malvada reina Ravenna fue testigo de cómo su hermana Freya sufría una desgarradora traición y huía del reino. Freya vive desde entonces en un lejano palacio invernal, donde ha creado una legión de cazadores, pero descubre que Eric y la guerrera Sara han incumplido la única regla impuesta a los soldados: desterrar el amor eternamente de sus corazones."
-        },
-        {
-          "inicio": "08:32",
-          "fin": "10:18",
-          "duracion": 106,
-          "titulo": "Todopoderoso 2",
-          "genero": "Entretenimientos",
-          "descripcion": "Evan Baxter acaba de ser elegido al Congreso de Estados Unidos y se muda de Buffalo con su familia para vivir en una urbanización del norte de Virginia. Una vez allí, su vida sufre un importante vuelco cuando Dios le dice que una devastadora inundación se acerca para limpiar la Tierra nuevamente y le ordena construir un arca. Cuando Baxter acepta y su apariencia empieza a cambiar rápidamente, llama la atención de los medios y su atónita familia no acaba de decidir si Evan sufre la crisis de los cuarenta llevada a extremos inimaginables o si realmente ha descubierto algo de proporciones bíblicas."
-        },
-        {
-          "inicio": "10:18",
-          "fin": "12:55",
-          "duracion": 157,
-          "titulo": "Atrápame si puedes",
-          "genero": "Entretenimientos",
-          "descripcion": "En 1963, cuando las autoridades del banco Chase Manhattan le niegan un préstamo a Frank Abagnale, su familia comienza a desmoronarse. Mientras sus padres comienzan los trámites del divorcio, Frank Jr., asustado, huye de su casa. Cuando se le agota su dinero, comienza a realizar fraudes bancarios para obtener más. Sus timos crecen que logra robar más de dos millones de dólares. Mientras tanto, Carl Hanratty, un agente del FBI especializado en fraudes con cheques, comienza a perseguir a Frank, recibiendo muy poca ayuda de sus superiores."
-        },
-        {
-          "inicio": "12:55",
-          "fin": "15:33",
-          "duracion": 158,
-          "titulo": "Apolo 13",
-          "genero": "Entretenimientos",
-          "descripcion": "Los astronautas Jim Lovell, Fred Haise y Jack Swigert descubren que todo va según lo previsto tras abandonar la órbita de la Tierra. Sin embargo, cuando explota un tanque de oxígeno, el aterrizaje previsto en la Luna se cancela. Las tensiones posteriores dentro de la tripulación y numerosos problemas técnicos amenazan tanto la supervivencia de los astronautas como su regreso seguro a la Tierra. Ahora, la NASA debe apresurarse en una carrera contra el tiempo para idear una estrategia que traiga a sus tres astronautas sanos y salvos."
-        },
-        {
-          "inicio": "15:33",
-          "fin": "17:39",
-          "duracion": 126,
-          "titulo": "Tornado",
-          "genero": "Documental",
-          "descripcion": "El presentador del tiempo Bill Harding está tratando de que su esposa, la cazadora de tornados Jo, firme los papeles del divorcio para que él pueda casarse con su novia Melissa. Pero la madre naturaleza, en forma de una serie de tornados intensos que azotan Oklahoma, tiene otros planes. De pronto, los tres se unen a un equipo de cazadores de tornados en su intento por insertar un dispositivo de medición innovador en el corazón de los violentos fenómenos climáticos."
-        },
-        {
-          "inicio": "17:39",
-          "fin": "20:04",
-          "duracion": 145,
-          "titulo": "Una tormenta perfecta",
-          "genero": "Entretenimientos",
-          "descripcion": "El Andrea Gail es un barco de pesca capitaneado por Billy Tyne, un veterano pescador cuyas últimas salidas se han saldado con paupérrimas capturas. Buscando un golpe de suerte que haga cambiar esta mala racha, se interna en el Flemish Cap, un lugar más allá de las zonas frecuentadas por los pescadores. Lo que ignora es que, a la zona donde faena, se está aproximando la tormenta más aterradora y destructiva que se pueda concebir."
-        },
-        {
-          "inicio": "20:04",
-          "fin": "22:00",
-          "duracion": 116,
-          "titulo": "El tesoro del Amazonas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un aspirante a chef es contratado para llevar a casa al hijo de un mafioso del Amazonas, pero se ve involucrado en la lucha contra un tiránico opresor de la ciudad y la búsqueda de un tesoro legendario."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "00:08",
-          "duracion": 128,
-          "titulo": "1917",
-          "genero": "Entretenimientos",
-          "descripcion": "En lo más crudo de la Primera Guerra Mundial, dos jóvenes soldados británicos, Schofield y Blake reciben una misión aparentemente imposible. En una carrera contrarreloj, deberán atravesar el territorio enemigo para entregar un mensaje que evitará un mortífero ataque contra cientos de soldados, entre ellos el propio hermano de Blake."
-        }
-      ]
-    },
-    "warner": {
-      "lunes": [
-        {
-          "inicio": "00:24",
-          "fin": "00:50",
-          "duracion": 26,
-          "titulo": "The Big Bang Theory : The Isolation Permutation",
-          "genero": "Entretenimientos",
-          "descripcion": "Penny y Bernadette van a comprar el vestido de novia sin Amy. Cuando esta se entera, se le rompe el corazón y presiona a Sheldon con sexo."
-        },
-        {
-          "inicio": "00:50",
-          "fin": "01:16",
-          "duracion": 26,
-          "titulo": "The Big Bang Theory : The Ornithophobia Diffusion",
-          "genero": "Entretenimientos",
-          "descripcion": "Leonard y Penny pasan un tiempo solos; Sheldon intenta enfrentar su miedo a los pájaros."
-        },
-        {
-          "inicio": "01:16",
-          "fin": "01:41",
-          "duracion": 25,
-          "titulo": "The Big Bang Theory : The Flaming Spittoon Acquisition",
-          "genero": "Entretenimientos",
-          "descripcion": "Sheldon está celoso cuando Stuart, un chico de la tienda de libros de historietas, le pide una cita a Amy."
-        },
-        {
-          "inicio": "01:41",
-          "fin": "02:03",
-          "duracion": 22,
-          "titulo": "The Big Bang Theory : The Speckerman Recurrence",
-          "genero": "Entretenimientos",
-          "descripcion": "Leonard debe enfrentarse a un acosador que lo atacó en la secundaria. Mientras tanto, Penny se da cuenta de que ella era una matona también."
-        },
-        {
-          "inicio": "02:03",
-          "fin": "02:26",
-          "duracion": 23,
-          "titulo": "The Big Bang Theory : The Shiny Trinket Maneuver",
-          "genero": "Infantil",
-          "descripcion": "Amy se molesta con Sheldon cuando él no se impresiona con su logro más reciente; Howard lucha con la aversión a los niños de Bernadette."
-        },
-        {
-          "inicio": "02:26",
-          "fin": "02:47",
-          "duracion": 21,
-          "titulo": "The Big Bang Theory : The Recombination Hypothesis",
-          "genero": "Entretenimientos",
-          "descripcion": "Todo puede cambiar cuando Leonard invita espontáneamente a Penny a una cena romántica."
-        },
-        {
-          "inicio": "02:47",
-          "fin": "03:09",
-          "duracion": 22,
-          "titulo": "Two and a Half Men : Untainted by Filth",
+          "titulo": "TNT Buzz",
           "genero": "Noticiero",
-          "descripcion": "Charlie y Alan salen de fiesta para celebrar una buena noticia. Luego, despiertan juntos en una cama con una mujer desconocida."
-        },
-        {
-          "inicio": "03:09",
-          "fin": "03:30",
-          "duracion": 21,
-          "titulo": "Two and a Half Men : Gorp. Fnark. Schmegle.",
-          "genero": "Entretenimientos",
-          "descripcion": "Chelsea intenta ayudar a su hermosa antigua compañera de cuarto luego de que esta rompiera con su novio."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "03:53",
-          "duracion": 23,
-          "titulo": "Two and a Half Men : Captain Terry's Spray-On Hair",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlie descubre que no ha estado satisfaciendo a Chelsea. Alan intenta arreglar su cabello sin gastar mucho dinero."
-        },
-        {
-          "inicio": "03:53",
-          "fin": "04:12",
-          "duracion": 19,
-          "titulo": "Two and a Half Men : That's Why They Call It Ball Room",
-          "genero": "Entretenimientos",
-          "descripcion": "A Charlie se le ocurre la idea de hacer un acuerdo prenupcial, pero descubre que Chelsea no ha sido completamente honesta sobre sus finanzas."
-        },
-        {
-          "inicio": "04:12",
-          "fin": "04:33",
-          "duracion": 21,
-          "titulo": "Two and a Half Men : Warning, It's Dirty",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlie intenta entrenar a Jake en el arte de la infidelidad mientras su novia está de viaje por la Navidad."
-        },
-        {
-          "inicio": "04:33",
-          "fin": "04:56",
-          "duracion": 23,
-          "titulo": "Two and a Half Men : Fart Jokes, Pie and Celeste",
-          "genero": "Entretenimientos",
-          "descripcion": "Jake escribe canciones de amor para cortejar a su exnovia, Herb y Alan le esconden a Judith su amistad secreta."
-        },
-        {
-          "inicio": "04:56",
-          "fin": "05:41",
-          "duracion": 45,
-          "titulo": "All American : Things Done Changed",
-          "genero": "Entretenimientos",
-          "descripcion": "Comienza un nuevo año escolar y Spencer y Jordan son oficialmente elegibles para el draft de la NFL, lo que coloca a Spencer en el centro de la atención mediática. Olivia regresa a Los Ángeles tras haber cambiado su tiempo en Londres."
-        },
-        {
-          "inicio": "05:41",
-          "fin": "05:49",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos."
-        },
-        {
-          "inicio": "05:49",
-          "fin": "06:00",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos."
+          "descripcion": "Programa de entrevista, reportaje y noticias del mundo del entretenimiento que lo ponen al corriente del acontecer actual."
         },
         {
           "inicio": "06:00",
-          "fin": "06:22",
-          "duracion": 22,
-          "titulo": "Cobra Kai : Esqueleto",
+          "fin": "07:35",
+          "duracion": 95,
+          "titulo": "Peter Rabbit: conejo en fuga",
           "genero": "Entretenimientos",
-          "descripcion": "Johnny intenta reclutar más estudiantes. Daniel acompaña al baile de la escuela secundaria a Samantha. Miguel lleva las cosas demasiado lejos con sus matones."
+          "descripcion": "Bea, Thomas, y los conejos han hecho las paces como una familia, pero a pesar de sus mejores esfuerzos, Peter no parece sacudirse su traviesa reputación. Aventurándose más allá del jardín, Peter se adentra en las calles menos recomendables de la ciudad donde sus trastadas son mejor apreciadas. Pero cuando su peluda familia se encuentra en peligro, Peter deberá decidir qué tipo de conejo quiere ser."
         },
         {
-          "inicio": "06:22",
-          "fin": "06:52",
-          "duracion": 30,
-          "titulo": "Cobra Kai : Cobra Kai nunca muere",
+          "inicio": "07:35",
+          "fin": "09:08",
+          "duracion": 93,
+          "titulo": "Trolls",
           "genero": "Entretenimientos",
-          "descripcion": "Un vandalismo en un cartel publicitario de Daniel provoca tensión con Johnny. El hijo de Johnny, Robby, está avergonzado por su padre y su nuevo dojo. Además, el acoso contra Miguel se intensifica."
+          "descripcion": "Conocidos por sus locos y mágicos cabellos de colores, los Trolls son las criaturas más felices y alegres que irrumpen en la música. Pero su entorno de arco iris y pasteles cambiará para siempre cuando su líder, Poppy, deba embarcarse en una misión de rescate que la llevará muy lejos del único mundo que siempre ha conocido."
         },
         {
-          "inicio": "06:52",
-          "fin": "08:30",
-          "duracion": 98,
-          "titulo": "Los Croods 2: Una nueva era",
+          "inicio": "09:08",
+          "fin": "10:51",
+          "duracion": 103,
+          "titulo": "Trolls 2 World Tour",
           "genero": "Entretenimientos",
-          "descripcion": "La familia prehistórica de los Crood enfrenta el desafío de una familia rival, los Betterman, quienes afirman estar más evolucionados."
+          "descripcion": "En una aventura que les llevará más allá de todo lo que habían conocido, Poppy y Branch descubren que su tribu de Trolls es solo una de las seis que existen, que el resto están repartidas en seis reinos y consagradas a seis tipos distintos de música: funk, country, tecno, clásica, pop y rock. La reina Bárbara, miembro de la realeza del hard rock, y su padre, el Rey Metal, quieren acabar con el resto de géneros musicales e imponer el reinado del rock. Con el destino del mundo en juego, Poppy y Branch, junto con el resto de la pandilla - Grandullón, Chanelle, Satén, Cooper y Guy Diamante -, visitarán los demás reinos para unir a los Trolls contra los planes de Barb de eclipsarlos a todos."
         },
         {
-          "inicio": "08:30",
-          "fin": "08:54",
-          "duracion": 24,
-          "titulo": "The Big Bang Theory : The Rothman Disintegration",
-          "genero": "Entretenimientos",
-          "descripcion": "Sheldon y su némesis, Kripke, compiten por una oficina. Penny se siente incómoda tras recibir un regalo de Amy."
+          "inicio": "10:51",
+          "fin": "12:42",
+          "duracion": 111,
+          "titulo": "xXx: Reactivado",
+          "genero": "Cine",
+          "descripcion": "Xander Cage es dado por muerto tras un incidente. Sin embargo regresa a la acción secretamente para una misión con su mano derecha Augustus Gibbons."
         },
         {
-          "inicio": "08:54",
-          "fin": "09:18",
-          "duracion": 24,
-          "titulo": "The Big Bang Theory : The Werewolf Transformation",
-          "genero": "Entretenimientos",
-          "descripcion": "La rutina de Sheldon es interrumpida cuando su peluquero se enferma; Wolowitz duda sobre su decisión de ir al espacio."
-        },
-        {
-          "inicio": "09:18",
-          "fin": "09:42",
-          "duracion": 24,
-          "titulo": "The Big Bang Theory : The Weekend Vortex",
-          "genero": "Entretenimientos",
-          "descripcion": "Sheldon planea un maratón de videojuegos con los chicos en vez de asistir a la fiesta de la tía de Amy."
-        },
-        {
-          "inicio": "09:42",
-          "fin": "10:07",
-          "duracion": 25,
-          "titulo": "Two and a Half Men : Yay, No Polyps!",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlie se somete a una colonoscopia para evitar un viaje para ver a los intolerables padres de Chelsea, pero los descubre en su sala cuando él regresa a casa."
-        },
-        {
-          "inicio": "10:07",
-          "fin": "10:34",
-          "duracion": 27,
-          "titulo": "Two and a Half Men : Crude and Uncalled For",
-          "genero": "Entretenimientos",
-          "descripcion": "Una pelea en un bar envía a Alan a la cárcel. A Charlie le preocupa que Chelsea esté interesada en el abogado encargado del caso de Alan."
-        },
-        {
-          "inicio": "10:34",
-          "fin": "10:59",
-          "duracion": 25,
-          "titulo": "Two and a Half Men : Aye, Aye, Captain Douche",
-          "genero": "Entretenimientos",
-          "descripcion": "La relación de Charlie con Chelsea se ve amenazada debido a los celos de él, pues desaprueba la amistad entre Chelsea y Brad."
-        },
-        {
-          "inicio": "10:59",
-          "fin": "11:25",
-          "duracion": 26,
-          "titulo": "Two and a Half Men : Tinkle Like a Princess",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlie regresa con una esposa nueva después de huir a Las Vegas."
-        },
-        {
-          "inicio": "11:25",
-          "fin": "11:52",
-          "duracion": 27,
-          "titulo": "Two and a Half Men : I Found Your Mustache",
-          "genero": "Entretenimientos",
-          "descripcion": "Luego de haber terminado su relación, Charlie y Chelsea se reencuentran y tienen una aventura de una noche."
-        },
-        {
-          "inicio": "11:52",
-          "fin": "12:16",
-          "duracion": 24,
-          "titulo": "Two and a Half Men : Ixnay on the Oggie Day",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlie sale con la mejor amiga de Chelsea, creando problemas cuando esta quiera volver con él. Alan se sorprende al ver los efectos que tiene en una de sus pacientes."
-        },
-        {
-          "inicio": "12:16",
-          "fin": "12:54",
-          "duracion": 38,
-          "titulo": "Cobra Kai : All Valley",
-          "genero": "Entretenimientos",
-          "descripcion": "Daniel comienza a entrenar a su nuevo alumno usando el método clásico del señor Miyagi. Robby enfrenta la tentación de volver a sus hábitos delictivos. Por otra parte, Johnny le da consejos a Miguel para su primera cita con Samantha."
-        },
-        {
-          "inicio": "12:54",
-          "fin": "15:22",
-          "duracion": 148,
-          "titulo": "El último gran héroe",
+          "inicio": "12:42",
+          "fin": "15:24",
+          "duracion": 162,
+          "titulo": "Rey Richard: una familia ganadora",
           "genero": "Deportivo",
-          "descripcion": "Un joven aficionado al cine es transportado dentro de una película con su héroe favorito tras recibir un boleto mágico."
+          "descripcion": "Richard Williams ayudó a criar a dos de las deportistas más extraordinarias de todos los tiempos, dos atletas que acabarían cambiando para siempre el deporte del tenis. Sirviéndose de métodos poco convencionales, elaboró un plan que convertiría a Venus y Serena Williams en iconos legendarios."
         },
         {
-          "inicio": "15:22",
-          "fin": "17:43",
-          "duracion": 141,
-          "titulo": "Batman eternamente",
+          "inicio": "15:24",
+          "fin": "17:01",
+          "duracion": 97,
+          "titulo": "Lluvia de hamburguesas",
           "genero": "Entretenimientos",
-          "descripcion": "La ciudad de Gotham está amenazada por un psicópata que ha inventado un estrafalario aparato que permite absorber las ondas cerebrales de los seres humanos."
+          "descripcion": "Flint Lockwood se cree un genio, pero ninguna de las cosas que ha inventado tienen sentido o son verdaderamente útiles. Cuando su comunidad pasa por una crisis económica debido al cierre de la principal empresa, Flint decide probar su última invención, una máquina que convierte el agua en comida. Pero algo sale mal y el aparato termina en la atmósfera, y, como resultado, empieza a llover comida."
         },
         {
-          "inicio": "17:43",
-          "fin": "19:43",
-          "duracion": 120,
-          "titulo": "La nana mágica",
-          "genero": "Infantil",
-          "descripcion": "Un hombre viudo contrata a una mujer misteriosa que usa la magia para controlar a sus siete niños desobedientes."
+          "inicio": "17:01",
+          "fin": "18:49",
+          "duracion": 108,
+          "titulo": "Lluvia de hamburguesas 2: la venganza de las sobras",
+          "genero": "Cine",
+          "descripcion": "El genio e inventor Flint Lockwoods acaba siendo reconocido por su ídolo Chester V, que lo invita a unirse a 'The Live Corp Company', donde los fabricantes más brillantes del mundo crean nuevas tecnologías para el bienestar de la humanidad. La mano derecha del empresario es Barb, una orangután dotada de un cerebro altamente evolucionado que le permite ser manipuladora. El sueño de esta habilidosa criatura cambia cuando descubre que la máquina de su invención, destinada a convertir el agua en alimentos, ha pasado a crear híbridos entre comidas y animales. Para salvar a la civilización, el jefe envía a Flint y a sus colegas a una peligrosa misión, que los llevará a enfrentarse a 'tacocodrilos, gambancés, quesoarañas' con doble de tocineta y otras mezclas igualmente extravagantes."
         },
         {
-          "inicio": "19:43",
-          "fin": "22:00",
-          "duracion": 137,
-          "titulo": "Barbie",
+          "inicio": "18:49",
+          "fin": "20:59",
+          "duracion": 130,
+          "titulo": "Sólo para parejas",
+          "genero": "Deportivo",
+          "descripcion": "Cuatro parejas van de vacaciones a un resort en una isla tropical. Una de ellas está allí para trabajar en su matrimonio, las otras están para divertirse, tomar el sol, hacer esquí acuático, descansar en el spa, entre otras cosas. Sin embargo, pronto descubren que la asistencia a la terapia conyugal no es opcional, sino obligatoria."
+        },
+        {
+          "inicio": "20:59",
+          "fin": "22:30",
+          "duracion": 91,
+          "titulo": "Masterchef Celebrity Argentina",
           "genero": "Entretenimientos",
-          "descripcion": "Después de ser expulsada de Barbieland por no ser una muñeca de aspecto perfecto, Barbie parte hacia el mundo humano para encontrar la verdadera felicidad."
+          "descripcion": "Esta edición de MasterChef contará con participantes famosos. Ellos tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Serán evaluados por un exigente jurado conformado por Maru Botana, Damián Betular y Germán Martitegui."
         },
         {
-          "inicio": "22:00",
-          "fin": "23:59",
-          "duracion": 119,
-          "titulo": "30 días para ir a la cárcel",
+          "inicio": "22:30",
+          "fin": "01:00",
+          "duracion": 150,
+          "titulo": "El sorprendente Hombre Araña",
           "genero": "Entretenimientos",
-          "descripcion": "Un banquero inversionista que será encarcelado le pide al hombre que lava su carro que lo prepare para su vida detrás de las rejas."
-        },
-        {
-          "inicio": "23:59",
-          "fin": "00:24",
-          "duracion": 25,
-          "titulo": "The Big Bang Theory : The Beta Test Initiation",
-          "genero": "Entretenimientos",
-          "descripcion": "Penny y Leonard experimentan con su nueva relación; Raj forma una relación con su asistente telefónico virtual."
+          "descripcion": "Como la mayoría de los adolescentes de su edad, Peter intenta descubrir quién es y cómo ha logrado ser lo que es. En su búsqueda por atar los cabos sueltos de su pasado, el muchacho descubre un misterioso secreto que guardaba su padre, el cual le dará forma a su destino como Spiderman."
         }
       ],
+      "miercoles": [
+        {
+          "inicio": "01:00",
+          "fin": "03:30",
+          "duracion": 150,
+          "titulo": "Gala Crack 2026",
+          "genero": "Deportivo",
+          "descripcion": "Mira la cobertura de la Gala Crack 2026 del fútbol chileno, por TNT Sports. Conoce a los jugadores y entrenadores más destacados de la primera rueda de la Liga de Primera."
+        }
+      ],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "warner": {
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:24",
@@ -796,36 +305,46 @@
           "titulo": "Two and a Half Men : Aye, Aye, Captain Douche",
           "genero": "Entretenimientos",
           "descripcion": "La relación de Charlie con Chelsea se ve amenazada debido a los celos de él, pues desaprueba la amistad entre Chelsea y Brad."
-        }
-      ],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:58",
-          "fin": "03:23",
-          "duracion": 145,
-          "titulo": "Harry Potter y las reliquias de la muerte - Parte 1",
-          "genero": "Entretenimientos",
-          "descripcion": "Harry, Ron y Hermione se marchan de Hogwarts para iniciar su misión más importante: tienen que destruir los horrocruxes, el secreto del poder y la inmortalidad de Voldemort, en los que el temido mago oscuro guarda los fragmentos de su alma."
         },
         {
-          "inicio": "03:23",
-          "fin": "05:27",
-          "duracion": 124,
-          "titulo": "Harry Potter y las reliquias de la muerte 2",
-          "genero": "Entretenimientos",
-          "descripcion": "La batalla entre las fuerzas del bien y del mal del mundo mágico se convierte en una guerra a la que ya nadie es ajeno. Harry Potter tendrá que hacer un último sacrificio para destruir al malvado Voldemort."
-        },
-        {
-          "inicio": "05:27",
-          "fin": "05:50",
+          "inicio": "03:31",
+          "fin": "03:54",
           "duracion": 23,
-          "titulo": "Miracle Workers : 2 Weeks",
+          "titulo": "Two and a Half Men : Tinkle Like a Princess",
           "genero": "Entretenimientos",
-          "descripcion": "Dios se siente frustrado por lo que sucede en la Tierra y contempla el fin mientras dos ángeles intentan hacerlo cambiar de opinión."
+          "descripcion": "Charlie regresa con una esposa nueva después de huir a Las Vegas."
+        },
+        {
+          "inicio": "03:54",
+          "fin": "04:17",
+          "duracion": 23,
+          "titulo": "Two and a Half Men : I Found Your Mustache",
+          "genero": "Entretenimientos",
+          "descripcion": "Luego de haber terminado su relación, Charlie y Chelsea se reencuentran y tienen una aventura de una noche."
+        },
+        {
+          "inicio": "04:17",
+          "fin": "04:39",
+          "duracion": 22,
+          "titulo": "Two and a Half Men : Ixnay on the Oggie Day",
+          "genero": "Entretenimientos",
+          "descripcion": "Charlie sale con la mejor amiga de Chelsea, creando problemas cuando esta quiera volver con él. Alan se sorprende al ver los efectos que tiene en una de sus pacientes."
+        },
+        {
+          "inicio": "04:39",
+          "fin": "05:24",
+          "duracion": 45,
+          "titulo": "All American : Public Service Announcement",
+          "genero": "Deportivo",
+          "descripcion": "Mientras el equipo se prepara para su primer partido de fútbol americano de la temporada, la creciente obsesión de los medios con Spencer empieza a afectarlo. Olivia les cuenta a Jordan y Laura en qué ha estado trabajando."
+        },
+        {
+          "inicio": "05:24",
+          "fin": "05:50",
+          "duracion": 26,
+          "titulo": "Cobra Kai : Cobra Kai nunca muere",
+          "genero": "Entretenimientos",
+          "descripcion": "Un vandalismo en un cartel publicitario de Daniel provoca tensión con Johnny. El hijo de Johnny, Robby, está avergonzado por su padre y su nuevo dojo. Además, el acoso contra Miguel se intensifica."
         },
         {
           "inicio": "05:50",
@@ -837,361 +356,206 @@
         },
         {
           "inicio": "06:00",
-          "fin": "06:31",
-          "duracion": 31,
-          "titulo": "Cobra Kai : As degenerado",
-          "genero": "Deportivo",
-          "descripcion": "Treinta y cuatro años después de perder en el Torneo de Karate de All Valley, Johnny Lawrence decide reabrir el dojo Cobra Kai mientras su adversario, Daniel LaRusso, dirige un exitoso negocio automotriz."
-        },
-        {
-          "inicio": "06:31",
-          "fin": "06:44",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
+          "fin": "07:27",
+          "duracion": 87,
+          "titulo": "Cobra Kai : Bad Eggs",
           "genero": "Entretenimientos",
-          "descripcion": "Las celebridades de Hollywood dan cuenta de su vida personal y profesional, y se sinceran sobre sus próximos proyectos."
+          "descripcion": "Terry y Kim lanzan un reto brutal mientras Chozen les enseña a sus alumnos un tipo diferente de lección. Johnny y Daniel le exigen respuestas a Kreese."
         },
         {
-          "inicio": "06:44",
-          "fin": "08:54",
-          "duracion": 130,
-          "titulo": "Batman eternamente",
+          "inicio": "07:27",
+          "fin": "07:50",
+          "duracion": 23,
+          "titulo": "The Big Bang Theory : The Wildebeest Implementation",
           "genero": "Entretenimientos",
-          "descripcion": "La ciudad de Gotham está amenazada por un psicópata que ha inventado un estrafalario aparato que permite absorber las ondas cerebrales de los seres humanos."
+          "descripcion": "Raj intenta curar su ansiedad social. Penny espía a Leonard y a su novia a través de Bernadette."
         },
         {
-          "inicio": "08:54",
-          "fin": "09:18",
-          "duracion": 24,
-          "titulo": "The Big Bang Theory : The Recombination Hypothesis",
-          "genero": "Entretenimientos",
-          "descripcion": "Todo puede cambiar cuando Leonard invita espontáneamente a Penny a una cena romántica."
-        },
-        {
-          "inicio": "09:18",
-          "fin": "09:44",
-          "duracion": 26,
-          "titulo": "Two and a Half Men : Untainted by Filth",
+          "inicio": "07:50",
+          "fin": "08:09",
+          "duracion": 19,
+          "titulo": "The Big Bang Theory : The Engagement Reaction",
           "genero": "Noticiero",
-          "descripcion": "Charlie y Alan salen de fiesta para celebrar una buena noticia. Luego, despiertan juntos en una cama con una mujer desconocida."
+          "descripcion": "La madre de Howard termina en el hospital después de oír las noticias del compromiso de su hijo con Bernadette."
         },
         {
-          "inicio": "09:44",
-          "fin": "10:09",
-          "duracion": 25,
-          "titulo": "Two and a Half Men : Gorp. Fnark. Schmegle.",
-          "genero": "Entretenimientos",
-          "descripcion": "Chelsea intenta ayudar a su hermosa antigua compañera de cuarto luego de que esta rompiera con su novio."
-        },
-        {
-          "inicio": "10:09",
-          "fin": "10:35",
-          "duracion": 26,
-          "titulo": "Two and a Half Men : Captain Terry's Spray-On Hair",
-          "genero": "Entretenimientos",
-          "descripcion": "Charlie descubre que no ha estado satisfaciendo a Chelsea. Alan intenta arreglar su cabello sin gastar mucho dinero."
-        },
-        {
-          "inicio": "10:35",
-          "fin": "10:59",
+          "inicio": "08:09",
+          "fin": "08:33",
           "duracion": 24,
-          "titulo": "Two and a Half Men : That's Why They Call It Ball Room",
+          "titulo": "The Big Bang Theory : The Roommate Transmogrification",
           "genero": "Entretenimientos",
-          "descripcion": "A Charlie se le ocurre la idea de hacer un acuerdo prenupcial, pero descubre que Chelsea no ha sido completamente honesta sobre sus finanzas."
+          "descripcion": "Bernadette termina su doctorado, lo que impulsa a los chicos a fastidiar a Wolowitz por ser solo un ingeniero. Por otro lado, Raj decide mudarse con Sheldon tras oír a Leonard y Priya en medio de una fantasía de \"Viaje a las estrellas\"."
         },
         {
-          "inicio": "10:59",
-          "fin": "11:24",
+          "inicio": "08:33",
+          "fin": "08:57",
+          "duracion": 24,
+          "titulo": "The Big Bang Theory : The Skank Reflex Analysis",
+          "genero": "Entretenimientos",
+          "descripcion": "Penny está preocupada porque ha arruinado su relación con sus amigos; Sheldon toma el mando del equipo de paintball."
+        },
+        {
+          "inicio": "08:57",
+          "fin": "09:22",
           "duracion": 25,
-          "titulo": "Two and a Half Men : Warning, It's Dirty",
+          "titulo": "Two and a Half Men : The Two Finger Rule",
           "genero": "Entretenimientos",
-          "descripcion": "Charlie intenta entrenar a Jake en el arte de la infidelidad mientras su novia está de viaje por la Navidad."
+          "descripcion": "Chelsea descubre fotos de una mujer desnuda en el teléfono de Charlie y él habla sobre una alocada noche de copas que tuvo con Herb, Alan y Jerome."
         },
         {
-          "inicio": "11:24",
-          "fin": "11:50",
-          "duracion": 26,
-          "titulo": "Two and a Half Men : Fart Jokes, Pie and Celeste",
+          "inicio": "09:22",
+          "fin": "09:45",
+          "duracion": 23,
+          "titulo": "Two and a Half Men : Hello, I Am Alan Cousteau",
           "genero": "Entretenimientos",
-          "descripcion": "Jake escribe canciones de amor para cortejar a su exnovia, Herb y Alan le esconden a Judith su amistad secreta."
+          "descripcion": "Evelyn finalmente comparte con Charlie y Chelsea, pero él está desesperado, pues no quiere que se conviertan en amigas."
         },
         {
-          "inicio": "11:50",
-          "fin": "13:40",
-          "duracion": 110,
-          "titulo": "Los Croods 2: Una nueva era",
+          "inicio": "09:45",
+          "fin": "10:08",
+          "duracion": 23,
+          "titulo": "Two and a Half Men : Above Exalted Cyclops",
           "genero": "Entretenimientos",
-          "descripcion": "La familia prehistórica de los Crood enfrenta el desafío de una familia rival, los Betterman, quienes afirman estar más evolucionados."
+          "descripcion": "Chelsea concierta una cita a ciegas con su nueva amiga y Alan, sin imaginar que es la misma Rose que ha acosado a Charlie por años."
         },
         {
-          "inicio": "13:40",
-          "fin": "16:14",
-          "duracion": 154,
-          "titulo": "Harry Potter y la Orden del Fénix",
+          "inicio": "10:08",
+          "fin": "10:31",
+          "duracion": 23,
+          "titulo": "Two and a Half Men : Sir Lancelot's Litter Box",
           "genero": "Entretenimientos",
-          "descripcion": "Una nueva profesora impide que los estudiantes de Hogwarts se preparen de forma adecuada para enfrentarse contra Voldemort. Por lo tanto, Harry resuelve enseñarles a luchar contra las artes oscuras, pese a la oposición de la nueva directora."
+          "descripcion": "Alan descubre que no hay mucho espacio para él en la casa cuando Charlie le permite a Chelsea mudarse al lugar."
         },
         {
-          "inicio": "16:14",
-          "fin": "19:11",
-          "duracion": 177,
-          "titulo": "Harry Potter y el misterio del príncipe",
-          "genero": "Serie / Ficción",
-          "descripcion": "Harry descubre un poderoso libro y, mientras trata de descubrir sus orígenes, colabora con Dumbledore en la búsqueda de una serie de objetos mágicos que ayudarán en la destrucción de Lord Voldemort."
+          "inicio": "10:31",
+          "fin": "10:54",
+          "duracion": 23,
+          "titulo": "Two and a Half Men : Good Morning Mrs. Butterworth",
+          "genero": "Entretenimientos",
+          "descripcion": "Charlie se aprovecha de que Chelsea y Alan sean mejores amigos, pues tiene tiempo libre para hacer aquello que le gusta hacer solo."
         },
         {
-          "inicio": "19:11",
+          "inicio": "10:54",
+          "fin": "11:17",
+          "duracion": 23,
+          "titulo": "Two and a Half Men : Baseball Was Better With Steroids",
+          "genero": "Entretenimientos",
+          "descripcion": "Charlie cuestiona su relación con Chelsea al descubrir que Mía ha regresado. Judith es llevada al hospital."
+        },
+        {
+          "inicio": "11:17",
+          "fin": "11:48",
+          "duracion": 31,
+          "titulo": "Cobra Kai : Temblor",
+          "genero": "Entretenimientos",
+          "descripcion": "Johnny no está satisfecho con su nuevo grupo de estudiantes. Robby acepta un trabajo con Daniel con el objetivo final de hacer enojar a su padre."
+        },
+        {
+          "inicio": "11:48",
+          "fin": "13:49",
+          "duracion": 121,
+          "titulo": "Será anunciado",
+          "genero": "Entretenimientos",
+          "descripcion": "Programación que se anunciará."
+        },
+        {
+          "inicio": "13:49",
+          "fin": "16:37",
+          "duracion": 168,
+          "titulo": "Harry Potter y la Piedra Filosofal",
+          "genero": "Entretenimientos",
+          "descripcion": "Durante su primer año en la escuela de magia y hechicería de Hogwarts, Harry Potter descubre que un malévolo y poderoso mago llamado Voldemort está en busca de una piedra filosofal que alarga la vida de quien la posee."
+        },
+        {
+          "inicio": "16:37",
+          "fin": "19:30",
+          "duracion": 173,
+          "titulo": "Harry Potter y la cámara secreta",
+          "genero": "Entretenimientos",
+          "descripcion": "Terminado el verano, Harry no ve la hora de abandonar la casa de sus odiosos tíos. Inesperadamente, se presenta en su dormitorio Dobby, un elfo doméstico, que le anuncia que correrá un gran peligro si vuelve a Hogwarts."
+        },
+        {
+          "inicio": "19:30",
           "fin": "22:00",
-          "duracion": 169,
-          "titulo": "Harry Potter y las reliquias de la muerte - Parte 1",
+          "duracion": 150,
+          "titulo": "Harry Potter y el prisionero de Azkaban",
           "genero": "Entretenimientos",
-          "descripcion": "Harry, Ron y Hermione se marchan de Hogwarts para iniciar su misión más importante: tienen que destruir los horrocruxes, el secreto del poder y la inmortalidad de Voldemort, en los que el temido mago oscuro guarda los fragmentos de su alma."
+          "descripcion": "El tercer año de estudios de Harry en Hogwarts se ve amenazado por la fuga de Sirius Black de la prisión de Azkaban. Al parecer, se trata de un peligroso mago que fue cómplice de Lord Voldemort y que intenta vengarse de Harry Potter."
         },
         {
           "inicio": "22:00",
-          "fin": "00:24",
-          "duracion": 144,
-          "titulo": "Harry Potter y las reliquias de la muerte 2",
-          "genero": "Entretenimientos",
-          "descripcion": "La batalla entre las fuerzas del bien y del mal del mundo mágico se convierte en una guerra a la que ya nadie es ajeno. Harry Potter tendrá que hacer un último sacrificio para destruir al malvado Voldemort."
-        }
-      ]
-    },
-    "universal": {
-      "lunes": [
-        {
-          "inicio": "00:20",
-          "fin": "01:10",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Hablando del rey de Roma",
+          "fin": "00:42",
+          "duracion": 162,
+          "titulo": "Harry Potter y el cáliz de fuego",
           "genero": "Deportivo",
-          "descripcion": "Severide se ve obligado a reabrir un caso sin resolver que llevaba décadas en el olvido. Una llamada de rutina le recuerda algo muy personal a Novak."
-        },
-        {
-          "inicio": "01:10",
-          "fin": "02:00",
-          "duracion": 50,
-          "titulo": "Chicago P.D. : Los años perdidos",
-          "genero": "Entretenimientos",
-          "descripcion": "Imani intenta mantener la compostura cuando una nueva pista reaviva su investigación sobre la desaparición de su hermana."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:50",
-          "duracion": 50,
-          "titulo": "Chicago Med : Se desata el infierno",
-          "genero": "Entretenimientos",
-          "descripcion": "El Gaffney se ve sumido en el caos cuando un motín carcelario desborda el servicio de urgencias. Goodwin y Charles se preparan para una reunión de la junta directiva de gran importancia."
-        },
-        {
-          "inicio": "02:50",
-          "fin": "03:40",
-          "duracion": 50,
-          "titulo": "FBI : Long Shot",
-          "genero": "Cine",
-          "descripcion": "Tras el asesinato de un ejecutivo de una gran empresa, el equipo busca a los líderes de una organización terrorista inactiva que ha resurgido. OA es reasignada tras negarse a cumplir órdenes, pero le asignan como compañero a un rostro conocido."
-        },
-        {
-          "inicio": "03:40",
-          "fin": "04:30",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "04:30",
-          "fin": "05:15",
-          "duracion": 45,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "05:15",
-          "fin": "06:00",
-          "duracion": 45,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:50",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "06:50",
-          "fin": "07:40",
-          "duracion": 50,
-          "titulo": "Chicago Med : Lo que pasa en las sombras siempre sale a la luz",
-          "genero": "Entretenimientos",
-          "descripcion": "Frustrada por una compañía de seguros, Zola toma cartas en el asunto y pone en peligro las negociaciones del Med y el primer día de Crocket como miembro de la junta directiva. Charles ayuda al esposo de una mujer que sufre de depresión."
-        },
-        {
-          "inicio": "07:40",
-          "fin": "08:30",
-          "duracion": 50,
-          "titulo": "Chicago Med : No son los androides que buscabas",
-          "genero": "Entretenimientos",
-          "descripcion": "Dos personas cercanas a Goodwin llegan a la sala de urgencias a causa de un accidente. Archer regresa al Med y atiende a un hombre preocupado por una maldición familiar. Maggie y Zola ayudan a un paciente que viaja por el país."
-        },
-        {
-          "inicio": "08:30",
-          "fin": "09:20",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Enojados es más fácil",
-          "genero": "Entretenimientos",
-          "descripcion": "Hermann tiene la tarea de cumplir el último deseo de un hombre. Kidd reflexiona sobre su programa para chicas después de que una de sus alumnas se gradúa de la Academia de Bomberos. Un revoltoso acosa a la Estación de Bomberos 51."
-        },
-        {
-          "inicio": "09:20",
-          "fin": "10:10",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Una vida hermosa",
-          "genero": "Entretenimientos",
-          "descripcion": "El detective Pryma pide la ayuda de Severide en un caso relacionado con explosivos. Gallo y Carver se enfrentan después de que Gallo improvisa en una llamada de emergencia. Violet anima a Brett a empezar a salir de nuevo."
-        },
-        {
-          "inicio": "10:10",
-          "fin": "11:00",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Némesis",
-          "genero": "Entretenimientos",
-          "descripcion": "Severide se enfrenta a los efectos de haber ayudado al detective Pryma en el caso Martucci. Gallo hace campaña para que Herrmann represente a la Estación 51 en la Conferencia de Invierno de la Asociación Nacional de Bomberos. Alguien conocido vuelve."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "11:50",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "11:50",
-          "fin": "12:40",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "12:40",
-          "fin": "13:30",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:20",
-          "duracion": 50,
-          "titulo": "Chicago P.D. : Ocupándose de Stateville",
-          "genero": "Entretenimientos",
-          "descripcion": "Voight quiere convertir a su antiguo compañero de celda en un informante confidencial para que los ayude a atrapar a un gran traficante de cocaína y algunos distribuidores locales. Burguess toma una decisión respecto a su relación con Ruzek."
-        },
-        {
-          "inicio": "14:20",
-          "fin": "15:10",
-          "duracion": 50,
-          "titulo": "Chicago P.D. : Pégame",
-          "genero": "Entretenimientos",
-          "descripcion": "Lindsay va encubierta con la esperanza de encontrar a un policía que tiene como objetivo a las mujeres que salen de un casino local. Burgess necesita la aprobación de Platt para seguir con su plan. Antonio se ofrece a ocupar el lugar de Romano."
-        },
-        {
-          "inicio": "15:10",
-          "fin": "16:00",
-          "duracion": 50,
-          "titulo": "Chicago P.D. : La canción de Gregory Williams Yates",
-          "genero": "Entretenimientos",
-          "descripcion": "Después de escapar de una prisión de Nueva York, el asesino convicto Gregory Yates se dirige a Chicago. Benson y Tutuola ayudan a investigar un triple homicidio en Chicago. El equipo busca una conexión entre Yates y una mujer desaparecida."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:50",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Enojados es más fácil",
-          "genero": "Entretenimientos",
-          "descripcion": "Hermann tiene la tarea de cumplir el último deseo de un hombre. Kidd reflexiona sobre su programa para chicas después de que una de sus alumnas se gradúa de la Academia de Bomberos. Un revoltoso acosa a la Estación de Bomberos 51."
-        },
-        {
-          "inicio": "16:50",
-          "fin": "17:40",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Una vida hermosa",
-          "genero": "Entretenimientos",
-          "descripcion": "El detective Pryma pide la ayuda de Severide en un caso relacionado con explosivos. Gallo y Carver se enfrentan después de que Gallo improvisa en una llamada de emergencia. Violet anima a Brett a empezar a salir de nuevo."
-        },
-        {
-          "inicio": "17:40",
-          "fin": "18:30",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Némesis",
-          "genero": "Entretenimientos",
-          "descripcion": "Severide se enfrenta a los efectos de haber ayudado al detective Pryma en el caso Martucci. Gallo hace campaña para que Herrmann represente a la Estación 51 en la Conferencia de Invierno de la Asociación Nacional de Bomberos. Alguien conocido vuelve."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "19:20",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "19:20",
-          "fin": "20:10",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "20:10",
-          "fin": "21:00",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:50",
-          "duracion": 50,
-          "titulo": "Chicago Med : Que Dios nos ayude",
-          "genero": "Entretenimientos",
-          "descripcion": "Hannah se enfrenta a uno de los partos más difíciles de su carrera. Frost afronta momentos complicados."
-        },
-        {
-          "inicio": "21:50",
-          "fin": "22:40",
-          "duracion": 50,
-          "titulo": "Chicago Fire : Gracias",
-          "genero": "Noticiero",
-          "descripcion": "Severide y Kidd reciben una visita inesperada. Herrmann y Cindy renuevan sus votos. Mouch recibe noticias alentadoras."
-        },
-        {
-          "inicio": "22:40",
-          "fin": "23:30",
-          "duracion": 50,
-          "titulo": "Chicago P.D. : Nacido o hecho",
-          "genero": "Deportivo",
-          "descripcion": "Un testigo clave se niega a cooperar, así que la Unidad de Inteligencia se ve obligada a replantearse su estrategia para localizar a un sospechoso fugitivo. Imani debe enfrentarse a su pasado antes de que sea demasiado tarde."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:20",
-          "duracion": 50,
-          "titulo": "Chicago P.D. : Pégame",
-          "genero": "Entretenimientos",
-          "descripcion": "Lindsay va encubierta con la esperanza de encontrar a un policía que tiene como objetivo a las mujeres que salen de un casino local. Burgess necesita la aprobación de Platt para seguir con su plan. Antonio se ofrece a ocupar el lugar de Romano."
+          "descripcion": "Hogwarts se prepara para el Torneo de los Tres Magos, en el que competirán tres escuelas de hechicería. Para sorpresa de todos, Harry Potter es elegido para participar en la competencia, en la que deberá enfrentarse a sus mayores miedos."
         }
       ],
+      "miercoles": [
+        {
+          "inicio": "00:42",
+          "fin": "01:04",
+          "duracion": 22,
+          "titulo": "The Big Bang Theory : The Herb Garden Germination",
+          "genero": "Entretenimientos",
+          "descripcion": "Amy y Sheldon difunden un chisme como parte de un experimento. Por otro lado, Howard decide dar un gran paso en su relación con Bernadette."
+        },
+        {
+          "inicio": "01:04",
+          "fin": "01:27",
+          "duracion": 23,
+          "titulo": "The Big Bang Theory : The Agreement Dissection",
+          "genero": "Entretenimientos",
+          "descripcion": "Priya hace uso de sus conocimientos de derecho para tirar por tierra el acuerdo de convivencia de Sheldon y Leonard. Por otro lado, las chicas sacan a bailar a Sheldon."
+        },
+        {
+          "inicio": "01:27",
+          "fin": "01:50",
+          "duracion": 23,
+          "titulo": "The Big Bang Theory : The Wildebeest Implementation",
+          "genero": "Entretenimientos",
+          "descripcion": "Raj intenta curar su ansiedad social. Penny espía a Leonard y a su novia a través de Bernadette."
+        },
+        {
+          "inicio": "01:50",
+          "fin": "02:09",
+          "duracion": 19,
+          "titulo": "The Big Bang Theory : The Engagement Reaction",
+          "genero": "Noticiero",
+          "descripcion": "La madre de Howard termina en el hospital después de oír las noticias del compromiso de su hijo con Bernadette."
+        },
+        {
+          "inicio": "02:09",
+          "fin": "02:32",
+          "duracion": 23,
+          "titulo": "The Big Bang Theory : The Roommate Transmogrification",
+          "genero": "Entretenimientos",
+          "descripcion": "Bernadette termina su doctorado, lo que impulsa a los chicos a fastidiar a Wolowitz por ser solo un ingeniero. Por otro lado, Raj decide mudarse con Sheldon tras oír a Leonard y Priya en medio de una fantasía de \"Viaje a las estrellas\"."
+        },
+        {
+          "inicio": "02:32",
+          "fin": "02:55",
+          "duracion": 23,
+          "titulo": "The Big Bang Theory : The Skank Reflex Analysis",
+          "genero": "Entretenimientos",
+          "descripcion": "Penny está preocupada porque ha arruinado su relación con sus amigos; Sheldon toma el mando del equipo de paintball."
+        },
+        {
+          "inicio": "02:55",
+          "fin": "03:19",
+          "duracion": 24,
+          "titulo": "Two and a Half Men : The Two Finger Rule",
+          "genero": "Entretenimientos",
+          "descripcion": "Chelsea descubre fotos de una mujer desnuda en el teléfono de Charlie y él habla sobre una alocada noche de copas que tuvo con Herb, Alan y Jerome."
+        }
+      ],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "universal": {
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:20",
@@ -1224,60 +588,22 @@
           "titulo": "Chicago P.D. : Ella nos tiene",
           "genero": "Entretenimientos",
           "descripcion": "Lindsay y Halstead descubren que la hija más joven es la única sobreviviente de un tiroteo en la casa familiar."
-        }
-      ],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:20",
-          "fin": "01:10",
-          "duracion": 50,
-          "titulo": "Law & Order",
-          "genero": "Entretenimientos",
-          "descripcion": "Los procesos complejos que originan dilemas legales, éticos y personales entre los detectives y fiscales para determinar la culpabilidad o inocencia de las personas."
-        },
-        {
-          "inicio": "01:10",
-          "fin": "02:00",
-          "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
-          "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:50",
-          "duracion": 50,
-          "titulo": "La ley y el orden: Crimen organizado : Líbranos del mal",
-          "genero": "Entretenimientos",
-          "descripcion": "La OCCB investiga el atentado con bomba contra una mezquita, lo que entra en conflicto con la división de Delitos de Odio. Vargas presenta su programa en una sesión informativa sobre IA. Stabler se enfrenta a los problemas de salud mental de su mamá."
-        },
-        {
-          "inicio": "02:50",
-          "fin": "03:40",
-          "duracion": 50,
-          "titulo": "The Rookie : The Red Place",
-          "genero": "Entretenimientos",
-          "descripcion": "Nolan lleva a cabo una detención en silencio, mientras Lucy y Celina se apresuran a rescatar a una víctima de secuestro. Harper y López intentan burlar a un asesino, y Miles se encuentra con alguien de su pasado."
         },
         {
           "inicio": "03:40",
           "fin": "04:30",
           "duracion": 50,
-          "titulo": "Ley y orden: Unidad de Víctimas Especiales : Pasajes conmovedores",
+          "titulo": "Chicago Med : Lo que pasa en las sombras siempre sale a la luz",
           "genero": "Entretenimientos",
-          "descripcion": "Se atasca la investigación contra un policía, acusado de agredir a los reclusos. Los equipos que lo investigan son amenazados por el cerco protector de dicho hombre."
+          "descripcion": "Frustrada por una compañía de seguros, Zola toma cartas en el asunto y pone en peligro las negociaciones del Med y el primer día de Crocket como miembro de la junta directiva. Charles ayuda al esposo de una mujer que sufre de depresión."
         },
         {
           "inicio": "04:30",
           "fin": "05:15",
           "duracion": 45,
-          "titulo": "Law & Order: Special Victims Unit",
+          "titulo": "Chicago Med : No son los androides que buscabas",
           "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
+          "descripcion": "Dos personas cercanas a Goodwin llegan a la sala de urgencias a causa de un accidente. Archer regresa al Med y atiende a un hombre preocupado por una maldición familiar. Maggie y Zola ayudan a un paciente que viaja por el país."
         },
         {
           "inicio": "05:15",
@@ -1291,49 +617,49 @@
           "inicio": "06:00",
           "fin": "06:50",
           "duracion": 50,
-          "titulo": "Chicago Med : Comienzan a soplar vientos de cambio",
+          "titulo": "Law & Order: Special Victims Unit",
           "genero": "Entretenimientos",
-          "descripcion": "Maggie choca con Charles debido a un paciente que no confía en los hospitales. Crockett y Will luchan contra las nuevas políticas del hospital para salvar a su paciente con cáncer."
+          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
         },
         {
           "inicio": "06:50",
           "fin": "07:40",
           "duracion": 50,
-          "titulo": "Chicago Med : Tal vez sea hora de cambiar",
+          "titulo": "Chicago Med : Te hago una promesa, nunca te dejaré ir",
           "genero": "Entretenimientos",
-          "descripcion": "Crockett y Grace investigan para sabotear los planes de Jack Dayton. Charles apoya a un paciente esquizofrénico."
+          "descripcion": "Goodwin le pide a Charles que evalúe la memoria de su exmarido. Archer trata a uno de los compañeros de Sean del centro de rehabilitación. Hannah trata a una mujer proveniente de una clínica rural cuyo aborto fue mal atendido."
         },
         {
           "inicio": "07:40",
           "fin": "08:30",
           "duracion": 50,
-          "titulo": "Chicago Med : Cuando una puerta se cierra ¿se abre otra?",
+          "titulo": "Chicago Med : Me dije a mí mismo que había terminado contigo",
           "genero": "Entretenimientos",
-          "descripcion": "El surgimiento de nueva información pone en peligro la operación de Jack Dayton y el futuro del quirófano 2.0. Archer desobedece las reglas para salvar a un paciente."
+          "descripcion": "Maggie empatiza con un paciente cuya madre tiene miedo de dar su consentimiento para la arriesgada cirugía de su hijo."
         },
         {
           "inicio": "08:30",
           "fin": "09:20",
           "duracion": 50,
-          "titulo": "Chicago Med : Rema, rema tu botecito en un mar agitado",
+          "titulo": "Chicago Fire : Algo para el dolor",
           "genero": "Entretenimientos",
-          "descripcion": "La guardia es inundada de pacientes de un accidente, y todo el equipo es llamado a ayudar. El Dr. Charles no puede sacarse de la cabeza que conoce al nuevo responsable de la guardia. El Dr. Archer tiene dudas la noche antes de su trasplante de riñón."
+          "descripcion": "El caso que investiga el detective Pryma llega a un final explosivo, que pone las vidas de Kidd y Carver en peligro. Brett instala una caja de seguridad para bebés abandonados en la Estación 51. Violet está decidida a derrotar a Emma."
         },
         {
           "inicio": "09:20",
           "fin": "10:10",
           "duracion": 50,
-          "titulo": "Chicago Med : Esta ciudad no es lo bastante grande para nosotros dos",
+          "titulo": "Chicago Fire : Un tipo que conocía",
           "genero": "Entretenimientos",
-          "descripcion": "Una mujer del pasado de Archer regresa y pone en peligro su cirugía de trasplante. Marcel no simpatiza con el nuevo residente de primer año del Med, un chico muy entusiasta. Charles intenta reparar las cosas con Ripley."
+          "descripcion": "La Estación 51 se prepara para su inspección semestral. Brett lucha por salvar su programa de emergencia médica. El comandante Martin Pearce le pide un favor a Severide."
         },
         {
           "inicio": "10:10",
           "fin": "11:00",
           "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
+          "titulo": "Chicago Fire : Cómo termina",
           "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
+          "descripcion": "Truck y el escuadrón se enfrentan después de atender una tensa llamada para rescatar a un hombre que se prepara para el fin del mundo. Herrmann lucha con el diagnóstico de Cindy. Violet da consejos sobre citas a Brett y Gallo."
         },
         {
           "inicio": "11:00",
@@ -1355,57 +681,57 @@
           "inicio": "12:40",
           "fin": "13:30",
           "duracion": 50,
-          "titulo": "The Rookie : The Red Place",
+          "titulo": "Law & Order: Special Victims Unit",
           "genero": "Entretenimientos",
-          "descripcion": "Nolan lleva a cabo una detención en silencio, mientras Lucy y Celina se apresuran a rescatar a una víctima de secuestro. Harper y López intentan burlar a un asesino, y Miles se encuentra con alguien de su pasado."
+          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
         },
         {
           "inicio": "13:30",
           "fin": "14:20",
           "duracion": 50,
-          "titulo": "La ley y el orden: Crimen organizado : Líbranos del mal",
+          "titulo": "Chicago P.D. : Noctámbulo",
           "genero": "Entretenimientos",
-          "descripcion": "La OCCB investiga el atentado con bomba contra una mezquita, lo que entra en conflicto con la división de Delitos de Odio. Vargas presenta su programa en una sesión informativa sobre IA. Stabler se enfrenta a los problemas de salud mental de su mamá."
+          "descripcion": "Burgess encuentra heroína en el bolso de un apacible y respetado profesor de la universidad. Román habla con Platt acerca de su carrera profesional."
         },
         {
           "inicio": "14:20",
           "fin": "15:10",
           "duracion": 50,
-          "titulo": "Law & Order",
+          "titulo": "Chicago P.D. : Los casos que deben resolverse",
           "genero": "Entretenimientos",
-          "descripcion": "Los procesos complejos que originan dilemas legales, éticos y personales entre los detectives y fiscales para determinar la culpabilidad o inocencia de las personas."
+          "descripcion": "Lindsay, Halstead y Mouse buscan la conexión entre dos tiroteos que ocurrieron en un territorio de pandillas. Se hace una vigilia en memoria de un joven asesinado en el primer tiroteo."
         },
         {
           "inicio": "15:10",
           "fin": "16:00",
           "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
+          "titulo": "Chicago P.D. : Migaja calibre cuarenta",
           "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
+          "descripcion": "Durante una persecución en el banco en donde trabaja como agente de seguridad, Halstead y sus compañeros son atacados por ladrones violentos. Voight y Lindsay hablan con el dueño de un dispensario que dice recibir amenazas de una pandilla local."
         },
         {
           "inicio": "16:00",
           "fin": "16:50",
           "duracion": 50,
-          "titulo": "La ley y el orden: Unidad de Víctimas Especiales : Vigilia en Manhattan",
+          "titulo": "Chicago Fire : Algo para el dolor",
           "genero": "Entretenimientos",
-          "descripcion": "El secuestro de un niño les recuerda a Cragen, Munch y Benson un caso sin resolver ocurrido 13 años antes."
+          "descripcion": "El caso que investiga el detective Pryma llega a un final explosivo, que pone las vidas de Kidd y Carver en peligro. Brett instala una caja de seguridad para bebés abandonados en la Estación 51. Violet está decidida a derrotar a Emma."
         },
         {
           "inicio": "16:50",
           "fin": "17:40",
           "duracion": 50,
-          "titulo": "La ley y el orden: Unidad de Víctimas Especiales : La niña desaparecida",
+          "titulo": "Chicago Fire : Un tipo que conocía",
           "genero": "Entretenimientos",
-          "descripcion": "La investigación sobre la desaparición de una chica lleva a un secuestrador de alta tecnología que usa el Internet para cubrir sus huellas; Rollins se contacta de nuevo con su hermana."
+          "descripcion": "La Estación 51 se prepara para su inspección semestral. Brett lucha por salvar su programa de emergencia médica. El comandante Martin Pearce le pide un favor a Severide."
         },
         {
           "inicio": "17:40",
           "fin": "18:30",
           "duracion": 50,
-          "titulo": "Law & Order: Special Victims Unit",
+          "titulo": "Chicago Fire : Cómo termina",
           "genero": "Entretenimientos",
-          "descripcion": "Dirigida por la capitana Olivia Benson, la Unidad de Víctimas Especiales de la policía de Nueva York, que incluye al sargento Odafin Tutuola, la detective Amanda Rollins y la agente Katriona Tamin, investiga crímenes sacados de los titulares."
+          "descripcion": "Truck y el escuadrón se enfrentan después de atender una tensa llamada para rescatar a un hombre que se prepara para el fin del mundo. Herrmann lucha con el diagnóstico de Cindy. Violet da consejos sobre citas a Brett y Gallo."
         },
         {
           "inicio": "18:30",
@@ -1443,159 +769,68 @@
           "inicio": "21:50",
           "fin": "22:40",
           "duracion": 50,
-          "titulo": "Chicago Fire : El centro del universo",
+          "titulo": "Law & Order",
           "genero": "Entretenimientos",
-          "descripcion": "Kidd tiene un atisbo de la caótica vida personal de Carver. Mouch y Herrmann reciben un regalo inesperado."
+          "descripcion": "Los procesos complejos que originan dilemas legales, éticos y personales entre los detectives y fiscales para determinar la culpabilidad o inocencia de las personas."
         },
         {
           "inicio": "22:40",
           "fin": "23:30",
           "duracion": 50,
-          "titulo": "Chicago Fire : La casa embrujada",
+          "titulo": "La ley y el orden: Crimen organizado : Fin de la inocencia",
           "genero": "Entretenimientos",
-          "descripcion": "Una jornada de puertas abiertas de Halloween. Kidd y Severide ayudan a una niña después de que la expulsan de su casa."
+          "descripcion": "Stabler y el oficial Bashir localizan a un padre y a su hijo desaparecidos que podrían darles las respuestas que necesitan. Después de que una operación encubierta sale mal, Bell reasigna a Reyes a tareas administrativas."
         },
         {
           "inicio": "23:30",
           "fin": "00:20",
           "duracion": 50,
-          "titulo": "Chicago Fire : Un misterio total",
+          "titulo": "Chicago P.D. : La canción de Gregory Williams Yates",
           "genero": "Entretenimientos",
-          "descripcion": "Severide y Kidd investigan una explosión en una joyería. Cruz y Chloe toman medidas para hacer que Javi sea parte permanente de su familia. Gallo, Ritter y Mouch intentan acercarse a Carver."
-        }
-      ]
-    },
-    "space": {
-      "lunes": [
-        {
-          "inicio": "00:41",
-          "fin": "03:08",
-          "duracion": 147,
-          "titulo": "Furiosa: de la saga Mad Max",
-          "genero": "Entretenimientos",
-          "descripcion": "En un mundo postapocalíptico donde todo ha perdido su valor, los pocos supervivientes se guían por la ley del más fuerte. Sin aprecio por la vida, lo único que despierta un brutal interés es la gasolina, sinónimo de poder y objetivo de bandas armadas hasta los dientes y sin escrúpulos. La arrebatadoramente despiadada, salvaje y joven Furiosa, quien cae en manos de una horda de motoristas y debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino de vuelta a casa."
-        },
-        {
-          "inicio": "03:08",
-          "fin": "04:57",
-          "duracion": 109,
-          "titulo": "El conjuro",
-          "genero": "Deportivo",
-          "descripcion": "Basada en la historia real de la familia Perron y sus encuentros sobrenaturales en su casa de Rhode Island a comienzos de los años 70. Ed y Lorraine Warren, investigadores de renombre en el mundo de los fenómenos paranormales, son llamados por una familia aterrorizada por una presencia oscura en una granja aislada. Obligados a enfrentarse a una poderosa entidad demoníaca, los Warren se encontraron atrapados en el caso más terrorífico de sus vidas."
-        },
-        {
-          "inicio": "04:57",
-          "fin": "05:19",
-          "duracion": 22,
-          "titulo": "Impractical Jokers",
-          "genero": "Serie / Ficción",
-          "descripcion": "¿Qué puede resultar de la suma de cuatro amigos que se retan a realizar bromas públicas grabadas con cámaras ocultas? Seguramente mucho más de lo que se podría esperar, ya que James, Joe, Sal y Brian, cuatro grandes amigos, se dedican a avergonzarse mutuamente hasta el límite del ridículo. Ellos establecerán un reto y tomarán turnos para cumplirlo. Sin embargo cada uno deberá someterse a seguir en el momento las instrucciones de sus compañeros, quienes utilizarán cámaras y micrófonos ocultos para dirigirlos. Por ejemplo, se retarán a realizar un análisis de la escritura a voluntarios, a los que les deberán pedir que escriban frases ridículas que ellos mismos reciben de sus compañeros, intentando mantener la seriedad para que cumplan con las instrucciones, no importa cuán absurdas sean. No obstante, hasta el más avezado bromista elegirá perder antes que decir algo realmente embarazoso. Así, cada desafío tomará un camino tan diferente como imprevisible, y será el mejor de los cuatro el que logre superar la incomodidad; aunque el premio estará reservado para el perdedor, quien deberá realizar el desafío más difícil y embarazoso de todos. Joe, Q, Sal y Murr brindan respuestas evocativas mientras prueban comidas nuevas. Luego, intentan encontrar las palabras para disculparse con aquellos a quienes perjudicaron. Finalmente, el perdedor del día será enviado a un lugar muy, muy lejano."
-        },
-        {
-          "inicio": "05:19",
-          "fin": "05:40",
-          "duracion": 21,
-          "titulo": "Impractical Jokers",
-          "genero": "Serie / Ficción",
-          "descripcion": "¿Qué puede resultar de la suma de cuatro amigos que se retan a realizar bromas públicas grabadas con cámaras ocultas? Seguramente mucho más de lo que se podría esperar, ya que James, Joe, Sal y Brian, cuatro grandes amigos, se dedican a avergonzarse mutuamente hasta el límite del ridículo. Ellos establecerán un reto y tomarán turnos para cumplirlo. Sin embargo cada uno deberá someterse a seguir en el momento las instrucciones de sus compañeros, quienes utilizarán cámaras y micrófonos ocultos para dirigirlos. Por ejemplo, se retarán a realizar un análisis de la escritura a voluntarios, a los que les deberán pedir que escriban frases ridículas que ellos mismos reciben de sus compañeros, intentando mantener la seriedad para que cumplan con las instrucciones, no importa cuán absurdas sean. No obstante, hasta el más avezado bromista elegirá perder antes que decir algo realmente embarazoso. Así, cada desafío tomará un camino tan diferente como imprevisible, y será el mejor de los cuatro el que logre superar la incomodidad; aunque el premio estará reservado para el perdedor, quien deberá realizar el desafío más difícil y embarazoso de todos. El príncipe Herb, Murr, Joe y Q indagan en el pasado de desconocidos para sacar a la luz duras verdades. Luego, agrupan voluntarios para que les ayuden a crear el correo electrónico perfecto. Además, el perdedor de la noche tendrá una crisis de identidad desbordante."
-        },
-        {
-          "inicio": "05:40",
-          "fin": "05:49",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "05:49",
-          "fin": "06:00",
-          "duracion": 15,
-          "titulo": "Hollywood One on One",
-          "genero": "Entretenimientos",
-          "descripcion": "Disfruta de las mejores entrevistas con las personalidades de Hollywood y conoce todos los detalles de sus nuevos proyectos."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:28",
-          "duracion": 28,
-          "titulo": "Impractical Jokers",
-          "genero": "Serie / Ficción",
-          "descripcion": "¿Qué puede resultar de la suma de cuatro amigos que se retan a realizar bromas públicas grabadas con cámaras ocultas? Seguramente mucho más de lo que se podría esperar, ya que James, Joe, Sal y Brian, cuatro grandes amigos, se dedican a avergonzarse mutuamente hasta el límite del ridículo. Ellos establecerán un reto y tomarán turnos para cumplirlo. Sin embargo cada uno deberá someterse a seguir en el momento las instrucciones de sus compañeros, quienes utilizarán cámaras y micrófonos ocultos para dirigirlos. Por ejemplo, se retarán a realizar un análisis de la escritura a voluntarios, a los que les deberán pedir que escriban frases ridículas que ellos mismos reciben de sus compañeros, intentando mantener la seriedad para que cumplan con las instrucciones, no importa cuán absurdas sean. No obstante, hasta el más avezado bromista elegirá perder antes que decir algo realmente embarazoso. Así, cada desafío tomará un camino tan diferente como imprevisible, y será el mejor de los cuatro el que logre superar la incomodidad; aunque el premio estará reservado para el perdedor, quien deberá realizar el desafío más difícil y embarazoso de todos. Sal, Q y Murr se hacen pasar por excéntricos exterminadores en el New York Hall of Science. Luego serán los productores de un programa de ventas en vivo y su conductor deberá memorizar los datos más extraños sobre el producto. El castigo del gran perdedor de esta noche estará a cargo del invitado Eric Andre."
-        },
-        {
-          "inicio": "06:28",
-          "fin": "07:57",
-          "duracion": 89,
-          "titulo": "Drácula: la historia jamás contada",
-          "genero": "Infantil",
-          "descripcion": "Vlad Tepes, príncipe de Rumanía, se niega a una petición del sultán del Imperio otomano Mehmed II de entregar a mil niños para ser convertidos en jenízaros. Eso implica entrar en guerra para evitar una masacre, así que decide hacer un pacto con un ser diabólico que está oculto en una cueva y le entregará su poder durante tres días a cambio de que no pruebe la sangre humana. A partir de ese momento le otorga habilidades únicas, como moverse a gran velocidad, detectar el calor y pulso de cualquier mamífero en medio de una total oscuridad."
-        },
-        {
-          "inicio": "07:57",
-          "fin": "09:37",
-          "duracion": 100,
-          "titulo": "Alfa",
-          "genero": "Documental",
-          "descripcion": "Una aventura épica y una historia de supervivencia ambientada en la Europa de hace veinte mil años, durante la última glaciación. En mitad de su primera cacería con el grupo de élite de su tribu, un joven es herido y dado por muerto. Al despertar, se encontrará solo y débil, y deberá aprender a sobrevivir y abrirse camino ante la dura y cruel naturaleza. Acompañado a regañadientes de un lobo abandonado por su manada, los dos aprenderán a confiar el uno en el otro, convertirse en aliados y superar los innumerables peligros para intentar encontrar el camino a casa antes de que llegue el letal invierno."
-        },
-        {
-          "inicio": "09:37",
-          "fin": "11:29",
-          "duracion": 112,
-          "titulo": "El implacable",
-          "genero": "Entretenimientos",
-          "descripcion": "Jack Carter es un matón que trabaja en Las Vegas cobrando a los morosos sus deudas. Cuando decide cambiar de vida, descubre que detrás de la muerte de su hermano está un viejo rival, Cyrus. Ahora la deuda es personal y Carter está dispuesto a cobrarla."
-        },
-        {
-          "inicio": "11:29",
-          "fin": "13:48",
-          "duracion": 139,
-          "titulo": "Batman y Robin",
-          "genero": "Entretenimientos",
-          "descripcion": "Batman y Robin tratan de mantener su relación, aunque deben evitar que Mr. Freeze y Hiedra Venenosa congelen ciudad Gótica."
-        },
-        {
-          "inicio": "13:48",
-          "fin": "15:44",
-          "duracion": 116,
-          "titulo": "Una pareja explosiva",
-          "genero": "Cine",
-          "descripcion": "Dos culturas chocan y estalla la acción cuando el Detective de la Policía de Hong Kong Lee y el charlatán detective de Los Ángeles James Carter, descubren algo en común: no se soportan. Con el tiempo en contra, deben unirse para atrapar a los criminales y salvar a Soo Young, la hija de once años del Consul chino."
-        },
-        {
-          "inicio": "15:44",
-          "fin": "17:30",
-          "duracion": 106,
-          "titulo": "Una pareja explosiva 2",
-          "genero": "Cine",
-          "descripcion": "El Inspector Lee sirve de guía al detective James Carter durante sus vacaciones en Hong Kong. Todo va de perlas, hasta que dos agentes aduaneros norteamericanos son asesinados por la banda de Ricky Tan en un fatídico atentado. Reconociendo en Ricky al asesino de su padre, Lee toma el caso de modo personal y se propone solucionarlo hasta sus últimas consecuencias. Carter, incapaz de hacerse a un lado, lo acompaña en la aventura, encendiendo la acción desde Hong Kong a Las Vegas."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "19:15",
-          "duracion": 105,
-          "titulo": "Una pareja explosiva 3",
-          "genero": "Entretenimientos",
-          "descripcion": "En el corazón de París yace un secreto mortal. Al otro lado del mundo, en Los Ángeles, el embajador Han está a punto de divulgarlo. Tiene en su poder una nueva evidencia explosiva sobre los mecanismos internos de las Tríadas, el sindicato del crimen más poderoso y más conocido del mundo. Las Tríadas harán cualquier cosa para cerciorarse de que sus secretos permanezcan enterrados, y solamente existe una esperanza para poder detenerlos. El detective Carter, del Departamento de Policía de Los Ángeles, y el inspector chino Lee han vuelto."
-        },
-        {
-          "inicio": "19:15",
-          "fin": "22:00",
-          "duracion": 165,
-          "titulo": "Rápidos y furiosos 9",
-          "genero": "Deportivo",
-          "descripcion": "Dom Toretto lleva una vida tranquila fuera de alcance con Letty y su hijo, el pequeño Brian, pero saben que el peligro siempre acecha en su tranquilo horizonte. Esta vez, esa amenaza obligará a Dom a enfrentar los pecados de su pasado si va a salvar a los que más ama. Su equipo se une para detener una complot revolucionario liderado por el asesino y conductor de alto rendimiento más hábil que jamás hayan encontrado: un hombre que también es el hermano abandonado de Dom, Jakob."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "00:43",
-          "duracion": 163,
-          "titulo": "Furiosa: de la saga Mad Max",
-          "genero": "Entretenimientos",
-          "descripcion": "En un mundo postapocalíptico donde todo ha perdido su valor, los pocos supervivientes se guían por la ley del más fuerte. Sin aprecio por la vida, lo único que despierta un brutal interés es la gasolina, sinónimo de poder y objetivo de bandas armadas hasta los dientes y sin escrúpulos. La arrebatadoramente despiadada, salvaje y joven Furiosa, quien cae en manos de una horda de motoristas y debe sobrevivir a muchas pruebas mientras reúne los medios para encontrar el camino de vuelta a casa."
+          "descripcion": "Después de escapar de una prisión de Nueva York, el asesino convicto Gregory Yates se dirige a Chicago. Benson y Tutuola ayudan a investigar un triple homicidio en Chicago. El equipo busca una conexión entre Yates y una mujer desaparecida."
         }
       ],
+      "miercoles": [
+        {
+          "inicio": "00:20",
+          "fin": "01:10",
+          "duracion": 50,
+          "titulo": "Chicago Fire : Algo para el dolor",
+          "genero": "Entretenimientos",
+          "descripcion": "El caso que investiga el detective Pryma llega a un final explosivo, que pone las vidas de Kidd y Carver en peligro. Brett instala una caja de seguridad para bebés abandonados en la Estación 51. Violet está decidida a derrotar a Emma."
+        },
+        {
+          "inicio": "01:10",
+          "fin": "02:00",
+          "duracion": 50,
+          "titulo": "Chicago Fire : Un tipo que conocía",
+          "genero": "Entretenimientos",
+          "descripcion": "La Estación 51 se prepara para su inspección semestral. Brett lucha por salvar su programa de emergencia médica. El comandante Martin Pearce le pide un favor a Severide."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "02:50",
+          "duracion": 50,
+          "titulo": "Chicago Fire : Cómo termina",
+          "genero": "Entretenimientos",
+          "descripcion": "Truck y el escuadrón se enfrentan después de atender una tensa llamada para rescatar a un hombre que se prepara para el fin del mundo. Herrmann lucha con el diagnóstico de Cindy. Violet da consejos sobre citas a Brett y Gallo."
+        },
+        {
+          "inicio": "02:50",
+          "fin": "03:40",
+          "duracion": 50,
+          "titulo": "Chicago P.D. : Comienza a cavar",
+          "genero": "Entretenimientos",
+          "descripcion": "El cuerpo de una madre soltera es encontrado en el baúl de un auto. El equipo se sorprende al descubrir los vínculos de la víctima con el hijo de Voight."
+        }
+      ],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "space": {
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:43",
@@ -1612,39 +847,33 @@
           "titulo": "El conjuro 2",
           "genero": "Entretenimientos",
           "descripcion": "Los investigadores paranormales Lorraine y Ed Warren viajan a Londres para evaluar el caso de una madre soltera y sus cuatro hijos que son acosados por un ente paranormal. Mientras intentan ayudar a una de las niñas, que está poseída por esta entidad, los Warren se ven amenazados por una espíritu aún más maligno."
-        }
-      ],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
+        },
         {
-          "inicio": "00:31",
-          "fin": "02:40",
-          "duracion": 129,
-          "titulo": "La huérfana",
+          "inicio": "04:47",
+          "fin": "05:09",
+          "duracion": 22,
+          "titulo": "Tesoros de garaje",
           "genero": "Entretenimientos",
-          "descripcion": "Cuando Kate y John Coleman pierden al bebé que estaban esperando, todo se derrumba a su alrededor. Su matrimonio se tambalea y la mente de Kate se llena de pesadillas, miedos y temores. Para intentar recuperar la normalidad, la pareja se dirige a un orfanato local con la intención de adoptar a un niño. Allí se sienten extrañamente atraídos por Esther, una niña de rostro angelical. Pero cuando la pequeña llega a casa de los Coleman, empiezan a ocurrir cosas extrañas que conducen a Kate a descubrir que Esther esconde un terrible secreto y a luchar por salvarse a sí misma y a su familia."
+          "descripcion": "Con su instinto asesino, los Berniers apuntan a los mejores depósitos del país y hacen un gran esfuerzo por conseguir y develar lo que ocultan. TruTV presenta Tesoros de garaje, el programa que los sigue a través de las subastas más competitivas del país en un viaje en el que arriesgan una fortuna y se enfrentan con ciudadanos locales hostiles. Los compradores empujan su suerte en la Ciudad del Pecado cuando Brandon y Lori se vean embaucados por un grupo de locales con una estrategia cuestionable."
         },
         {
-          "inicio": "02:40",
-          "fin": "04:26",
-          "duracion": 106,
-          "titulo": "12 horas para sobrevivir: El año de la elección",
+          "inicio": "05:09",
+          "fin": "05:31",
+          "duracion": 22,
+          "titulo": "Tesoros de garaje",
           "genero": "Entretenimientos",
-          "descripcion": "Años después de perdonar al hombre que mató a su hijo, el ex sargento de la policía Barnes se ha convertido en jefe de seguridad de la senadora Charlie Roan, candidata presidencial que impulsa la idea de suprimir La Purga anual."
+          "descripcion": "Con su instinto asesino, los Berniers apuntan a los mejores depósitos del país y hacen un gran esfuerzo por conseguir y develar lo que ocultan. TruTV presenta Tesoros de garaje, el programa que los sigue a través de las subastas más competitivas del país en un viaje en el que arriesgan una fortuna y se enfrentan con ciudadanos locales hostiles. Jesse se burla de Brandon y Lori quiere generar una pelea, más tarde descubren un tesoro de relojería."
         },
         {
-          "inicio": "04:26",
-          "fin": "05:51",
-          "duracion": 85,
-          "titulo": "Terror en el río",
-          "genero": "Cine",
-          "descripcion": "Cuando una banda de despiadados delincuentes pierde el oro robado al hundirse su coche en un río, recurren a un equipo de buceadores desesperados y sin suerte para recuperarlo. Lo que comienza como una misión de recuperación de alto riesgo se complica cuando los buceadores se encuentran con un feroz tiburón toro."
+          "inicio": "05:31",
+          "fin": "05:50",
+          "duracion": 19,
+          "titulo": "Tesoros de garaje",
+          "genero": "Entretenimientos",
+          "descripcion": "Con su instinto asesino, los Berniers apuntan a los mejores depósitos del país y hacen un gran esfuerzo por conseguir y develar lo que ocultan. TruTV presenta Tesoros de garaje, el programa que los sigue a través de las subastas más competitivas del país en un viaje en el que arriesgan una fortuna y se enfrentan con ciudadanos locales hostiles. Brandon y Lori atacan a la competencia."
         },
         {
-          "inicio": "05:51",
+          "inicio": "05:50",
           "fin": "06:00",
           "duracion": 15,
           "titulo": "Hollywood One on One",
@@ -1653,85 +882,99 @@
         },
         {
           "inicio": "06:00",
-          "fin": "06:28",
-          "duracion": 28,
-          "titulo": "Impractical Jokers",
-          "genero": "Serie / Ficción",
-          "descripcion": "¿Qué puede resultar de la suma de cuatro amigos que se retan a realizar bromas públicas grabadas con cámaras ocultas? Seguramente mucho más de lo que se podría esperar, ya que James, Joe, Sal y Brian, cuatro grandes amigos, se dedican a avergonzarse mutuamente hasta el límite del ridículo. Ellos establecerán un reto y tomarán turnos para cumplirlo. Sin embargo cada uno deberá someterse a seguir en el momento las instrucciones de sus compañeros, quienes utilizarán cámaras y micrófonos ocultos para dirigirlos. Por ejemplo, se retarán a realizar un análisis de la escritura a voluntarios, a los que les deberán pedir que escriban frases ridículas que ellos mismos reciben de sus compañeros, intentando mantener la seriedad para que cumplan con las instrucciones, no importa cuán absurdas sean. No obstante, hasta el más avezado bromista elegirá perder antes que decir algo realmente embarazoso. Así, cada desafío tomará un camino tan diferente como imprevisible, y será el mejor de los cuatro el que logre superar la incomodidad; aunque el premio estará reservado para el perdedor, quien deberá realizar el desafío más difícil y embarazoso de todos. Sal, Q y Murr se hacen pasar por excéntricos exterminadores en el New York Hall of Science. Luego serán los productores de un programa de ventas en vivo y su conductor deberá memorizar los datos más extraños sobre el producto. El castigo del gran perdedor de esta noche estará a cargo del invitado Eric Andre."
-        },
-        {
-          "inicio": "06:28",
-          "fin": "06:51",
-          "duracion": 23,
+          "fin": "06:35",
+          "duracion": 35,
           "titulo": "Operación frontera: Brasil",
-          "genero": "Entretenimientos",
-          "descripcion": "Muestra el trabajo incansable de la Policía Federal de Carretera de dicho país. A través de la producción, los agentes de control de fronteras revelan cómo luchan contra el crimen y protegen a su país de posibles amenazas por tierra, mar y aire. En la frontera con Argentina, atrapan a un camionero con un tanque lleno de drogas. Y cerca de Paraguay, un menor es utilizado como mula con una maleta de marihuana. Luego, la Justicia busca a un anciano por un delito contra un menor."
-        },
-        {
-          "inicio": "06:51",
-          "fin": "08:41",
-          "duracion": 110,
-          "titulo": "El implacable",
-          "genero": "Entretenimientos",
-          "descripcion": "Jack Carter es un matón que trabaja en Las Vegas cobrando a los morosos sus deudas. Cuando decide cambiar de vida, descubre que detrás de la muerte de su hermano está un viejo rival, Cyrus. Ahora la deuda es personal y Carter está dispuesto a cobrarla."
-        },
-        {
-          "inicio": "08:41",
-          "fin": "10:15",
-          "duracion": 94,
-          "titulo": "Drácula: la historia jamás contada",
-          "genero": "Infantil",
-          "descripcion": "Vlad Tepes, príncipe de Rumanía, se niega a una petición del sultán del Imperio otomano Mehmed II de entregar a mil niños para ser convertidos en jenízaros. Eso implica entrar en guerra para evitar una masacre, así que decide hacer un pacto con un ser diabólico que está oculto en una cueva y le entregará su poder durante tres días a cambio de que no pruebe la sangre humana. A partir de ese momento le otorga habilidades únicas, como moverse a gran velocidad, detectar el calor y pulso de cualquier mamífero en medio de una total oscuridad."
-        },
-        {
-          "inicio": "10:15",
-          "fin": "11:59",
-          "duracion": 104,
-          "titulo": "Alfa",
-          "genero": "Documental",
-          "descripcion": "Una aventura épica y una historia de supervivencia ambientada en la Europa de hace veinte mil años, durante la última glaciación. En mitad de su primera cacería con el grupo de élite de su tribu, un joven es herido y dado por muerto. Al despertar, se encontrará solo y débil, y deberá aprender a sobrevivir y abrirse camino ante la dura y cruel naturaleza. Acompañado a regañadientes de un lobo abandonado por su manada, los dos aprenderán a confiar el uno en el otro, convertirse en aliados y superar los innumerables peligros para intentar encontrar el camino a casa antes de que llegue el letal invierno."
-        },
-        {
-          "inicio": "11:59",
-          "fin": "14:25",
-          "duracion": 146,
-          "titulo": "Rápidos y furiosos 5in control",
           "genero": "Deportivo",
-          "descripcion": "Desde que Brian O'Conner y Mia sacaron a Dom Toretto de la cárcel, se han visto obligados a huir y cruzar muchas fronteras para evitar a la policía. Atrapados en Río de Janeiro, una vez más tienen que darse a la fuga si quieren conservar la libertad. Pero los tres saben muy bien que la única posibilidad que tienen de poner fin a esta situación es enfrentarse de una vez por todas al empresario corrupto que quiere verlos muertos. Sin embargo, éste no es el único que les sigue la pista."
+          "descripcion": "Muestra el trabajo incansable de la Policía Federal de Carretera de dicho país. A través de la producción, los agentes de control de fronteras revelan cómo luchan contra el crimen y protegen a su país de posibles amenazas por tierra, mar y aire. Entre la frontera boliviana y las grandes ciudades, un camión cigüeña transporta un carro con drogas. Los buses transportan contrabando en la Triple Frontera. Y en la frontera con Argentina incautan un camión paraguayo con señales de adulteración."
         },
         {
-          "inicio": "14:25",
-          "fin": "16:49",
-          "duracion": 144,
-          "titulo": "Rápidos y furiosos 6",
+          "inicio": "06:35",
+          "fin": "08:13",
+          "duracion": 98,
+          "titulo": "Instinto predador",
           "genero": "Entretenimientos",
-          "descripcion": "Desde que Dom y Brian le robaron a un mafioso cien millones de dólares, se encuentran en paradero desconocido, y no pueden regresar a casa porque la ley los persigue. Entretanto, Hobbs les ha seguido la pista en varios países a una banda de letales conductores mercenarios, cuyo cerebro cuenta con la inestimable ayuda de Letty, una vieja novia de Dom, a la que éste daba por muerta. La única forma de detenerlos es enfrentarse a ellos en las calles; así que Hobbs le pide a Dom que reúna a su equipo en Londres."
+          "descripcion": "Los animales salvajes que Frank atrapa en la selva brasileña incluyen un jaguar blanco de 200 kg. Lo envía en el mismo barco que un asesino arrestado. El asesino se libera y libera a los animales."
         },
         {
-          "inicio": "16:49",
-          "fin": "19:24",
-          "duracion": 155,
-          "titulo": "Rápidos y furiosos 7",
+          "inicio": "08:13",
+          "fin": "10:19",
+          "duracion": 126,
+          "titulo": "Spider-Man: Un nuevo universo",
           "genero": "Entretenimientos",
-          "descripcion": "Ha pasado un año desde que el equipo de Dominic Torreto y Brian pudiera regresar finalmente a Estados Unidos, tras ser indultados. Desean adaptarse a una vida en la legalidad, pero el entorno ya no es el mismo. Dom intenta acercarse a Letty, y Brian lucha para acostumbrarse a la vida en una urbanización con Mia y su hijo. Ninguno de ellos imagina que un frío asesino británico, entrenado para realizar operaciones secretas, se cruzará en sus vidas para convertirse en su mayor enemigo."
+          "descripcion": "El adolescente Miles Morales se convierte en el Hombre Araña de su realidad, cruzándose en su camino con cinco contrapartes de otras dimensiones para detener una amenaza de todas las realidades."
         },
         {
-          "inicio": "19:24",
+          "inicio": "10:19",
+          "fin": "12:05",
+          "duracion": 106,
+          "titulo": "Una pareja explosiva",
+          "genero": "Cine",
+          "descripcion": "Dos culturas chocan y estalla la acción cuando el Detective de la Policía de Hong Kong Lee y el charlatán detective de Los Ángeles James Carter, descubren algo en común: no se soportan. Con el tiempo en contra, deben unirse para atrapar a los criminales y salvar a Soo Young, la hija de once años del Consul chino."
+        },
+        {
+          "inicio": "12:05",
+          "fin": "13:50",
+          "duracion": 105,
+          "titulo": "Una pareja explosiva 2",
+          "genero": "Cine",
+          "descripcion": "El Inspector Lee sirve de guía al detective James Carter durante sus vacaciones en Hong Kong. Todo va de perlas, hasta que dos agentes aduaneros norteamericanos son asesinados por la banda de Ricky Tan en un fatídico atentado. Reconociendo en Ricky al asesino de su padre, Lee toma el caso de modo personal y se propone solucionarlo hasta sus últimas consecuencias. Carter, incapaz de hacerse a un lado, lo acompaña en la aventura, encendiendo la acción desde Hong Kong a Las Vegas."
+        },
+        {
+          "inicio": "13:50",
+          "fin": "15:28",
+          "duracion": 98,
+          "titulo": "Una pareja explosiva 3",
+          "genero": "Entretenimientos",
+          "descripcion": "En el corazón de París yace un secreto mortal. Al otro lado del mundo, en Los Ángeles, el embajador Han está a punto de divulgarlo. Tiene en su poder una nueva evidencia explosiva sobre los mecanismos internos de las Tríadas, el sindicato del crimen más poderoso y más conocido del mundo. Las Tríadas harán cualquier cosa para cerciorarse de que sus secretos permanezcan enterrados, y solamente existe una esperanza para poder detenerlos. El detective Carter, del Departamento de Policía de Los Ángeles, y el inspector chino Lee han vuelto."
+        },
+        {
+          "inicio": "15:28",
+          "fin": "17:25",
+          "duracion": 117,
+          "titulo": "Serpientes a bordo",
+          "genero": "Entretenimientos",
+          "descripcion": "El agente Neville Flynn debe escoltar al testigo de un crimen de Hawai a Los Ángeles. Para evitar que el testigo declare, el asesino libera cientos de serpientes en un avión comercial. Flynn y una tripulación aterrada harán lo que sea por sobrevivir."
+        },
+        {
+          "inicio": "17:25",
+          "fin": "19:02",
+          "duracion": 97,
+          "titulo": "Anaconda",
+          "genero": "Entretenimientos",
+          "descripcion": "Un equipo de rodaje, con un antropólogo al frente, emprende una expedición por el amazonas para encontrar a los indios Shirishama. Pero durante el viaje conocen a Sarone, un extraño individuo obsesionado por capturar una anaconda. Todo se saldrá de control."
+        },
+        {
+          "inicio": "19:02",
           "fin": "22:00",
-          "duracion": 156,
-          "titulo": "Rápidos y furiosos 8",
+          "duracion": 178,
+          "titulo": "Duna",
           "genero": "Entretenimientos",
-          "descripcion": "El equipo parece llevar una vida bastante normal: Dom y Letty disfrutan su luna de miel, Brian y Mia están fuera de juego y el resto de la pandilla quedó exonerada de todo cargo. Sin embargo, su tranquilidad se verá amenazada cuando una misteriosa mujer seduzca a Dom para retornar al mundo del crimen, y todos enfrentarán juicios que los pondrán a prueba como nunca antes."
+          "descripcion": "Paul Atreides, un joven brillante y talentoso, debe viajar a Arrakis, también llamado 'Dune', que se ha convertido en el planeta más importante del universo. Su misión: asegurar el futuro de su familia y su pueblo. Una gigantesca lucha que acabará en una guerra interestelar."
         },
         {
           "inicio": "22:00",
-          "fin": "00:41",
-          "duracion": 161,
-          "titulo": "Rápidos y furiosos 9",
-          "genero": "Deportivo",
-          "descripcion": "Dom Toretto lleva una vida tranquila fuera de alcance con Letty y su hijo, el pequeño Brian, pero saben que el peligro siempre acecha en su tranquilo horizonte. Esta vez, esa amenaza obligará a Dom a enfrentar los pecados de su pasado si va a salvar a los que más ama. Su equipo se une para detener una complot revolucionario liderado por el asesino y conductor de alto rendimiento más hábil que jamás hayan encontrado: un hombre que también es el hermano abandonado de Dom, Jakob."
+          "fin": "00:59",
+          "duracion": 179,
+          "titulo": "Duna - Parte dos",
+          "genero": "Entretenimientos",
+          "descripcion": "En su travesía mítica, Paul Atreides se alía con Chani y los fremen en busca de venganza y decide luchar por impedir un futuro terrible que solo él puede prever."
         }
-      ]
+      ],
+      "miercoles": [
+        {
+          "inicio": "00:59",
+          "fin": "03:16",
+          "duracion": 137,
+          "titulo": "El conjuro 2",
+          "genero": "Entretenimientos",
+          "descripcion": "Los investigadores paranormales Lorraine y Ed Warren viajan a Londres para evaluar el caso de una madre soltera y sus cuatro hijos que son acosados por un ente paranormal. Mientras intentan ayudar a una de las niñas, que está poseída por esta entidad, los Warren se ven amenazados por una espíritu aún más maligno."
+        }
+      ],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
     }
   }
 }

@@ -1,9 +1,10 @@
 {
   "categoria": "aire_noticias",
-  "actualizado": "2026-12-13 21:31 ART",
+  "actualizado": "2026-12-15 03:07 ART",
   "programacion": {
     "america": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
           "fin": "01:00",
@@ -149,159 +150,62 @@
           "descripcion": "Un resumen de lo que se vio en el día. Lo más impactante, los momentos imperdibles, los temas de los que todos hablan y lo más divertido del día lo volvemos a ver en Pasó en América."
         }
       ],
-      "martes": [],
       "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
+      "domingo": []
+    },
+    "telefe": {
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
+          "fin": "00:15",
+          "duracion": 15,
+          "titulo": "Staff",
+          "genero": "Entretenimientos",
+          "descripcion": "Una propuesta ágil para irse a dormir bien informado."
+        },
+        {
+          "inicio": "00:15",
           "fin": "01:00",
-          "duracion": 60,
-          "titulo": "Modo Selfie",
-          "genero": "Documental",
-          "descripcion": "Un viaje para explorar los lugares más emblemáticos de Europa desde tu casa. Un segmento dedicado a recorrer las rutas del viejo continente y conocer más de la cultura de ciudades principales. Con la cámara en la mano y, con la simpatía y el humor que lo caracteriza, Agustín sale a las calles de París, Nueva York, Dublín, Oxford, Estambul, Praga, entre otras, y comparte la experiencia de cada lugar, sus paseos turísticos, barrios y hasta convida la gastronomía típica de cada región."
+          "duracion": 45,
+          "titulo": "Staff II",
+          "genero": "Entretenimientos",
+          "descripcion": "Una propuesta ágil para irse a dormir bien informado."
         },
         {
           "inicio": "01:00",
-          "fin": "05:30",
-          "duracion": 270,
-          "titulo": "Maratón LAM",
-          "genero": "Entretenimientos",
-          "descripcion": "Ángel de Brito conduce este magazine que repasa los principales temas de actualidad y del espectáculo."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
+          "fin": "01:30",
           "duracion": 30,
-          "titulo": "Problemas y soluciones",
+          "titulo": "El valor de tus joyas",
           "genero": "Entretenimientos",
-          "descripcion": "Espacio de la Iglesia Universal."
+          "descripcion": "Programa que presenta casos típicos de compra y venta de joyas y alhajas."
         },
         {
-          "inicio": "06:00",
-          "fin": "08:00",
-          "duracion": 120,
-          "titulo": "Arriba América",
-          "genero": "Noticiero",
-          "descripcion": "Con un enfoque dinámico y preciso, ofrece un panorama completo de la actualidad, política, economía y todo lo que necesitas saber antes de arrancar tu jornada. Las noticias de primera mano, con la claridad y profundidad que buscás en la mañana."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "10:00",
-          "duracion": 120,
-          "titulo": "Desayuno americano",
-          "genero": "Entretenimientos",
-          "descripcion": "El magazine más completo de la televisión con todos los ingredientes necesarios para transitar una mañana ideal: actualidad, invitados especiales, espectáculos, salud, belleza y mucho humor. La conductora Pamela Davidad reúne al mejor equipo de panelistas para debatir, reflexionar y divertirse."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "12:00",
-          "duracion": 120,
-          "titulo": "La mañana de Lape",
-          "genero": "Entretenimientos",
-          "descripcion": "Acompañe sus mañanas con el periodista Sergio Lapegüe y todas las novedades para comenzar el día."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "Lape Club social informativo",
-          "genero": "Noticiero",
-          "descripcion": "Sergio Lapegüe y un gran equipo te presentan toda la actualidad y la información más urgente. Además, diversión, humor, entrevistas, música en vivo y las mejores recetas."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "15:00",
-          "duracion": 120,
-          "titulo": "Intrusos",
-          "genero": "Entretenimientos",
-          "descripcion": "El clásico de espectáculos que pone en la mira a la farándula nacional e internacional. Invitados en vivo y mesas de debate sobre los temas más candentes del día son parte de este espacio. El panel mas afilado te da toda la información del mundo del espectáculo."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "16:30",
+          "inicio": "01:30",
+          "fin": "03:00",
           "duracion": 90,
-          "titulo": "El diario de Mariana",
+          "titulo": "Cortá por Lozano",
           "genero": "Entretenimientos",
-          "descripcion": "Mariana Fabbiani presenta este espacio con mucha información, actualidad social, política y económica y todos los escándalos del espectáculo. Junto a un equipo de panelistas de diversas áreas, la conductora aborda todo tipo de temas para informar al público."
+          "descripcion": "Actualidad, espectáculos, entrevistas y humor, con el particular estilo de Verónica Lozano, acompañada de reconocidos profesionales..."
         },
         {
-          "inicio": "16:30",
-          "fin": "17:45",
-          "duracion": 75,
-          "titulo": "Primicias YA",
-          "genero": "Noticiero",
-          "descripcion": "Dos referentes del periodismo de espectáculos se unen para llevar a la televisión su mirada, experiencia y acceso privilegiado a las noticias más buscadas del mundo artístico."
-        },
-        {
-          "inicio": "17:45",
-          "fin": "19:00",
-          "duracion": 75,
-          "titulo": "América noticias",
-          "genero": "Noticiero",
-          "descripcion": "Toda la información de la actualidad y del resto del mundo. Móviles en vivo y todo lo que sucede al instante."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
+          "inicio": "03:00",
+          "fin": "04:00",
           "duracion": 60,
-          "titulo": "Sálvese quien pueda",
+          "titulo": "Ariel en su salsa",
           "genero": "Entretenimientos",
-          "descripcion": "Un análisis de los medios desde una mirada innovadora, sarcástica y atractiva, con el estilo ácido de Yanina Latorre."
+          "descripcion": "Un espacio que propone nuevas recetas y platos tradicionales recreados con el toque de Ariel, como excusa para compartir grandes momentos. Además de la invitación cotidiana al espectador para participar con sus secretos familiares y sus propuestas para que junto a Ariel simplifiquen la comida de todos los días, y mucho más, en un ciclo con mucho gusto y diversión para toda la familia."
         },
         {
-          "inicio": "20:00",
-          "fin": "22:00",
-          "duracion": 120,
-          "titulo": "LAM",
-          "genero": "Entretenimientos",
-          "descripcion": "Ángel de Brito conduce este magazine que repasa los principales temas de actualidad y del espectáculo."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "BTV",
-          "genero": "Entretenimientos",
-          "descripcion": "Televisión, redes sociales, streaming, tik tok. Un recorrido por lo viral, insólito y bizarro que pasó en el día para terminarlo de la mejor manera y al estilo 'Beto'."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
-          "duracion": 60,
-          "titulo": "Pasó en América",
-          "genero": "Entretenimientos",
-          "descripcion": "Un resumen de lo que se vio en el día. Lo más impactante, los momentos imperdibles, los temas de los que todos hablan y lo más divertido del día lo volvemos a ver en Pasó en América."
-        }
-      ]
-    },
-    "telefe": {
-      "lunes": [
-        {
-          "inicio": "00:30",
-          "fin": "02:00",
-          "duracion": 90,
-          "titulo": "MasterChef Celebrity",
-          "genero": "Entretenimientos",
-          "descripcion": "Esta edición de MasterChef contará con participantes famosos. Ellos tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Serán evaluados por un exigente jurado conformado por Maru Botana, Damián Betular y Germán Martitegui."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:45",
-          "duracion": 45,
-          "titulo": "El Chavo y el Chapulín colorado",
-          "genero": "Cine",
-          "descripcion": "Las icónicas series creadas por Roberto Gómez Bolaños vuelven a la pantalla con su humor inconfundible y personajes entrañables. Una oportunidad perfecta para disfrutar en familia de estas comedias que siguen vigentes a través del tiempo."
-        },
-        {
-          "inicio": "02:45",
+          "inicio": "04:00",
           "fin": "06:00",
-          "duracion": 195,
-          "titulo": "La peña de Morfi",
+          "duracion": 120,
+          "titulo": "A la Barbarossa",
           "genero": "Documental",
-          "descripcion": "La Peña de Morfi regresa a Telefe para su décima temporada, conducida por Diego Leuco y Carina Zampini. Esta edición especial celebra los 10 años del ciclo con cocina, música en vivo y el staff confirmado que incluye a Santiago Giorgini, Felicitas Pizarro, y el trío de humor de Pachu Peña, Pichu Straneo y Nazareno Mottola."
+          "descripcion": "Georgina combina los temas de actualidad, la cocina y el humor en tus mañanas. Junto a su panel, tratarán los temas más importantes del día con móviles en vivo en el lugar de los hechos."
         },
         {
           "inicio": "06:00",
@@ -408,7 +312,7 @@
           "descripcion": "Esta edición de MasterChef contará con participantes famosos. Ellos tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Serán evaluados por un exigente jurado conformado por Maru Botana, Damián Betular y Germán Martitegui."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:00",
           "fin": "00:15",
@@ -435,130 +339,33 @@
         },
         {
           "inicio": "01:30",
-          "fin": "03:00",
-          "duracion": 90,
-          "titulo": "Cortá por Lozano",
-          "genero": "Entretenimientos",
-          "descripcion": "Actualidad, espectáculos, entrevistas y humor, con el particular estilo de Verónica Lozano, acompañada de reconocidos profesionales..."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "04:00",
-          "duracion": 60,
-          "titulo": "Ariel en su salsa",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio que propone nuevas recetas y platos tradicionales recreados con el toque de Ariel, como excusa para compartir grandes momentos. Además de la invitación cotidiana al espectador para participar con sus secretos familiares y sus propuestas para que junto a Ariel simplifiquen la comida de todos los días, y mucho más, en un ciclo con mucho gusto y diversión para toda la familia."
+          "fin": "03:15",
+          "duracion": 105,
+          "titulo": "A la Barbarossa",
+          "genero": "Documental",
+          "descripcion": "Georgina combina los temas de actualidad, la cocina y el humor en tus mañanas. Junto a su panel, tratarán los temas más importantes del día con móviles en vivo en el lugar de los hechos."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "01:00",
-          "fin": "03:15",
-          "duracion": 135,
-          "titulo": "PH: Podemos hablar",
-          "genero": "Entretenimientos",
-          "descripcion": "Distintas personalidades visitan a Andy en un encuentro para hablar de todo y escucharse unos a otros, y se sorprenden al descubrir que tienen mucho más en común de lo que piensan."
-        },
-        {
-          "inicio": "03:15",
-          "fin": "06:00",
-          "duracion": 165,
-          "titulo": "El Chavo y el Chapulín colorado",
-          "genero": "Cine",
-          "descripcion": "Las icónicas series creadas por Roberto Gómez Bolaños vuelven a la pantalla con su humor inconfundible y personajes entrañables. Una oportunidad perfecta para disfrutar en familia de estas comedias que siguen vigentes a través del tiempo."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:30",
-          "duracion": 90,
-          "titulo": "Disney Junior",
-          "genero": "Infantil",
-          "descripcion": "Un espacio que presenta los mejores contenidos de Disney Jr. para que disfruten los más pequeños."
-        },
-        {
-          "inicio": "07:30",
-          "fin": "13:30",
-          "duracion": 360,
-          "titulo": "El Chavo y el Chapulín colorado",
-          "genero": "Cine",
-          "descripcion": "Las icónicas series creadas por Roberto Gómez Bolaños vuelven a la pantalla con su humor inconfundible y personajes entrañables. Una oportunidad perfecta para disfrutar en familia de estas comedias que siguen vigentes a través del tiempo."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "17:00",
-          "duracion": 210,
-          "titulo": "La peña de Morfi",
-          "genero": "Documental",
-          "descripcion": "La Peña de Morfi regresa a Telefe para su décima temporada, conducida por Diego Leuco y Carina Zampini. Esta edición especial celebra los 10 años del ciclo con cocina, música en vivo y el staff confirmado que incluye a Santiago Giorgini, Felicitas Pizarro, y el trío de humor de Pachu Peña, Pichu Straneo y Nazareno Mottola."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "18:45",
-          "duracion": 105,
-          "titulo": "Los 33",
-          "genero": "Entretenimientos",
-          "descripcion": "Narra los sucesos reales que ocurrieron en Chile en agosto del 2010, cuando el derrumbe de la mina San José dejó atrapados a 33 mineros a unos 720 metros de profundidad durante 70 días."
-        },
-        {
-          "inicio": "18:45",
-          "fin": "20:00",
-          "duracion": 75,
-          "titulo": "El muro infernal",
-          "genero": "Entretenimientos",
-          "descripcion": "Dos equipos de tres participantes deberán poner a prueba su astucia, su rapidez mental y, sobre todo, su flexibilidad corporal para adoptar las insólitas posturas que exige El Muro Infernal, atravesarlo justo a tiempo y evitar un chapuzón. Risas aseguradas, bloopers inolvidables, competencia y toda la buena energía se unen para volver a disfrutar de los mejores momentos de un show ideal para toda la familia."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "21:15",
-          "duracion": 75,
-          "titulo": "Pasapalabra - Emisión especial",
-          "genero": "Entretenimientos",
-          "descripcion": "En cada emisión, se enfrentan 2 equipos en diferentes juegos cuyo objetivo es la suma de segundos para el desafío final, llamado 'el rosco'. Figuras muy conocidas y queridas, se sumarán en cada programa y lo dejarán todo para ser los mejores."
-        },
-        {
-          "inicio": "21:15",
-          "fin": "22:15",
-          "duracion": 60,
-          "titulo": "Pasapalabra",
-          "genero": "Entretenimientos",
-          "descripcion": "En cada emisión, se enfrentan 2 equipos en diferentes juegos cuyo objetivo es la suma de segundos para el desafío final, llamado 'el rosco'. Figuras muy conocidas y queridas, se sumarán en cada programa y lo dejarán todo para ser los mejores."
-        },
-        {
-          "inicio": "22:15",
-          "fin": "23:45",
-          "duracion": 90,
-          "titulo": "MasterChef Celebrity",
-          "genero": "Entretenimientos",
-          "descripcion": "Esta edición de MasterChef contará con participantes famosos. Ellos tendrán que atravesar diferentes desafíos y demostrar sus habilidades culinarias para permanecer en el certamen. Serán evaluados por un exigente jurado conformado por Maru Botana, Damián Betular y Germán Martitegui."
-        },
-        {
-          "inicio": "23:45",
-          "fin": "00:30",
-          "duracion": 45,
-          "titulo": "Verdades sumergidas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un grupo de amigos cumple el sueño de viajar juntos a un balneario, pero uno de ellos aparece muerto en la playa. Todos son sospechosos e interrogados: diez versiones distintas y nadie dice la verdad."
-        }
-      ]
+      "domingo": []
     },
     "tv_publica": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
-          "inicio": "00:30",
-          "fin": "01:00",
+          "inicio": "00:00",
+          "fin": "00:30",
           "duracion": 30,
-          "titulo": "Sin pistas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa nocturno no guionizado que combina monólogos cómicos, entrevistas sin tapujos con figuras del mundo del entretenimiento y música de piano improvisada con la participación de los invitados."
+          "titulo": "Canal Siete Noticias",
+          "genero": "Noticiero",
+          "descripcion": ""
         },
         {
-          "inicio": "01:00",
+          "inicio": "00:30",
           "fin": "06:45",
-          "duracion": 345,
+          "duracion": 360,
           "titulo": "Fuera del aire",
           "genero": "Entretenimientos",
           "descripcion": "Fin de emisión."
@@ -663,12 +470,12 @@
           "inicio": "23:00",
           "fin": "00:00",
           "duracion": 60,
-          "titulo": "La casa de Chicho y Tomi",
+          "titulo": "Hay grip",
           "genero": "Deportivo",
-          "descripcion": "Un programa que une el streaming con la televisión para hablar de deportes y el Mundial 2026 mediante charlas relajadas con invitados especiales."
+          "descripcion": "Un programa que conecta la pasión del automovilismo argentino con el deporte, la industria y la tecnología."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:00",
           "fin": "00:30",
@@ -686,163 +493,34 @@
           "descripcion": "Fin de emisión."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "02:00",
-          "fin": "06:00",
-          "duracion": 240,
-          "titulo": "Fuera del aire",
-          "genero": "Entretenimientos",
-          "descripcion": "Fin de emisión."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "El Cálamo y su mensaje",
-          "genero": "Documental",
-          "descripcion": "La historia, las creencias y la cultura de la colectividad argentino-árabe y la comunidad islámica argentina."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "08:00",
-          "duracion": 60,
-          "titulo": "Pampero TV",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa de agricultura y alimentos producido en Trenque Lauquen. Información agropecuaria, elaborada de la mano del INTA."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "09:00",
-          "duracion": 60,
-          "titulo": "Paka Paka",
-          "genero": "Infantil",
-          "descripcion": "El primer canal público infantil del Ministerio de Educación de la Nación, dirigido a chicos de 2 a 12 años, incluye microprogramas, documentales y dibujos animados."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:50",
-          "duracion": 50,
-          "titulo": "La Santa Misa",
-          "genero": "Entretenimientos",
-          "descripcion": "Jesús rompió todos los paradigmas y sellos que aprisionaban a la humanidad. A través de su muerte y resurrección se nace a una nueva vida, realidad que llena de gozo y se celebra en la santa misa."
-        },
-        {
-          "inicio": "09:50",
-          "fin": "10:00",
-          "duracion": 15,
-          "titulo": "Ángelus",
-          "genero": "Entretenimientos",
-          "descripcion": "El Ángelus es una oración mariana y cristológica centrada en la meditación del misterio de la Encarnación."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:00",
-          "duracion": 60,
-          "titulo": "Gigantes del Sur",
-          "genero": "Documental",
-          "descripcion": "Serie documental orientada a develar los secretos paleontológicos de las especies de dinosaurios presentes en el suelo patagónico. Un viaje hacia vestigios de los restos fósiles de estos gigantes."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "13:30",
-          "duracion": 150,
-          "titulo": "Lo mejor de: Se siente Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "La Televisión Pública pone al aire los mejores momentos de los festivales ya emitidos, entrevistas y notas a músicos y personalidades que participan de ellos."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "Rodar",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "14:00",
-          "fin": "17:30",
-          "duracion": 210,
-          "titulo": "Automovilismo TC Mouras : La Plata, carrera",
-          "genero": "Deportivo",
-          "descripcion": "Final de la fecha 12 del TC Mouras temporada 2026. Carrera a 14 vueltas o 25 minutos. Desde el autódromo Roberto Mouras, en La Plata."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "18:00",
-          "duracion": 30,
-          "titulo": "Hoja de Ruta",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "18:00",
-          "fin": "19:00",
-          "duracion": 60,
-          "titulo": "Imperdibles",
-          "genero": "Entretenimientos",
-          "descripcion": "Mirtha Gómez Villalba recorre interesantes y exóticos destinos turísticos de Argentina y el mundo para mostrar sus riquezas naturales, culturales e históricas."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
-          "duracion": 60,
-          "titulo": "Encuentro en el estudio",
-          "genero": "Documental",
-          "descripcion": "Los estudios Ion reciben a los músicos más sobresalientes de Argentina. Viajando por diferentes géneros musicales, el programa ofrece un concierto íntimo de calidad, donde además, los invitados comparten sus historias con el público."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "21:15",
-          "duracion": 75,
-          "titulo": "Se siente Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Se transmite una propuesta cultural y federal que reúne a los festivales y las fiestas nacionales."
-        },
-        {
-          "inicio": "21:15",
-          "fin": "21:30",
-          "duracion": 15,
-          "titulo": "Sorteo Quini 6",
-          "genero": "Entretenimientos",
-          "descripcion": "Transmisión del sorteo del Quini 6."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "23:30",
-          "duracion": 120,
-          "titulo": "Hay música",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:30",
-          "duracion": 60,
-          "titulo": "Unísono, la música va a tu casa",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa del Instituto Nacional de la Música en el que bandas y solistas de todo el país presentan sus obras desde sus propios hogares."
-        }
-      ]
+      "domingo": []
     },
     "eltrece": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
-          "inicio": "00:30",
+          "inicio": "00:15",
           "fin": "01:00",
-          "duracion": 30,
+          "duracion": 45,
+          "titulo": "Síntesis",
+          "genero": "Noticiero",
+          "descripcion": "Un programa que muestra un resumen con la información más importante de la jornada de manera ágil y clara. La actualidad argentina y del mundo."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:15",
+          "duracion": 15,
           "titulo": "Cucinare",
           "genero": "Documental",
           "descripcion": "Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina."
         },
         {
-          "inicio": "01:00",
+          "inicio": "01:15",
           "fin": "06:30",
-          "duracion": 330,
+          "duracion": 315,
           "titulo": "Fuera del aire",
           "genero": "Entretenimientos",
           "descripcion": "Fin de emisión."
@@ -944,7 +622,7 @@
           "descripcion": "Un espacio para romper con lo establecido, cuestionar la actualidad desde una mirada ácida y divertida, y ofrecer un diálogo con el espectador."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:15",
           "fin": "01:00",
@@ -970,150 +648,45 @@
           "descripcion": "Fin de emisión."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "00:45",
-          "duracion": 45,
-          "titulo": "Resto del mundo",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido por los lugares más alucinantes del mundo."
-        },
-        {
-          "inicio": "00:45",
-          "fin": "01:00",
-          "duracion": 15,
-          "titulo": "Cucinare",
-          "genero": "Documental",
-          "descripcion": "Un programa para deleitarte con recetas sencillas y deliciosas. Con el \"paso a paso\" más completo, de la mano de nuevos referentes de la cocina."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "08:45",
-          "duracion": 360,
-          "titulo": "Fin de transmisión",
-          "genero": "Entretenimientos",
-          "descripcion": "Fin de transmisión."
-        },
-        {
-          "inicio": "08:30",
-          "fin": "08:45",
-          "duracion": 15,
-          "titulo": "Apertura TX",
-          "genero": "Entretenimientos",
-          "descripcion": "Inicio de la transmisión."
-        },
-        {
-          "inicio": "08:45",
-          "fin": "09:30",
-          "duracion": 45,
-          "titulo": "El Garage",
-          "genero": "Entretenimientos",
-          "descripcion": "Cómo hace más de 25 años, en El Garage seguimos descubriendo las joyitas clásicas y actuales que le dan vida a nuestra inexplicable pasión por los motores. Lo mejor del mundo fierrero está acá solo por \"El Garage Tv\"."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "11:00",
-          "duracion": 90,
-          "titulo": "Cine de la mañana",
-          "genero": "Cine",
-          "descripcion": "Disfruta de las mejores películas."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "14:00",
-          "duracion": 180,
-          "titulo": "La familia Ingalls",
-          "genero": "Entretenimientos",
-          "descripcion": "Sigue a los Ingalls, una familia humilde que vive en el pueblo de Walnut Grove, Minnesota, a finales del siglo XIX. Exploran territorios inexplorados, enfrentándose a indígenas, animales salvajes y otros peligros."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "16:00",
-          "duracion": 120,
-          "titulo": "Almorzando con Juana",
-          "genero": "Deportivo",
-          "descripcion": "Juana Viale y los mejores invitados de la política, cultura, deporte y el espectáculo nacional."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "22:00",
-          "duracion": 360,
-          "titulo": "Cine Shampoo",
-          "genero": "Cine",
-          "descripcion": "Te reservamos el mejor lugar, para que puedas disfrutar del mejor cine. Todas las películas que quieres ver, como siempre en casa."
-        },
-        {
-          "inicio": "17:45",
-          "fin": "20:00",
-          "duracion": 135,
-          "titulo": "Flash",
-          "genero": "Serie / Ficción",
-          "descripcion": "Flash viaja a través del tiempo para evitar el asesinato de su madre, pero, sin saberlo, provoca una serie de cambios que originan la creación de un multiverso."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "22:00",
-          "duracion": 120,
-          "titulo": "Bad boys para siempre",
-          "genero": "Entretenimientos",
-          "descripcion": "Los veteranos agentes Mike Lowery y Marcus Burnett vuelven a colaborar para detener a Armando Armas, el violento líder de un cartel de la droga afincado en Miami. En esta ocasión, los apoya el equipo AMMO, un grupo de élite de la policía de Miami."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:45",
-          "duracion": 105,
-          "titulo": "El mundo del espectáculo",
-          "genero": "Cine",
-          "descripcion": "El Ciclo más importante de películas."
-        },
-        {
-          "inicio": "23:45",
-          "fin": "23:45",
-          "duracion": 360,
-          "titulo": "Pasión por el fútbol",
-          "genero": "Deportivo",
-          "descripcion": "El resumen completo de cada fecha, los mejores goles, las jugadas más destacadas, el rendimiento de los futbolistas y las polémicas de la jornada, bajo la mirada de los analistas más prestigiosos."
-        }
-      ]
+      "domingo": []
     },
     "elnueve": {
-      "lunes": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "Motores",
-          "genero": "Noticiero",
-          "descripcion": "Un magazine informativo dedicado al mundo del automovilismo que resume lo sucedido una vez terminadas las competencias de cada fin de semana."
-        },
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:30",
           "fin": "01:00",
           "duracion": 30,
-          "titulo": "Más que sinvergüenzas",
+          "titulo": "Pastor Cinalli",
           "genero": "Entretenimientos",
-          "descripcion": "Un encuentro de medianoche donde las reglas se aflojan, la risa manda, y lo políticamente correcto queda afuera. Un espacio con los mejores invitados y la toda la diversión para cerrar tu fin de semana."
+          "descripcion": "Un acercamiento a la palabra de Dios."
         },
         {
           "inicio": "01:00",
-          "fin": "02:00",
-          "duracion": 60,
-          "titulo": "TV compras",
-          "genero": "Entretenimientos",
-          "descripcion": "Infomerciales de productos de excelencia para el hogar de \"TV compras\"."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "05:00",
-          "duracion": 180,
-          "titulo": "Cierre de transmisión",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "Alerta planeta",
           "genero": "Entretenimientos",
           "descripcion": ""
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:30",
+          "duracion": 60,
+          "titulo": "TV Compras",
+          "genero": "Entretenimientos",
+          "descripcion": "Diversos productos para la venta."
+        },
+        {
+          "inicio": "02:30",
+          "fin": "03:30",
+          "duracion": 60,
+          "titulo": "Con Carmen",
+          "genero": "Noticiero",
+          "descripcion": "Acontecimientos de la actualidad, noticias del día y del mundo del espectáculo."
         },
         {
           "inicio": "03:30",
@@ -1127,9 +700,9 @@
           "inicio": "05:00",
           "fin": "05:30",
           "duracion": 30,
-          "titulo": "Informes TL 9",
+          "titulo": "Informes TL9",
           "genero": "Documental",
-          "descripcion": "Historias verdaderas, conmovedoras, impactantes. Un reflejo de la sociedad actual con las problemáticas que nos representan y sólo como el equipo periodístico de Telenueve puede hacerlo."
+          "descripcion": "Historias verídicas, conmovedoras e impresionantes. Una imagen de la sociedad actual y las problemáticas que la representan."
         },
         {
           "inicio": "05:30",
@@ -1137,31 +710,31 @@
           "duracion": 30,
           "titulo": "Pare de sufrir",
           "genero": "Entretenimientos",
-          "descripcion": "Un espacio dedicado a quienes sufren y no pueden salir adelante, con un mensaje de fe y esperanza para los fieles de la Iglesia Universal."
+          "descripcion": "Presentación del ministerio \"Pare de Sufrir\"."
         },
         {
           "inicio": "06:00",
           "fin": "07:00",
           "duracion": 60,
-          "titulo": "TL 9 al amanecer a las 6",
+          "titulo": "TL 9 al amanecer",
           "genero": "Entretenimientos",
-          "descripcion": "Espacio para comenzar el día con la información más destacada del panorama actual. El público podrá conocer los datos actualizados de los servicios y el clima, con el carisma de sus presentadores para arrancar las mañanas."
+          "descripcion": "Un nuevo amanecer cada mañana, el magacín con toda la información antes de salir de casa."
         },
         {
           "inicio": "07:00",
           "fin": "10:30",
           "duracion": 210,
           "titulo": "TL 9 al amanecer",
-          "genero": "Serie / Ficción",
-          "descripcion": "Para levantarse bien informado y disfrutar de la mañana con energía y todos los datos del clima, el tránsito y los servicios. Ariel Aleart y Romina Lachmann informan todo lo que hay que saber con la seriedad de siempre, pero sin solemnidad."
+          "genero": "Entretenimientos",
+          "descripcion": "Un nuevo amanecer cada mañana, el magacín con toda la información antes de salir de casa."
         },
         {
           "inicio": "10:30",
           "fin": "12:30",
           "duracion": 120,
           "titulo": "¡Qué mañana!",
-          "genero": "Deportivo",
-          "descripcion": "Un magazine de tono informal con variedad de secciones: actualidad, servicios, espectáculos, humor, deporte, tecnología, moda, música en vivo e invitados diarios."
+          "genero": "Documental",
+          "descripcion": "Un programa de cocina y, junto a él, un grupo de expertos llevarán adelante una variedad de secciones orientadas a la información y el entretenimiento."
         },
         {
           "inicio": "12:30",
@@ -1169,15 +742,15 @@
           "duracion": 90,
           "titulo": "Telenueve al mediodía",
           "genero": "Noticiero",
-          "descripcion": "El noticiero más completo. Para saber lo que está pasando, Telenueve te presenta toda la información del día y al instante, con un análisis destacado de los hechos en sus cuatro ediciones."
+          "descripcion": "El noticiero más completo, que presenta la mejor información con las noticias de actualidad."
         },
         {
           "inicio": "14:00",
           "fin": "15:30",
           "duracion": 90,
           "titulo": "Con Carmen",
-          "genero": "Entretenimientos",
-          "descripcion": "Carmen Barbieri conduce un magazine de actualidad con panelistas e invitados con quienes debatir. La conductora lidera un espacio con especialistas, móviles en vivo, informes especiales y mucho más, acerca de los temas más relevantes."
+          "genero": "Noticiero",
+          "descripcion": "Acontecimientos de la actualidad, noticias del día y del mundo del espectáculo."
         },
         {
           "inicio": "15:30",
@@ -1185,7 +758,7 @@
           "duracion": 90,
           "titulo": "Los profesionales de siempre",
           "genero": "Entretenimientos",
-          "descripcion": "Un espacio para analizar la actualidad del mundo del espectáculo, con la opinión de un destacado panel de periodistas."
+          "descripcion": "Programa de con la información más picante, primicias exclusivas y revisión de todos los looks que marcan tendencia."
         },
         {
           "inicio": "17:00",
@@ -1193,7 +766,7 @@
           "duracion": 120,
           "titulo": "Todo cocinado",
           "genero": "Documental",
-          "descripcion": "Un espacio de cocina que además contará con invitados, entrevistas y shows en vivo."
+          "descripcion": ""
         },
         {
           "inicio": "19:00",
@@ -1201,7 +774,7 @@
           "duracion": 90,
           "titulo": "Telenueve central",
           "genero": "Noticiero",
-          "descripcion": "El noticiero más completo. Para saber lo que está pasando, Telenueve te presenta toda la información del día y al instante, con un análisis destacado de los hechos en sus cuatro ediciones."
+          "descripcion": "Noticiero que presenta toda la información del día y al instante, con un análisis destacado de los hechos."
         },
         {
           "inicio": "20:30",
@@ -1209,7 +782,7 @@
           "duracion": 90,
           "titulo": "Bendita",
           "genero": "Entretenimientos",
-          "descripcion": "El panel más divertido de la tele repasa la actualidad con mucha ironía y humor en los mejores y más completos informes."
+          "descripcion": "Un divertido panel repasa la actualidad con ironía, humor y con los más completos informes."
         },
         {
           "inicio": "22:00",
@@ -1221,14 +794,22 @@
         },
         {
           "inicio": "23:00",
-          "fin": "00:30",
-          "duracion": 90,
-          "titulo": "El tribunero",
-          "genero": "Entretenimientos",
-          "descripcion": ""
+          "fin": "00:00",
+          "duracion": 60,
+          "titulo": "MacGyver",
+          "genero": "Cine",
+          "descripcion": "MacGyver es un joven que crea una organización clandestina para ayudar al gobierno de Estados Unidos en misiones arriesgadas. El agente sabrá usar su inventiva, su conocimiento y su capacidad de improvisación para convertirse en un héroe de acción."
         }
       ],
-      "martes": [
+      "miercoles": [
+        {
+          "inicio": "00:00",
+          "fin": "00:30",
+          "duracion": 30,
+          "titulo": "Alerta planeta",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
         {
           "inicio": "00:30",
           "fin": "01:00",
@@ -1262,171 +843,18 @@
           "descripcion": "Acontecimientos de la actualidad, noticias del día y del mundo del espectáculo."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "Knock Out 9",
-          "genero": "Deportivo",
-          "descripcion": "La vuelta de un clásico con los combates que harán vibrar el ring. Una nueva manera de ver el boxeo y otras disciplinas como el kickboxing y las artes marciales mixtas, en primera persona."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "02:00",
-          "duracion": 60,
-          "titulo": "TV compras",
-          "genero": "Entretenimientos",
-          "descripcion": "Infomerciales de productos de excelencia para el hogar de \"TV compras\"."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "05:30",
-          "duracion": 210,
-          "titulo": "Cierre de transmisión",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "03:30",
-          "fin": "05:00",
-          "duracion": 90,
-          "titulo": "SIGN OFF",
-          "genero": "Entretenimientos",
-          "descripcion": "Fin de emisión."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "SIGN OFF",
-          "genero": "Entretenimientos",
-          "descripcion": "Fin de emisión."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "Pare de sufrir",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio dedicado a quienes sufren y no pueden salir adelante, con un mensaje de fe y esperanza para los fieles de la Iglesia Universal."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "Suterh con vos",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio que trae información de interés para los afiliados al Sindicato único Trabajadores Edificios Renta y Horizontal y la comunidad en general y la comunidad en general."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "09:00",
-          "duracion": 120,
-          "titulo": "TV compras",
-          "genero": "Entretenimientos",
-          "descripcion": "Infomerciales de productos de excelencia para el hogar de \"TV compras\"."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "10:00",
-          "duracion": 60,
-          "titulo": "Lo mejor del 9",
-          "genero": "Entretenimientos",
-          "descripcion": "Si querés saber lo más destacado de cada jornada, no te pierdas este resumen con lo mejor de El Nueve."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "14:00",
-          "duracion": 240,
-          "titulo": "Carreras - Automovilismo Argentino",
-          "genero": "Deportivo",
-          "descripcion": "Vive las emociones de las carreras de las diversas categorías del automovilismo argentino. Siga la performance de los pilotos en el Turismo Carretera y las principales categorías de la ACTC."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "Clave Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "Este espacio ofrece un recorrido turístico de tres días por cada una de las provincias argentinas, para brindar información sobre qué hacer en cada lugar y cómo lograrlo de la mejor manera."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "15:30",
-          "duracion": 30,
-          "titulo": "Tenés que ir",
-          "genero": "Entretenimientos",
-          "descripcion": "Hernán Lirio viaja por Argentina y el mundo mostrándote los mejores destinos."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "16:00",
-          "duracion": 30,
-          "titulo": "BA emergencias",
-          "genero": "Cine",
-          "descripcion": "Cuando el peligro aparece, cuando no se respeta la ley, cuando de la urgencia depende la vida. En la ciudad de Buenos Aires, el equipo de emergencias se pone en acción."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "17:00",
-          "duracion": 60,
-          "titulo": "Dosis semanal",
-          "genero": "Noticiero",
-          "descripcion": "Un programa de actualidad que te acompañará todas las tardes de domingo, con un enfoque relajado e informativo."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "18:00",
-          "duracion": 60,
-          "titulo": "Nara que ver",
-          "genero": "Entretenimientos",
-          "descripcion": "Ciclo de entrevistas a reconocidos artistas del mundo del espectáculo."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "20:00",
-          "duracion": 120,
-          "titulo": "Implacables",
-          "genero": "Entretenimientos",
-          "descripcion": "Toda la actualidad del mundo de la farándula y las últimas novedades. El equipo de Implacables te brinda la mejor información con notas, informes especiales, móviles e invitados."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "21:00",
-          "duracion": 60,
-          "titulo": "Imagen de moda",
-          "genero": "Entretenimientos",
-          "descripcion": "Ciclo de entrevistas en el cual se presentan diseñadores del mundo de la moda para dar a conocer las principales tendencias, así como algunos consejos para vestirse bien."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:30",
-          "duracion": 90,
-          "titulo": "70-20-Hoy",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa de periodismo e investigación."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "00:00",
-          "duracion": 90,
-          "titulo": "Fútbol sin manchas",
-          "genero": "Deportivo",
-          "descripcion": "Una espacio dedicado a informar, analizar y debatir sobre toda la actualidad del fútbol."
-        }
-      ]
+      "domingo": []
     },
     "tn": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
-          "inicio": "00:00",
+          "inicio": "01:00",
           "fin": "05:00",
-          "duracion": 300,
+          "duracion": 240,
           "titulo": "Re despiertos",
           "genero": "Entretenimientos",
           "descripcion": "Un programa en el que se habla de lo que pasó, lo que está pasando y lo que se viene antes de que amanezca."
@@ -1512,7 +940,7 @@
           "descripcion": "Repaso de las noticias que hicieron impacto en el día, comentarios para destacar los hechos más importantes."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "01:00",
           "fin": "05:00",
@@ -1522,175 +950,14 @@
           "descripcion": "Un programa en el que se habla de lo que pasó, lo que está pasando y lo que se viene antes de que amanezca."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "TN Tecno",
-          "genero": "Entretenimientos",
-          "descripcion": "La tecnología deja de tener secretos: juegos, lanzamientos, y las últimas novedades tecnológicas."
-        },
-        {
-          "inicio": "00:30",
-          "fin": "01:30",
-          "duracion": 60,
-          "titulo": "La viola en concierto",
-          "genero": "Entretenimientos",
-          "descripcion": "Recitales, lanzamientos, estrellas y entrevistas todos los días, todas las novedades de la música presentados en este programa musical."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:30",
-          "duracion": 60,
-          "titulo": "El corresponsal",
-          "genero": "Noticiero",
-          "descripcion": "Un ciclo semanal que muestra el detrás de escena y las noticias de actualidad."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:00",
-          "duracion": 30,
-          "titulo": "En el camino",
-          "genero": "Documental",
-          "descripcion": "Viajes, historias, leyendas y mitos. Las rutas de la Argentina desde Ushuaia hasta la Quiaca."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "04:30",
-          "duracion": 90,
-          "titulo": "Cámara del crimen",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa que investiga los casos policiales más resonantes del país."
-        },
-        {
-          "inicio": "04:30",
-          "fin": "05:00",
-          "duracion": 30,
-          "titulo": "TN Autos",
-          "genero": "Entretenimientos",
-          "descripcion": "Todo sobre el mundo del automóvil, pruebas de autos, nuevas tecnologías, seguridad y novedades del mercado nacional e internacional."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "TN Tecno",
-          "genero": "Entretenimientos",
-          "descripcion": "La tecnología deja de tener secretos: juegos, lanzamientos, y las últimas novedades tecnológicas."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "La semana de Tarico Fake News",
-          "genero": "Noticiero",
-          "descripcion": "Espacio dedicado a la crítica y al humor político, cubriendo temas relacionados con la política Argentina y del mundo."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:30",
-          "duracion": 30,
-          "titulo": "El baúl de Charlie López",
-          "genero": "Cine",
-          "descripcion": "El programa se enfoca en revivir grandes clásicos de la música, el cine y la televisión, así como objetos y lugares que marcaron generaciones."
-        },
-        {
-          "inicio": "06:30",
-          "fin": "07:00",
-          "duracion": 30,
-          "titulo": "TN Campo",
-          "genero": "Noticiero",
-          "descripcion": "Espacio con toda la información sobre el campo y las últimas noticias de la industria agrícola."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "13:00",
-          "duracion": 360,
-          "titulo": "TN Fin de semana",
-          "genero": "Deportivo",
-          "descripcion": "Toda la información del fin de semana nacional e internacional, el tiempo, los deportes, el espectáculo."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:00",
-          "duracion": 60,
-          "titulo": "TN Deportivo",
-          "genero": "Noticiero",
-          "descripcion": "Noticias y análisis de la actualidad deportiva conducida por un grupo de expertos periodistas."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "TN Autos",
-          "genero": "Entretenimientos",
-          "descripcion": "Todo sobre el mundo del automóvil, pruebas de autos, nuevas tecnologías, seguridad y novedades del mercado nacional e internacional."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "15:00",
-          "duracion": 30,
-          "titulo": "Con bienestar",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio en el que se resume la información más novedosa en salud, se presentan innovaciones científicas y se convoca a los más importantes referentes de la vida sana."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "15:30",
-          "duracion": 30,
-          "titulo": "TN Campo",
-          "genero": "Noticiero",
-          "descripcion": "Espacio con toda la información sobre el campo y las últimas noticias de la industria agrícola."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "20:00",
-          "duracion": 270,
-          "titulo": "Buena semana",
-          "genero": "Entretenimientos",
-          "descripcion": "El resumen de lo que pasó en los últimos siete días y el anticipo de lo que vendrá."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "22:00",
-          "duracion": 120,
-          "titulo": "TN de noche",
-          "genero": "Noticiero",
-          "descripcion": "Repaso de las noticias que hicieron impacto en el día, comentarios para destacar los hechos más importantes."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "¿Y mañana qué?",
-          "genero": "Entretenimientos",
-          "descripcion": "Ciclo para entender las claves de los que pasó y prepararse para lo que vendrá, sin formalismos."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "23:30",
-          "duracion": 30,
-          "titulo": "TN Deportivo",
-          "genero": "Noticiero",
-          "descripcion": "Noticias y análisis de la actualidad deportiva conducida por un grupo de expertos periodistas."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:00",
-          "duracion": 30,
-          "titulo": "En el camino",
-          "genero": "Documental",
-          "descripcion": "Viajes, historias, leyendas y mitos. Las rutas de la Argentina desde Ushuaia hasta la Quiaca."
-        }
-      ]
+      "domingo": []
     },
     "a24": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
           "fin": "01:00",
@@ -1703,9 +970,9 @@
           "inicio": "01:00",
           "fin": "02:00",
           "duracion": 60,
-          "titulo": "Lo mejor de A24",
+          "titulo": "El valor de tus joyas",
           "genero": "Entretenimientos",
-          "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
+          "descripcion": "Programa que presenta casos típicos de compra y venta de joyas y alhajas."
         },
         {
           "inicio": "02:00",
@@ -1727,7 +994,7 @@
           "inicio": "05:00",
           "fin": "06:00",
           "duracion": 60,
-          "titulo": "Reporter 910",
+          "titulo": "Reporter",
           "genero": "Entretenimientos",
           "descripcion": "Inicia tus mañanas junto a Eduardo Battaglia, quien se encarga de llevarte la información más actual en materia económica, política, social y deportiva. Comienza el día con buen pie y al tanto del acontecer diario."
         },
@@ -1820,7 +1087,7 @@
           "descripcion": "Baby Etchecopar conduce un espacio de análisis y opinión sobre los acontecimientos más relevantes. El periodista se reúne con diversos colegas y expertos para ofrecer una mirada única de los hechos diarios en Argentina."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:00",
           "fin": "01:00",
@@ -1854,166 +1121,37 @@
           "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "LP Moda",
-          "genero": "Entretenimientos",
-          "descripcion": "Leo Paparella muestra, a través de cambios de look, cómo para cada tipo de rostro hay un corte de cabello adecuado y para cada tono de piel hay una coloración que marca el verdadero estilo y personalidad de la mujer o el hombre moderno. El famoso estilista intenta orientar a los televidentes a través de diferentes secciones informativas, lo cual hace de este un excelente magazine de moda y servicios."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Boca es Boca",
-          "genero": "Entretenimientos",
-          "descripcion": "Información y actualidad de todo lo que acontece en el mundo Boca. Notas, sorteos, la opinión de la gente y un poquito de humor."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "03:00",
-          "duracion": 60,
-          "titulo": "TeveCompras",
-          "genero": "Entretenimientos",
-          "descripcion": "En este programa informercial, se detalla el funcionamiento de cada uno de los productos que se encuentran a la venta de 'Teve Compras', los cuales pueden ser adquiridos telefónicamente."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "05:00",
-          "duracion": 120,
-          "titulo": "Lo mejor de A24",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "06:00",
-          "duracion": 60,
-          "titulo": "Mundo visual",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa de turismo, realizado íntegramente en exteriores, que recorre el mundo y que enriquece sus contenidos con los bastos conocimientos que la conductora posee sobre turismo, hotelería y paseos."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "Lo mejor de A24",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "13:00",
-          "duracion": 360,
-          "titulo": "Arriba domingo",
-          "genero": "Entretenimientos",
-          "descripcion": "Toda la información necesaria para arrancar el día, con un enfoque dinámico y preciso."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:00",
-          "duracion": 60,
-          "titulo": "Luis Novaresio entrevista",
-          "genero": "Entretenimientos",
-          "descripcion": "Luis Novaresio realiza importantes entrevistas a las personalidades más destacadas de la actualidad."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "Mundo visual",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa de turismo, realizado íntegramente en exteriores, que recorre el mundo y que enriquece sus contenidos con los bastos conocimientos que la conductora posee sobre turismo, hotelería y paseos."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "16:00",
-          "duracion": 60,
-          "titulo": "Lo mejor de A24",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "19:00",
-          "duracion": 180,
-          "titulo": "El diario de la tarde",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa que aborda la actualidad y las primicias a nivel nacional e internacional. A través del trabajo de periodistas, expertos y reporteros, el público podrá informarse al completo sobre la realidad."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "19:45",
-          "duracion": 45,
-          "titulo": "Lo mejor de A24",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
-        },
-        {
-          "inicio": "19:45",
-          "fin": "22:00",
-          "duracion": 135,
-          "titulo": "Equipo de periodistas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio matutino con toda la información acerca de los acontecimientos de la actualidad. Junto a un equipo de periodistas especializados, el público podrá conocer todos los detalles de las novedades exclusivas del día a día."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "Lo mejor de A24",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio en el cual podrás disfrutar y revivir muchos de los contenidos audiovisuales que se emitieron anteriormente pero necesitás volver a verlos. En este segmento se abordan importantes temas de interés general siempre con un toque divertido, objetivo, dinámico y entretenido."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
-          "duracion": 60,
-          "titulo": "Transición 2030: Hacia un país de energías limpias",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio de conversación con actores indispensables para llevar a nuestro país hacia una matriz de energías limpias."
-        }
-      ]
+      "domingo": []
     },
     "c5n": {
-      "lunes": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "Un día en la vida",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido íntimo y especial por la vida de individuos e instituciones que trabajan en silencio por el bienestar de la comunidad."
-        },
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:30",
-          "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Right now",
-          "genero": "Documental",
-          "descripcion": "Entrevistas a distintos artistas, su backstage, segmentos de moda, gastronomía, fitness y espectáculo."
+          "fin": "02:30",
+          "duracion": 120,
+          "titulo": "Minuto uno",
+          "genero": "Noticiero",
+          "descripcion": "Un programa con las noticias más importantes y el análisis a profundidad, además de entrevistas y reportajes de interés público."
         },
         {
-          "inicio": "01:00",
-          "fin": "03:00",
-          "duracion": 120,
-          "titulo": "Televisión Registrada",
-          "genero": "Entretenimientos",
-          "descripcion": "Resumen de lo ocurrido en la televisión argentina a través de informes con una gran dosis de humor y creatividad."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "05:00",
-          "duracion": 120,
+          "inicio": "02:30",
+          "fin": "03:30",
+          "duracion": 60,
           "titulo": "Duro de domar",
           "genero": "Entretenimientos",
           "descripcion": "Una de las novedades de este año es el regreso de \"Duro de domar\" luego de ocho años de ausencia. El clásico de las noches aportará una mirada ácida de la realidad."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "05:00",
+          "duracion": 90,
+          "titulo": "Argenzuela",
+          "genero": "Entretenimientos",
+          "descripcion": "Un análisis de los temas más relevantes del panorama actual, con el sello característico de Jorge Rial."
         },
         {
           "inicio": "05:00",
@@ -2065,167 +1203,102 @@
         },
         {
           "inicio": "20:00",
-          "fin": "21:15",
-          "duracion": 75,
+          "fin": "21:40",
+          "duracion": 100,
           "titulo": "Minuto uno",
           "genero": "Noticiero",
           "descripcion": "Un programa con las noticias más importantes y el análisis a profundidad, además de entrevistas y reportajes de interés público."
         },
         {
-          "inicio": "21:15",
-          "fin": "21:30",
-          "duracion": 15,
+          "inicio": "21:40",
+          "fin": "22:10",
+          "duracion": 30,
           "titulo": "Periodistas",
           "genero": "Entretenimientos",
           "descripcion": ""
         },
         {
-          "inicio": "21:30",
-          "fin": "23:00",
-          "duracion": 90,
+          "inicio": "22:10",
+          "fin": "00:00",
+          "duracion": 110,
           "titulo": "Duro de domar",
           "genero": "Entretenimientos",
           "descripcion": "Una de las novedades de este año es el regreso de \"Duro de domar\" luego de ocho años de ausencia. El clásico de las noches aportará una mirada ácida de la realidad."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:30",
-          "duracion": 90,
-          "titulo": "La ley de la selva",
-          "genero": "Entretenimientos",
-          "descripcion": "La actualidad económica y social de Argentina con un poco de humor hacia la crisis. Informes especiales, investigaciones y entrevistas."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
-          "inicio": "00:30",
-          "fin": "02:30",
+          "inicio": "00:00",
+          "fin": "02:00",
           "duracion": 120,
           "titulo": "Minuto uno",
           "genero": "Noticiero",
           "descripcion": "Un programa con las noticias más importantes y el análisis a profundidad, además de entrevistas y reportajes de interés público."
         },
         {
-          "inicio": "02:30",
-          "fin": "03:30",
+          "inicio": "02:00",
+          "fin": "03:00",
           "duracion": 60,
+          "titulo": "Argenzuela",
+          "genero": "Entretenimientos",
+          "descripcion": "Un análisis de los temas más relevantes del panorama actual, con el sello característico de Jorge Rial."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "05:00",
+          "duracion": 120,
           "titulo": "Duro de domar",
           "genero": "Entretenimientos",
           "descripcion": "Una de las novedades de este año es el regreso de \"Duro de domar\" luego de ocho años de ausencia. El clásico de las noches aportará una mirada ácida de la realidad."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "02:00",
-          "duracion": 120,
-          "titulo": "Televisión Registrada",
-          "genero": "Entretenimientos",
-          "descripcion": "Resumen de lo ocurrido en la televisión argentina a través de informes con una gran dosis de humor y creatividad."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "04:00",
-          "duracion": 120,
-          "titulo": "La última pregunta",
-          "genero": "Entretenimientos",
-          "descripcion": "Se buscan respuestas a preguntas incómodas o difíciles."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "05:00",
-          "duracion": 60,
-          "titulo": "El expediente",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa que explora los casos judiciales y policiales más importantes."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "07:00",
-          "duracion": 120,
-          "titulo": "Televisión Registrada",
-          "genero": "Entretenimientos",
-          "descripcion": "Resumen de lo ocurrido en la televisión argentina a través de informes con una gran dosis de humor y creatividad."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "09:00",
-          "duracion": 120,
-          "titulo": "Bien temprano",
-          "genero": "Noticiero",
-          "descripcion": "Las noticias más destacadas para iniciar el día bien informado."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "13:00",
-          "duracion": 240,
-          "titulo": "Argentina en vivo",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa de información que trae los hechos más importantes de la actualidad argentina."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "17:00",
-          "duracion": 240,
-          "titulo": "Festival en tu barrio",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "17:00",
-          "fin": "19:00",
-          "duracion": 120,
-          "titulo": "La voz de la calle",
-          "genero": "Noticiero",
-          "descripcion": "El pódcast del programa más alternativo y gamberro de la radio, con las noticias más curiosas y la mejor música."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "21:00",
-          "duracion": 120,
-          "titulo": "Festival en tu barrio",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:00",
-          "duracion": 60,
-          "titulo": "Sin lugar para los débiles",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa con nuevas opiniones llega al canal para traer la frescura del 2023."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "00:00",
-          "duracion": 120,
-          "titulo": "Duro de domar",
-          "genero": "Entretenimientos",
-          "descripcion": "Una de las novedades de este año es el regreso de \"Duro de domar\" luego de ocho años de ausencia. El clásico de las noches aportará una mirada ácida de la realidad."
-        }
-      ]
+      "domingo": []
     },
     "cronica": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
+          "fin": "00:15",
+          "duracion": 15,
+          "titulo": "El valor de tus joyas",
+          "genero": "Entretenimientos",
+          "descripcion": "Un programa de tasación de joyas."
+        },
+        {
+          "inicio": "00:15",
+          "fin": "00:45",
+          "duracion": 30,
           "titulo": "Iglesia de la ciudad",
           "genero": "Entretenimientos",
           "descripcion": "Desde Resistencia, provincia del Chaco, Argentina, se comparten mensajes y experiencias que enriquecerán la vida familiar."
         },
         {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "Teto TV",
+          "inicio": "00:45",
+          "fin": "01:00",
+          "duracion": 15,
+          "titulo": "Cielos abiertos",
           "genero": "Entretenimientos",
-          "descripcion": "Charlas íntimas con artistas consagrados, acompañadas por material de archivo que repasa sus trayectorias. Además, anécdotas, imágenes inéditas y una buena dosis de humor."
+          "descripcion": "La abundancia está disponible cuando se abren los cielos, y solo se abren con la oración de aquel que ha sido justificado por la sangre del cordero de Dios."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:15",
+          "duracion": 15,
+          "titulo": "El valor de tus joyas",
+          "genero": "Entretenimientos",
+          "descripcion": "Un programa de tasación de joyas."
+        },
+        {
+          "inicio": "01:15",
+          "fin": "01:30",
+          "duracion": 15,
+          "titulo": "Iglesia de la ciudad",
+          "genero": "Entretenimientos",
+          "descripcion": "Desde Resistencia, provincia del Chaco, Argentina, se comparten mensajes y experiencias que enriquecerán la vida familiar."
         },
         {
           "inicio": "01:30",
@@ -2255,9 +1328,9 @@
           "inicio": "04:00",
           "fin": "06:00",
           "duracion": 120,
-          "titulo": "Es muy temprano",
+          "titulo": "Crónica noticias: El resumen",
           "genero": "Noticiero",
-          "descripcion": "Un ciclo informativo con todas las novedades sobre la actualidad."
+          "descripcion": "Resumen de noticias con toda la información de actualidad de Argentina y el mundo."
         },
         {
           "inicio": "06:00",
@@ -2340,7 +1413,7 @@
           "descripcion": "Toda la información y las noticias sobre lo que pasó y va a pasar."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:00",
           "fin": "00:15",
@@ -2406,127 +1479,14 @@
           "descripcion": "Un programa de tasación de joyas."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "00:15",
-          "duracion": 15,
-          "titulo": "Programa pagado",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa que muestra diversos productos para la venta."
-        },
-        {
-          "inicio": "00:15",
-          "fin": "00:45",
-          "duracion": 30,
-          "titulo": "Iglesia de la ciudad",
-          "genero": "Entretenimientos",
-          "descripcion": "Desde Resistencia, provincia del Chaco, Argentina, se comparten mensajes y experiencias que enriquecerán la vida familiar."
-        },
-        {
-          "inicio": "00:45",
-          "fin": "01:00",
-          "duracion": 15,
-          "titulo": "Cielos abiertos",
-          "genero": "Entretenimientos",
-          "descripcion": "La abundancia está disponible cuando se abren los cielos, y solo se abren con la oración de aquel que ha sido justificado por la sangre del cordero de Dios."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "El valor de tus joyas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa de tasación de joyas."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:30",
-          "duracion": 60,
-          "titulo": "Iglesia de la ciudad",
-          "genero": "Entretenimientos",
-          "descripcion": "Desde Resistencia, provincia del Chaco, Argentina, se comparten mensajes y experiencias que enriquecerán la vida familiar."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:30",
-          "duracion": 60,
-          "titulo": "El valor de tus joyas",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa de tasación de joyas."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "06:00",
-          "duracion": 150,
-          "titulo": "Crónica noticias: El resumen",
-          "genero": "Noticiero",
-          "descripcion": "Resumen de noticias con toda la información de actualidad de Argentina y el mundo."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "09:00",
-          "duracion": 180,
-          "titulo": "Crónica a la mañana",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "09:00",
-          "fin": "12:00",
-          "duracion": 180,
-          "titulo": "Hoy es mejor",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "12:00",
-          "fin": "16:00",
-          "duracion": 240,
-          "titulo": "Crónica al mediodía",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio periodístico de actualidad."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "18:00",
-          "duracion": 120,
-          "titulo": "El run run del espectáculo",
-          "genero": "Entretenimientos",
-          "descripcion": "Toda la información del mundo del espectáculo sin filtros. Además, se cuenta con entrevistas exclusivas."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "20:00",
-          "duracion": 120,
-          "titulo": "Último momento",
-          "genero": "Noticiero",
-          "descripcion": "Se presentan las últimas noticias más relevantes del panorama nacional e internacional."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "22:00",
-          "duracion": 120,
-          "titulo": "Intensos con Tomás Dente",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "22:00",
-          "fin": "00:00",
-          "duracion": 120,
-          "titulo": "Punto cero",
-          "genero": "Entretenimientos",
-          "descripcion": "Los debates que nadie se anima a tratar y exponen los casos que sacuden a la Argentina."
-        }
-      ]
+      "domingo": []
     },
     "canal26": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:45",
           "fin": "01:00",
@@ -2648,127 +1608,38 @@
           "descripcion": "Síntesis informativa de la jornada con las noticias más relevantes del día, contexto, análisis y repaso de los principales títulos nacionales e internacionales."
         }
       ],
-      "martes": [],
       "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "01:00",
-          "fin": "02:00",
-          "duracion": 60,
-          "titulo": "El turismo y la hospitalidad",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio que te lleva en esta fantástica aventura de viajar para que, a través de las imágenes, disfrutes de las bellezas turísticas de la región y el mundo, en un recorrido por los lugares más pintorescos del país y el planeta."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "06:00",
-          "duracion": 240,
-          "titulo": "Resumen 26",
-          "genero": "Entretenimientos",
-          "descripcion": "El resumen de la información más importante de la jornada."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "08:00",
-          "duracion": 120,
-          "titulo": "El pulso",
-          "genero": "Noticiero",
-          "descripcion": "Noticiero de primera mañana con foco en la actualidad política, económica y social, análisis de agenda y entrevistas clave para comenzar el día bien informado."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "10:00",
-          "duracion": 120,
-          "titulo": "8 AM",
-          "genero": "Noticiero",
-          "descripcion": "Emisión de la primera mañana con el análisis de las noticias más destacadas de las últimas horas para estar al día con la información con la conducción de Claudio Rigoli y gran equipo."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "12:00",
-          "duracion": 120,
-          "titulo": "26 News",
-          "genero": "Noticiero",
-          "descripcion": "Manténgase informado sobre todo el acontecer local e internacional."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "14:00",
-          "duracion": 120,
-          "titulo": "Vivo al mediodía",
-          "genero": "Noticiero",
-          "descripcion": "Un informativo con las noticias más relevantes de la actualidad."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "16:00",
-          "duracion": 120,
-          "titulo": "La tarde",
-          "genero": "Entretenimientos",
-          "descripcion": "Repasamos los temas más comentados del día en Argentina y el mundo junto a un equipo de periodistas expertos."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "18:00",
-          "duracion": 120,
-          "titulo": "26 directo",
-          "genero": "Noticiero",
-          "descripcion": "Magazine vespertino con un estilo informativo, ameno y entretenido que te brindará la oportunidad de conocer lo más relevante del mundo actual. Además, presenta los más variados debates de reconocidas figuras para que estés enterado del acontecer político, económico, social, tecnológico y cultural tanto dentro como fuera del país."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "20:00",
-          "duracion": 120,
-          "titulo": "26 PM",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio con toda la información y los acontecimientos más relevantes de la jornada."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "22:00",
-          "duracion": 120,
-          "titulo": "La noche",
-          "genero": "Noticiero",
-          "descripcion": "Un programa que repasa los acontecimientos diarios más destacados de la agenda de noticias. A través del trabajo de expertos, periodistas y reporteros, el público podrá informarse al completo sobre la realidad en el país y en el mundo."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "22:30",
-          "duracion": 30,
-          "titulo": "26 global",
-          "genero": "Entretenimientos",
-          "descripcion": "Una propuesta internacional de la señal con informes, análisis y segmentos de investigación."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "22:45",
-          "duracion": 15,
-          "titulo": "France 24 Noticias",
-          "genero": "Noticiero",
-          "descripcion": "Un programa que aborda lo más destacado de la agenda de noticias nacional e internacional. Junto a reporteros, expertos y periodistas, el público podrá informarse sobre deportes, cultura, economía, tecnología y más."
-        },
-        {
-          "inicio": "22:45",
-          "fin": "00:45",
-          "duracion": 120,
-          "titulo": "26 resumen",
-          "genero": "Noticiero",
-          "descripcion": "Síntesis informativa de la jornada con las noticias más relevantes del día, contexto, análisis y repaso de los principales títulos nacionales e internacionales."
-        }
-      ]
+      "domingo": []
     },
     "ln_mas": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
-          "fin": "06:00",
-          "duracion": 360,
-          "titulo": "La robineta",
+          "fin": "03:00",
+          "duracion": 180,
+          "titulo": "Mañana mías",
           "genero": "Entretenimientos",
-          "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor."
+          "descripcion": "Un programa dinámico que acompaña tus mañanas con entretenimiento y rigor periodístico."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "05:00",
+          "duracion": 120,
+          "titulo": "Odisea Argentina",
+          "genero": "Entretenimientos",
+          "descripcion": "La aventura de vivir en una país en constante cambio. Un programa con la información más detallada para entender en profundidad todo lo que pasa en política y economía."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "06:00",
+          "duracion": 60,
+          "titulo": "Una batalla tras otra",
+          "genero": "Entretenimientos",
+          "descripcion": "El debate necesario para combatir la desinformación y acercarse a la verdad."
         },
         {
           "inicio": "06:00",
@@ -2828,238 +1699,109 @@
         },
         {
           "inicio": "20:00",
-          "fin": "21:00",
-          "duracion": 60,
+          "fin": "21:30",
+          "duracion": 90,
           "titulo": "Majul a las 20",
           "genero": "Entretenimientos",
           "descripcion": "Investigaciones, información exclusiva y las editoriales que marcan agenda."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:00",
-          "duracion": 60,
-          "titulo": "Una batalla tras otra",
-          "genero": "Entretenimientos",
-          "descripcion": "El debate necesario para combatir la desinformación y acercarse a la verdad."
         }
       ],
-      "martes": [],
       "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "Especiales - Eventos LN",
-          "genero": "Entretenimientos",
-          "descripcion": "La Nación te conecta con las tendencias del sector productivo. Conoce las voces y estrategias de los líderes de la Argentina."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "04:00",
-          "duracion": 180,
-          "titulo": "La robineta",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "06:00",
-          "duracion": 120,
-          "titulo": "+Info Sábado",
-          "genero": "Noticiero",
-          "descripcion": "Las noticias y el análisis justo para entender la realidad."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "Hambre de futuro",
-          "genero": "Infantil",
-          "descripcion": "La periodista Micaela Urdinez recorre el país para conocer las realidades y los sueños de los niños que viven en las comunidades más vulnerables."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "09:00",
-          "duracion": 120,
-          "titulo": "+ Mañana",
-          "genero": "Entretenimientos",
-          "descripcion": "La mejor compañía para arrancar el fin de semana bien informado."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "13:00",
-          "duracion": 240,
-          "titulo": "+Info finde",
-          "genero": "Noticiero",
-          "descripcion": "Noticias, móviles, actualidad y color para vivir el finde bien informado."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "16:00",
-          "duracion": 180,
-          "titulo": "La robineta",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido en vivo por los lugares mas sorprendentes con el estilo único de su conductor."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "18:00",
-          "duracion": 120,
-          "titulo": "+noticias",
-          "genero": "Noticiero",
-          "descripcion": "Los temas del día, el análisis y la compañía durante tus tardes."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "20:30",
-          "duracion": 150,
-          "titulo": "Especial domingo",
-          "genero": "Noticiero",
-          "descripcion": "Noticias y más de la mano de Agustina Girón y Hugo Macchiavelli."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "22:00",
-          "duracion": 90,
-          "titulo": "La cornisa",
-          "genero": "Entretenimientos",
-          "descripcion": "Luis Majul continúa caminando, para mostrarte todo lo que está pasando con la realidad, con el estilo inconfundible de siempre, notas, informes y toda la información de primera mano."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:30",
-          "duracion": 90,
-          "titulo": "Comunidad de negocios",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio donde confluyen los protagonistas de la economía cotidiana y los negocios, en el país y en el mundo."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:00",
-          "duracion": 30,
-          "titulo": "Especiales LN+",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada domingo, La Nacion te trae los mejores informes, entrevistas e investigaciones."
-        }
-      ]
+      "domingo": []
     },
     "ciudad_mag": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
           "fin": "00:30",
-          "duracion": 30,
-          "titulo": "El Mundo de la Moda",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "00:30",
-          "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Hair recovery",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevistas a especialistas, doctores y pacientes vinculadas a los tratamientos capilares."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
           "duracion": 30,
           "titulo": "Medical Hair",
           "genero": "Entretenimientos",
           "descripcion": "Programa que aborda la alopecia y sus posibles soluciones. Con la conducción del doctor Héctor Spagnuolo."
         },
         {
-          "inicio": "01:30",
-          "fin": "02:00",
+          "inicio": "00:30",
+          "fin": "01:00",
+          "duracion": 30,
+          "titulo": "Coincidir",
+          "genero": "Entretenimientos",
+          "descripcion": "Un ameno espacio dedicado a memorables y emotivas entrevistas, acompañadas de la mejor música en vivo."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
           "duracion": 30,
           "titulo": "Construyendo Sueños TV",
           "genero": "Entretenimientos",
           "descripcion": "Toda la información sobre las Viviendas Tecnohouse para cumplir el sueño de tener la casa propia."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Dar la Nota",
+          "genero": "Documental",
+          "descripcion": "Diferentes historias de chicos que a través del contacto y el disfrute de la música, aprenden colectivamente, fortalecen su autoestima, prosperan y piensan con un proyecto de vida alternativo."
         },
         {
           "inicio": "02:00",
           "fin": "02:30",
           "duracion": 30,
-          "titulo": "Dar la Nota",
-          "genero": "Documental",
-          "descripcion": "Diferentes historias de chicos que a través del contacto y el disfrute de la música, aprenden colectivamente, fortalecen su autoestima, prosperan y piensan con un proyecto de vida alternativo."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:00",
-          "duracion": 30,
           "titulo": "Doctoras",
           "genero": "Entretenimientos",
           "descripcion": "Cinco doctoras de diversas especialidades se reúnen para ayudar a la audiencia a lograr un cambio positivo. Cirugía plástica, medicina biológica, odontología y medicina estética son algunas de las disciplinas involucradas."
         },
         {
-          "inicio": "03:00",
+          "inicio": "02:30",
           "fin": "03:30",
-          "duracion": 30,
-          "titulo": "El Mundo de la Moda",
-          "genero": "Entretenimientos",
-          "descripcion": ""
+          "duracion": 60,
+          "titulo": "Mshow",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias del espectáculo nacional e internacional."
         },
         {
           "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "Hair recovery",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevistas a especialistas, doctores y pacientes vinculadas a los tratamientos capilares."
-        },
-        {
-          "inicio": "04:00",
           "fin": "04:30",
-          "duracion": 30,
-          "titulo": "Interés mutuo",
-          "genero": "Noticiero",
-          "descripcion": "Un programa informativo moderno, dinámico y flexible. Con novedades necesarias para el día a día."
+          "duracion": 60,
+          "titulo": "María, la del barrio",
+          "genero": "Entretenimientos",
+          "descripcion": "Una muchacha humilde, hermosa y carismática que creció en la pobreza se dedica a ser recolectora en los basureros de la ciudad, pero el destino la llevará como sirvienta en la casa de la familia De la Vega en donde conoce al hombre de sus sueños."
         },
         {
           "inicio": "04:30",
           "fin": "05:00",
           "duracion": 30,
-          "titulo": "Cirujanos",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevistas sobre estética."
+          "titulo": "Cucinare",
+          "genero": "Documental",
+          "descripcion": "Un programa compuesto de videos breves que explican el paso a paso para realizar las mejores y más sencillas recetas de cocina."
         },
         {
           "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "Doctoras",
-          "genero": "Entretenimientos",
-          "descripcion": "Cinco doctoras de diversas especialidades se reúnen para ayudar a la audiencia a lograr un cambio positivo. Cirugía plástica, medicina biológica, odontología y medicina estética son algunas de las disciplinas involucradas."
-        },
-        {
-          "inicio": "05:30",
           "fin": "06:00",
-          "duracion": 30,
-          "titulo": "Construyendo Sueños TV",
+          "duracion": 60,
+          "titulo": "La reina del flow",
           "genero": "Entretenimientos",
-          "descripcion": "Toda la información sobre las Viviendas Tecnohouse para cumplir el sueño de tener la casa propia."
+          "descripcion": "Yeimy Montoya paga una injusta condena en Nueva York tras haber sido engañada por el hombre que amaba. Por lo tanto, hace un pacto con las autoridades judiciales para capturar al hombre que asesinó a su familia."
         },
         {
           "inicio": "06:00",
           "fin": "06:30",
           "duracion": 30,
-          "titulo": "El Mundo de la Moda",
+          "titulo": "Vida Purita",
           "genero": "Entretenimientos",
-          "descripcion": ""
+          "descripcion": "La reconocida nutricionista Andrea Purita propone un espacio ameno para recorrer y descubrir los misterios de los alimentos, sus propiedades y su consumo mediante recetas ricas y saludables, además de remedios naturales de la sabiduría ancestral."
         },
         {
           "inicio": "06:30",
           "fin": "07:00",
           "duracion": 30,
-          "titulo": "Dar la Nota",
-          "genero": "Documental",
-          "descripcion": "Diferentes historias de chicos que a través del contacto y el disfrute de la música, aprenden colectivamente, fortalecen su autoestima, prosperan y piensan con un proyecto de vida alternativo."
+          "titulo": "Cirujanos",
+          "genero": "Entretenimientos",
+          "descripcion": "Entrevistas sobre estética."
         },
         {
           "inicio": "07:00",
@@ -3081,9 +1823,9 @@
           "inicio": "08:00",
           "fin": "08:30",
           "duracion": 30,
-          "titulo": "Cirujanos",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevistas sobre estética."
+          "titulo": "Dar la Nota",
+          "genero": "Documental",
+          "descripcion": "Diferentes historias de chicos que a través del contacto y el disfrute de la música, aprenden colectivamente, fortalecen su autoestima, prosperan y piensan con un proyecto de vida alternativo."
         },
         {
           "inicio": "08:30",
@@ -3183,30 +1925,30 @@
         },
         {
           "inicio": "21:00",
-          "fin": "22:50",
-          "duracion": 110,
-          "titulo": "Olas del corazón",
+          "fin": "22:45",
+          "duracion": 105,
+          "titulo": "Revancha",
           "genero": "Entretenimientos",
-          "descripcion": "La surfista adolescente Bethany Hamilton regresa a las competencias después de perder un brazo por el ataque de un tiburón."
+          "descripcion": ""
         },
         {
-          "inicio": "22:50",
-          "fin": "23:48",
+          "inicio": "22:45",
+          "fin": "23:43",
           "duracion": 58,
           "titulo": "Tierra de pasiones",
           "genero": "Entretenimientos",
           "descripcion": "La tormentosa vida de Valeria San Román está llena de secretos y desengaños, solo su carácter indomable le da la fuerza para enfrentarse a sus enemigos y enamorarse de Francisco Contreras, un atractivo viudo."
         },
         {
-          "inicio": "23:48",
+          "inicio": "23:43",
           "fin": "00:00",
-          "duracion": 15,
+          "duracion": 17,
           "titulo": "Resto del mundo",
           "genero": "Entretenimientos",
           "descripcion": "Programa que tiene como propuesta recorrer el mundo de manera divertida con visitas a destinos turísticos muy exóticos y deslumbrantes."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:00",
           "fin": "00:30",
@@ -3219,33 +1961,33 @@
           "inicio": "00:30",
           "fin": "01:00",
           "duracion": 30,
+          "titulo": "Hair recovery",
+          "genero": "Entretenimientos",
+          "descripcion": "Entrevistas a especialistas, doctores y pacientes vinculadas a los tratamientos capilares."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
           "titulo": "Coincidir",
           "genero": "Entretenimientos",
           "descripcion": "Un ameno espacio dedicado a memorables y emotivas entrevistas, acompañadas de la mejor música en vivo."
         },
         {
-          "inicio": "01:00",
-          "fin": "01:30",
+          "inicio": "01:30",
+          "fin": "02:00",
           "duracion": 30,
           "titulo": "Construyendo Sueños TV",
           "genero": "Entretenimientos",
           "descripcion": "Toda la información sobre las Viviendas Tecnohouse para cumplir el sueño de tener la casa propia."
         },
         {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Dar la Nota",
-          "genero": "Documental",
-          "descripcion": "Diferentes historias de chicos que a través del contacto y el disfrute de la música, aprenden colectivamente, fortalecen su autoestima, prosperan y piensan con un proyecto de vida alternativo."
-        },
-        {
           "inicio": "02:00",
           "fin": "02:30",
           "duracion": 30,
-          "titulo": "Doctoras",
-          "genero": "Entretenimientos",
-          "descripcion": "Cinco doctoras de diversas especialidades se reúnen para ayudar a la audiencia a lograr un cambio positivo. Cirugía plástica, medicina biológica, odontología y medicina estética son algunas de las disciplinas involucradas."
+          "titulo": "Interés mutuo",
+          "genero": "Noticiero",
+          "descripcion": "Un programa informativo moderno, dinámico y flexible. Con novedades necesarias para el día a día."
         },
         {
           "inicio": "02:30",
@@ -3256,222 +1998,21 @@
           "descripcion": "Todas las noticias del espectáculo nacional e internacional."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "Medical Hair",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa que aborda la alopecia y sus posibles soluciones. Con la conducción del doctor Héctor Spagnuolo."
-        },
-        {
-          "inicio": "00:30",
-          "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Dar la Nota",
-          "genero": "Documental",
-          "descripcion": "Diferentes historias de chicos que a través del contacto y el disfrute de la música, aprenden colectivamente, fortalecen su autoestima, prosperan y piensan con un proyecto de vida alternativo."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "El Mundo de la Moda",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Cirujanos",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevistas sobre estética."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:30",
-          "duracion": 30,
-          "titulo": "Construyendo Sueños TV",
-          "genero": "Entretenimientos",
-          "descripcion": "Toda la información sobre las Viviendas Tecnohouse para cumplir el sueño de tener la casa propia."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:00",
-          "duracion": 30,
-          "titulo": "Medical Hair",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa que aborda la alopecia y sus posibles soluciones. Con la conducción del doctor Héctor Spagnuolo."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "03:30",
-          "duracion": 30,
-          "titulo": "A Dar la Nota",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "Interés mutuo",
-          "genero": "Noticiero",
-          "descripcion": "Un programa informativo moderno, dinámico y flexible. Con novedades necesarias para el día a día."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "04:30",
-          "duracion": 30,
-          "titulo": "Hair recovery",
-          "genero": "Entretenimientos",
-          "descripcion": "Entrevistas a especialistas, doctores y pacientes vinculadas a los tratamientos capilares."
-        },
-        {
-          "inicio": "04:30",
-          "fin": "05:00",
-          "duracion": 30,
-          "titulo": "Vida Purita",
-          "genero": "Entretenimientos",
-          "descripcion": "La reconocida nutricionista Andrea Purita propone un espacio ameno para recorrer y descubrir los misterios de los alimentos, sus propiedades y su consumo mediante recetas ricas y saludables, además de remedios naturales de la sabiduría ancestral."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "El Mundo de la Moda",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "Doctoras",
-          "genero": "Entretenimientos",
-          "descripcion": "Cinco doctoras de diversas especialidades se reúnen para ayudar a la audiencia a lograr un cambio positivo. Cirugía plástica, medicina biológica, odontología y medicina estética son algunas de las disciplinas involucradas."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:30",
-          "duracion": 30,
-          "titulo": "Interés mutuo",
-          "genero": "Noticiero",
-          "descripcion": "Un programa informativo moderno, dinámico y flexible. Con novedades necesarias para el día a día."
-        },
-        {
-          "inicio": "06:30",
-          "fin": "07:00",
-          "duracion": 30,
-          "titulo": "Coincidir",
-          "genero": "Entretenimientos",
-          "descripcion": "Un ameno espacio dedicado a memorables y emotivas entrevistas, acompañadas de la mejor música en vivo."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "09:08",
-          "duracion": 128,
-          "titulo": "Caballos salvajes",
-          "genero": "Entretenimientos",
-          "descripcion": "Un hombre de setenta años conoce a un joven que cree estar convencido del camino que lleva en la vida y, aunque no tienen nada en común, se vuelven inseparables."
-        },
-        {
-          "inicio": "09:08",
-          "fin": "10:04",
-          "duracion": 56,
-          "titulo": "El Chavo del ocho",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de un niño, sin familia ni hogar, que se ha refugiado en una vecindad, donde ha encontrado por lo menos un poco de compasión y que solo es conocido como El Chavo."
-        },
-        {
-          "inicio": "10:04",
-          "fin": "10:59",
-          "duracion": 55,
-          "titulo": "El Chavo del ocho",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de un niño, sin familia ni hogar, que se ha refugiado en una vecindad, donde ha encontrado por lo menos un poco de compasión y que solo es conocido como El Chavo."
-        },
-        {
-          "inicio": "10:59",
-          "fin": "11:56",
-          "duracion": 57,
-          "titulo": "El Chavo del ocho",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de un niño, sin familia ni hogar, que se ha refugiado en una vecindad, donde ha encontrado por lo menos un poco de compasión y que solo es conocido como El Chavo."
-        },
-        {
-          "inicio": "11:56",
-          "fin": "12:52",
-          "duracion": 56,
-          "titulo": "El Chavo del ocho",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de un niño, sin familia ni hogar, que se ha refugiado en una vecindad, donde ha encontrado por lo menos un poco de compasión y que solo es conocido como El Chavo."
-        },
-        {
-          "inicio": "12:52",
-          "fin": "14:45",
-          "duracion": 113,
-          "titulo": "La decisión más difícil",
-          "genero": "Entretenimientos",
-          "descripcion": "Una niña que fue concebida como donadora de médula ósea para su hermana enferma denuncia a sus padres para emanciparse y evitar que los tejidos de su cuerpo sigan siendo usados."
-        },
-        {
-          "inicio": "14:45",
-          "fin": "16:25",
-          "duracion": 100,
-          "titulo": "Analízate",
-          "genero": "Entretenimientos",
-          "descripcion": "Un gánster se encarga de la custodia de su ex psiquiatra y se vuelve consultor en un programa de televisión sobre la mafia."
-        },
-        {
-          "inicio": "16:25",
-          "fin": "18:06",
-          "duracion": 101,
-          "titulo": "Dr. Cable",
-          "genero": "Entretenimientos",
-          "descripcion": "Un arquitecto paga un alto precio cuando hace amistad con el empleado de una compañía de televisión por cable."
-        },
-        {
-          "inicio": "18:06",
-          "fin": "19:51",
-          "duracion": 105,
-          "titulo": "50/50",
-          "genero": "Entretenimientos",
-          "descripcion": "Adam es un joven de 27 años que es diagnosticado de cáncer. Su mejor amigo, su madre y una joven terapeuta de un centro de rehabilitación le ayudarán a descubrir cuáles son las cosas importantes de la vida."
-        },
-        {
-          "inicio": "19:51",
-          "fin": "21:59",
-          "duracion": 128,
-          "titulo": "Caballos salvajes",
-          "genero": "Entretenimientos",
-          "descripcion": "Un hombre de setenta años conoce a un joven que cree estar convencido del camino que lleva en la vida y, aunque no tienen nada en común, se vuelven inseparables."
-        },
-        {
-          "inicio": "21:59",
-          "fin": "00:00",
-          "duracion": 121,
-          "titulo": "Gran Torino",
-          "genero": "Entretenimientos",
-          "descripcion": "Walt Kowalski es un veterano de guerra duro e inflexible apasionado por su auto, un Gran Torino del 72. La llegada de unos inmigrantes asiáticos al barrio ablanda su carácter, pero unos pandilleros generan problemas y Walt se ve envuelto en ellos."
-        }
-      ]
+      "domingo": []
     },
     "net_tv": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
           "fin": "01:00",
           "duracion": 60,
-          "titulo": "Argentinos por Argentina",
+          "titulo": "Biri Biri",
           "genero": "Entretenimientos",
-          "descripcion": ""
+          "descripcion": "Un espacio en el que se habla de todo. Tendencias, famosos, entretenimiento digital y todos los chismes que no te quieres perder."
         },
         {
           "inicio": "01:00",
@@ -3485,17 +2026,17 @@
           "inicio": "02:00",
           "fin": "05:00",
           "duracion": 180,
-          "titulo": "El señor de los cielos",
+          "titulo": "El valor de tus joyas",
           "genero": "Entretenimientos",
-          "descripcion": "La vida de un hombre humilde que quiso convertirse en el más rico y poderoso del mundo del narcotráfico en México. Para lograrlo fue capaz de cualquier cosa, y para mantenerlo, hasta de cambiarse el rostro."
+          "descripcion": "Un programa de tasación de joyas."
         },
         {
           "inicio": "05:00",
           "fin": "06:00",
           "duracion": 60,
-          "titulo": "Todos podemos viajar",
+          "titulo": "El señor de los cielos",
           "genero": "Entretenimientos",
-          "descripcion": "Una propuesta original que muestra los principales destinos y eventos turísticos del mundo."
+          "descripcion": "La vida de un hombre humilde que quiso convertirse en el más rico y poderoso del mundo del narcotráfico en México. Para lograrlo fue capaz de cualquier cosa, y para mantenerlo, hasta de cambiarse el rostro."
         },
         {
           "inicio": "06:00",
@@ -3594,7 +2135,7 @@
           "descripcion": "La vida de un hombre humilde que quiso convertirse en el más rico y poderoso del mundo del narcotráfico en México. Para lograrlo fue capaz de cualquier cosa, y para mantenerlo, hasta de cambiarse el rostro."
         }
       ],
-      "martes": [
+      "miercoles": [
         {
           "inicio": "00:00",
           "fin": "01:00",
@@ -3620,717 +2161,213 @@
           "descripcion": "Un programa de tasación de joyas."
         }
       ],
-      "miercoles": [],
       "jueves": [],
       "viernes": [],
       "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "Belleza fashion",
-          "genero": "Entretenimientos",
-          "descripcion": "Las últimas novedades en tendencias, peinados, desfiles y vida nocturna."
-        },
-        {
-          "inicio": "00:30",
-          "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Caras realeza",
-          "genero": "Entretenimientos",
-          "descripcion": "Información sobre los famosos de Argentina y el mundo."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "02:00",
-          "duracion": 60,
-          "titulo": "TV Compras",
-          "genero": "Entretenimientos",
-          "descripcion": "Diversos productos para la venta."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:30",
-          "duracion": 30,
-          "titulo": "Desafío 10 años menos",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "02:30",
-          "fin": "06:00",
-          "duracion": 210,
-          "titulo": "El señor de los cielos",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de un hombre humilde que quiso convertirse en el más rico y poderoso del mundo del narcotráfico en México. Para lograrlo fue capaz de cualquier cosa, y para mantenerlo, hasta de cambiarse el rostro."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "El señor de los cielos",
-          "genero": "Entretenimientos",
-          "descripcion": "La vida de un hombre humilde que quiso convertirse en el más rico y poderoso del mundo del narcotráfico en México. Para lograrlo fue capaz de cualquier cosa, y para mantenerlo, hasta de cambiarse el rostro."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "07:30",
-          "duracion": 30,
-          "titulo": "Programa pagado",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa que muestra diversos productos para la venta."
-        },
-        {
-          "inicio": "07:30",
-          "fin": "08:00",
-          "duracion": 30,
-          "titulo": "TV Compras",
-          "genero": "Entretenimientos",
-          "descripcion": "Diversos productos para la venta."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "08:30",
-          "duracion": 30,
-          "titulo": "Caras y negocios",
-          "genero": "Documental",
-          "descripcion": "Historias de éxito, innovación y estrategia. Las mejores entrevistas con los protagonistas del mundo empresarial."
-        },
-        {
-          "inicio": "08:30",
-          "fin": "10:00",
-          "duracion": 90,
-          "titulo": "Programa pagado",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa que muestra diversos productos para la venta."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "Jubílate en vivo",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "10:30",
-          "fin": "11:00",
-          "duracion": 30,
-          "titulo": "Scouting para un cambio",
-          "genero": "Entretenimientos",
-          "descripcion": "Se realizan castings a través de diferentes influencers para elegir a una afortunada que pasará por un proceso de cambio de imagen."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "12:00",
-          "duracion": 60,
-          "titulo": "Intelexis TV",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa enfocado en temas de salud y bienestar."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "Fiestas argentinas",
-          "genero": "Documental",
-          "descripcion": "Un programa que recorre el país visitando diferentes lugares en un recorrido por la historia, el turismo, la producción, la gente y las fiestas populares."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:00",
-          "duracion": 60,
-          "titulo": "Todos podemos viajar",
-          "genero": "Entretenimientos",
-          "descripcion": "Una propuesta original que muestra los principales destinos y eventos turísticos del mundo."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "Pares de comedia",
-          "genero": "Cine",
-          "descripcion": "Entrevista a diferentes exponentes argentinos del humor."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "16:30",
-          "duracion": 90,
-          "titulo": "Película",
-          "genero": "Cine",
-          "descripcion": "Arte cinematográfico mundial."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "18:00",
-          "duracion": 90,
-          "titulo": "Película",
-          "genero": "Cine",
-          "descripcion": "Arte cinematográfico mundial."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "19:30",
-          "duracion": 90,
-          "titulo": "Película",
-          "genero": "Cine",
-          "descripcion": "Arte cinematográfico mundial."
-        },
-        {
-          "inicio": "19:30",
-          "fin": "21:00",
-          "duracion": 90,
-          "titulo": "Película",
-          "genero": "Cine",
-          "descripcion": "Arte cinematográfico mundial."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:00",
-          "duracion": 60,
-          "titulo": "Orden En la Sala",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "Biri Biri",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio en el que se habla de todo. Tendencias, famosos, entretenimiento digital y todos los chismes que no te quieres perder."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
-          "duracion": 60,
-          "titulo": "Periodismo puro",
-          "genero": "Entretenimientos",
-          "descripcion": "Ciclo de entrevistas con figuras políticas argentinas de la actualidad."
-        }
-      ]
+      "domingo": []
     },
     "encuentro": {
-      "lunes": [
+      "lunes": [],
+      "martes": [
         {
           "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "Diálogos en el tiempo",
-          "genero": "Entretenimientos",
-          "descripcion": "En las paredes de cuevas y aleros de diversos lugares de la Argentina permanecen las huellas de quienes vivieron hace miles de años. Grabados y pinturas, negativos de manos, figuras animales, formas humanas, diseños abstractos."
-        },
-        {
-          "inicio": "00:30",
           "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Historias de adopción. Familias para armar",
-          "genero": "Documental",
-          "descripcion": "¿Qué es la adopción? ¿Cómo se construyen los vínculos entre quienes armarán una familia? Relatos de vida, la palabra de los especialistas y la invitación a reflexionar sobre diferentes maneras de pensar la familia hoy."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "El origen de las especies",
-          "genero": "Documental",
-          "descripcion": "Es una serie documental que investiga el origen, el auténtico espíritu, la identidad y tradición del folklore. Por entrevistas a músicos, investigadores y docentes se conocen los instrumentos y se vivencian las principales festividades."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Arquitectos. Maestros del espacio",
-          "genero": "Entretenimientos",
-          "descripcion": "Un catálogo audiovisual sobre la obra de grandes arquitectos argentinos. Rafael Spregelburd presenta propuestas arquitectónicas que forman parte de la vida cotidiana de muchos argentinos."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:30",
-          "duracion": 30,
-          "titulo": "Espíritu Newbery",
-          "genero": "Deportivo",
-          "descripcion": "Si Jorge Newbery no hubiese nacido, no existiría el boxeo y la ciudad habría quedado a oscuras. Gracias a su intervención, muchas actividades llegaron a ser populares y cotidianas."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:00",
-          "duracion": 30,
-          "titulo": "Retumbando la palabra",
-          "genero": "Documental",
-          "descripcion": "Serie documental que propone analizar el freestyle rap, la nueva tradición de la juventud, para demostrar su relevancia coyuntural, histórica y política como movimiento juvenil."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "03:30",
-          "duracion": 30,
-          "titulo": "Cero drama",
-          "genero": "Cine",
-          "descripcion": "Tn grupo de actores con discapacidad se preparó para poner en escena cuatro obras inspiradas en el circo criollo. Cada uno de ellos fue parte de una experiencia enriquecedora en la que afrontaron juntos los desafíos de la actuación."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "Quizás porque",
-          "genero": "Documental",
-          "descripcion": "Historias del rock argentino contadas por sus protagonistas. El ciclo va más allá de los éxitos musicales y recuerda largas noches de insomnio, discusiones de bar y el espíritu de aquellos artistas y bandas."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "05:00",
-          "duracion": 60,
-          "titulo": "Encuentro en el estudio",
-          "genero": "Documental",
-          "descripcion": "Lalo Mir recibe en los estudios Ion a muchas de las figuras representativas de la escena musical argentina. El ciclo ofrece la historia esencial de los artistas, refleja las identidades de época y desgrana acordes y melodías."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "Diálogos en el tiempo",
-          "genero": "Entretenimientos",
-          "descripcion": "En las paredes de cuevas y aleros de diversos lugares de la Argentina permanecen las huellas de quienes vivieron hace miles de años. Grabados y pinturas, negativos de manos, figuras animales, formas humanas, diseños abstractos."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "Historias de adopción. Familias para armar",
-          "genero": "Documental",
-          "descripcion": "¿Qué es la adopción? ¿Cómo se construyen los vínculos entre quienes armarán una familia? Relatos de vida, la palabra de los especialistas y la invitación a reflexionar sobre diferentes maneras de pensar la familia hoy."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:30",
-          "duracion": 30,
-          "titulo": "La isla sumergida",
-          "genero": "Entretenimientos",
-          "descripcion": "En el extremo sur del continente americano, existe una isla sumergida que, aún hoy, guarda misterios. Su origen y su evolución esconden una valiosa información sobre las riquezas del Mar Argentino."
-        },
-        {
-          "inicio": "06:30",
-          "fin": "07:00",
-          "duracion": 30,
-          "titulo": "Güemes",
-          "genero": "Entretenimientos",
-          "descripcion": "Un retrato humano, histórico, político y militar de la figura más trascendente de la provincia de Salta y del noroeste argentino: Martín Miguel de Güemes."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "07:30",
-          "duracion": 30,
-          "titulo": "Equilibrios, parques nacionales",
-          "genero": "Entretenimientos",
-          "descripcion": "Leonardo Proverbio, reconocido escalador argentino, recorre los parques nacionales más importante del país para conocer la maravilla de estos ambientes en los que conviven múltiples actores."
-        },
-        {
-          "inicio": "07:30",
-          "fin": "08:30",
-          "duracion": 60,
-          "titulo": "La anteúltima pregunta",
-          "genero": "Entretenimientos",
-          "descripcion": "A partir de los grandes interrogantes que acompañan desde siempre a la humanidad, se despliega este acercamiento a la astrofísica y a la astronomía actual, un programa de contenido científico en el que siempre se aprende algo nuevo."
-        },
-        {
-          "inicio": "08:30",
-          "fin": "09:00",
-          "duracion": 30,
-          "titulo": "Nacidos por escrito",
-          "genero": "Serie / Ficción",
-          "descripcion": "Este ciclo conducido por Silvia Hopenhayn busca relevar personajes de distintos cuentos y novelas que, a través de la vida imaginada por los escritores, reflejan verdades de este mundo y de nuestra identidad."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:30",
-          "duracion": 30,
-          "titulo": "La isla sumergida",
-          "genero": "Entretenimientos",
-          "descripcion": "En el extremo sur del continente americano, existe una isla sumergida que, aún hoy, guarda misterios. Su origen y su evolución esconden una valiosa información sobre las riquezas del Mar Argentino."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "Güemes",
-          "genero": "Entretenimientos",
-          "descripcion": "Un retrato humano, histórico, político y militar de la figura más trascendente de la provincia de Salta y del noroeste argentino: Martín Miguel de Güemes."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "Oficios: Curso de herrería",
-          "genero": "Entretenimientos",
-          "descripcion": "La profesora y artista María Claudia Martínez, autora de obras de hierro en gran tamaño, enseña a fabricar y a diseñar objetos decorativos o utilitarios. Un curso de cinco clases para destinar la herrería al uso personal o laboral."
-        },
-        {
-          "inicio": "10:30",
-          "fin": "11:00",
-          "duracion": 30,
-          "titulo": "Memorias del frente",
-          "genero": "Entretenimientos",
-          "descripcion": "Un grupo de investigadoras e investigadores especializados en arqueología del conflicto se adentra en distintas regiones de la Argentina para buscar rastros y evidencias materiales de combates históricos del siglo XIX."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "12:00",
-          "duracion": 60,
-          "titulo": "Caudillos",
-          "genero": "Entretenimientos",
-          "descripcion": "A partir del contexto histórico y social de cada época, se narra la biografía de diversos caudillos, indicando quiénes fueron y qué hicieron estas figuras, así como también los feroces y violentos acontecimientos que protagonizaron."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "Funcional",
-          "genero": "Entretenimientos",
-          "descripcion": "Una producción que explora el impacto del diseño en ámbitos cotidianos como la ciudad, la vivienda, el trabajo y la salud. El ciclo incluye entrevistas a profesionales formados en el país y a referentes académicos del campo."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "13:30",
-          "duracion": 30,
-          "titulo": "Al ras del cielo",
-          "genero": "Entretenimientos",
-          "descripcion": "El cielo no es ajeno a la vida cotidiana y, en muchas de nuestras actividades, lo usamos como guía. ¿Cómo influyen los astros a la hora de diseñar una casa, en la creación de los calendarios o en la navegación?"
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "Los visuales",
-          "genero": "Cine",
-          "descripcion": "Descubre la experiencia de la creación en el arte contemporáneo argentino a partir del relato y la acción de sus protagonistas, quienes te muestran cómo y por qué emergen sus obras, además de cuál es el mensaje que desean transmitir."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "Artistas",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una serie de entrevistas que documentan la vida y obra de ocho artistas plásticos argentinos. Cada charla deja entrever a ocho personalidades que han cambiado la perspectiva visual del arte contemporáneo del país."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "15:30",
-          "duracion": 30,
-          "titulo": "Oficios: Curso de fotografía",
-          "genero": "Entretenimientos",
-          "descripcion": "El profesor de fotografía, Javier Moreno, nos enseña una fase fundamental de la fotografía comercial, que es la fotografía de producto. Él nos indíca que tipo de luz y lentes debemos usar, para cada tipo de producto."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "16:00",
-          "duracion": 30,
-          "titulo": "Presidio",
-          "genero": "Documental",
-          "descripcion": "Ricardo Ragendorfer sigue los pasos de una de las prisiones más temibles de la historia argentina. En cada episodio, un protagonista diferente."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:15",
-          "duracion": 15,
-          "titulo": "Mi oficio. Mi historia",
-          "genero": "Documental",
-          "descripcion": "Se centra en el trabajo que realizan artesanos independientes de Argentina. Excelencia, calidad, autenticidad y creatividad se conjugan con un comportamiento ético y responsable a la hora de transmitir sus saberes."
-        },
-        {
-          "inicio": "16:15",
-          "fin": "16:30",
-          "duracion": 15,
-          "titulo": "El potencial argentino",
-          "genero": "Documental",
-          "descripcion": "Un documental que expone la profunda crisis social y educativa que atraviesa Argentina tras décadas de políticas cortoplacistas, populismo y clientelismo."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "17:00",
-          "duracion": 30,
-          "titulo": "Sistemas. Cuerpo humano",
-          "genero": "Documental",
-          "descripcion": "El documental hace un recorrido por los diferentes sistemas del cuerpo humano para comprender cómo funcionan, cómo están compuestos y para qué sirve cada uno de ellos."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "17:30",
-          "duracion": 30,
-          "titulo": "Biografías de la literatura",
-          "genero": "Entretenimientos",
-          "descripcion": "Recorrido por la vida y la obra de autores relevantes de las letras argentinas, como Salvadora Onrubia, Antonio Di Benedetto, David Viñas, Rodolfo Fogwill, así como otros hombres y mujeres importantes de la cultura del país."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "17:45",
-          "duracion": 15,
-          "titulo": "Productores",
-          "genero": "Documental",
-          "descripcion": "Una serie documental que invita a conocer a emprendedores de distintas regiones de Argentina. A través de sus historias, descubrimos oficios, tradiciones y pasiones que construyen la cultura productiva y gastronómica del país."
-        },
-        {
-          "inicio": "17:45",
-          "fin": "18:00",
-          "duracion": 15,
-          "titulo": "Ensamblados",
-          "genero": "Entretenimientos",
-          "descripcion": "Bienvenidos al maravilloso mundo de la música clásica y al universo de la orquesta. Con el humor como aliado, haremos un recorrido histórico, didáctico y musical."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "18:30",
-          "duracion": 30,
-          "titulo": "El loco de los huesos",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una docuficción sobre la vida y la obra de Florentino Ameghino, el naturalista argentino; posiblemente, el padre del pensamiento científico latinoamericano."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "19:00",
-          "duracion": 30,
-          "titulo": "En su justa medida",
-          "genero": "Documental",
-          "descripcion": "Un recorrido por la historia de las medidas, su incidencia en el hacer cotidiano y su relevancia en la industria y el comercio. Además, el análisis de muchos de sus conceptos."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
           "duracion": 60,
           "titulo": "Atlántico Sur",
-          "genero": "Entretenimientos",
-          "descripcion": "Los humanos arriesgan su vida para llegar a uno de los lugares más enigmáticos: a poco menos de cuarenta kilómetros de la isla grande de Tierra del Fuego, la Isla de los Estados continúa siendo una zona de difícil acceso."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "20:30",
-          "duracion": 30,
-          "titulo": "Migrantes",
-          "genero": "Entretenimientos",
-          "descripcion": "¿Cuál es el proceso de adaptación por los que pasan los armenios? ¿Cómo mantienen sus raices culturales viviendo en otro país?"
-        },
-        {
-          "inicio": "20:30",
-          "fin": "21:00",
-          "duracion": 30,
-          "titulo": "Artigas",
-          "genero": "Entretenimientos",
-          "descripcion": "En mayo de 1811, en la batalla de Las Piedras, las tropas porteñas y orientales lograron un triunfo aplastante sobre los realistas de Montevideo. John Roberts se encuentra con el viejo Artigas, quien le cuenta sobre el Éxodo Oriental."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:30",
-          "duracion": 30,
-          "titulo": "Bibliotecas populares",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una serie donde los libros no son los protagonistas."
-        }
-      ],
-      "martes": [],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "Quizás porque",
           "genero": "Documental",
-          "descripcion": "Historias del rock argentino contadas por sus protagonistas. El ciclo va más allá de los éxitos musicales y recuerda largas noches de insomnio, discusiones de bar y el espíritu de aquellos artistas y bandas."
+          "descripcion": "Una aventura científica que nos sumerge en el fondo del mar del sur del país y explora la biodiversidad que la rodea. Además, profundiza en la historia y en la vida salvaje de la región, junro al trabajo de naturistas y científicos."
         },
         {
           "inicio": "01:00",
           "fin": "01:30",
-          "duracion": 30,
-          "titulo": "Al ras del cielo",
-          "genero": "Entretenimientos",
-          "descripcion": "El cielo no es ajeno a la vida cotidiana y, en muchas de nuestras actividades, lo usamos como guía. ¿Cómo influyen los astros a la hora de diseñar una casa, en la creación de los calendarios o en la navegación?"
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "El loco de los huesos",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una docuficción sobre la vida y la obra de Florentino Ameghino, el naturalista argentino; posiblemente, el padre del pensamiento científico latinoamericano."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:30",
-          "duracion": 30,
-          "titulo": "Espíritu Newbery",
-          "genero": "Deportivo",
-          "descripcion": "Si Jorge Newbery no hubiese nacido, no existiría el boxeo y la ciudad habría quedado a oscuras. Gracias a su intervención, muchas actividades llegaron a ser populares y cotidianas."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:00",
-          "duracion": 30,
-          "titulo": "Retumbando la palabra",
-          "genero": "Documental",
-          "descripcion": "Serie documental que propone analizar el freestyle rap, la nueva tradición de la juventud, para demostrar su relevancia coyuntural, histórica y política como movimiento juvenil."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "04:00",
-          "duracion": 60,
-          "titulo": "Caudillos",
-          "genero": "Entretenimientos",
-          "descripcion": "A partir del contexto histórico y social de cada época, se narra la biografía de diversos caudillos, indicando quiénes fueron y qué hicieron estas figuras, así como también los feroces y violentos acontecimientos que protagonizaron."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "04:30",
-          "duracion": 30,
-          "titulo": "El origen de las especies",
-          "genero": "Documental",
-          "descripcion": "Es una serie documental que investiga el origen, el auténtico espíritu, la identidad y tradición del folklore. Por entrevistas a músicos, investigadores y docentes se conocen los instrumentos y se vivencian las principales festividades."
-        },
-        {
-          "inicio": "04:30",
-          "fin": "05:00",
-          "duracion": 30,
-          "titulo": "Artigas",
-          "genero": "Entretenimientos",
-          "descripcion": "El británico John Roberts viaja a Sudamérica para develar los misterios que rodean a Artigas, el primer caudillo rioplatense cuyo sueño de una democracia gaucha y federal chocó contra los intereses de Buenos Aires y del Imperio portugués."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
           "duracion": 30,
           "titulo": "Migrantes",
           "genero": "Entretenimientos",
           "descripcion": "Un programa dedicado a las tribulaciones (y también los logros y las alegrías) de millones de personas que, en América Latina y en el mundo, dejan sus países en busca de una vida mejor."
         },
         {
-          "inicio": "05:30",
-          "fin": "06:00",
+          "inicio": "01:30",
+          "fin": "02:00",
           "duracion": 30,
-          "titulo": "Nacidos por escrito",
+          "titulo": "Artigas",
+          "genero": "Entretenimientos",
+          "descripcion": "El británico John Roberts viaja a Sudamérica para develar los misterios que rodean a Artigas, el primer caudillo rioplatense cuyo sueño de una democracia gaucha y federal chocó contra los intereses de Buenos Aires y del Imperio portugués."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "Bibliotecas populares",
           "genero": "Serie / Ficción",
-          "descripcion": "Este ciclo conducido por Silvia Hopenhayn busca relevar personajes de distintos cuentos y novelas que, a través de la vida imaginada por los escritores, reflejan verdades de este mundo y de nuestra identidad."
+          "descripcion": "Una serie donde los libros no son los protagonistas."
         },
         {
-          "inicio": "06:00",
-          "fin": "07:00",
+          "inicio": "03:00",
+          "fin": "04:00",
           "duracion": 60,
-          "titulo": "Encuentro en el estudio",
-          "genero": "Documental",
-          "descripcion": "Lalo Mir recibe en los estudios Ion a muchas de las figuras representativas de la escena musical argentina. El ciclo ofrece la historia esencial de los artistas, refleja las identidades de época y desgrana acordes y melodías."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "07:30",
-          "duracion": 30,
-          "titulo": "Flora y fauna",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido por una de las áreas con mayor biodiversidad de la Argentina, el Litoral. Atravesado por el río Paraná, ofrece una abundante variedad de flora y fauna. Una propuesta visual de gran impacto narrada por la actriz Norma Aleandro."
-        },
-        {
-          "inicio": "07:30",
-          "fin": "08:00",
-          "duracion": 30,
-          "titulo": "Memorias del frente",
-          "genero": "Entretenimientos",
-          "descripcion": "Un grupo de investigadoras e investigadores especializados en arqueología del conflicto se adentra en distintas regiones de la Argentina para buscar rastros y evidencias materiales de combates históricos del siglo XIX."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "09:30",
-          "duracion": 90,
-          "titulo": "El caso Natalia Fraticelli",
-          "genero": "Entretenimientos",
-          "descripcion": "Investigación sobre la muerte de Natalia Fraticelli, hija del juez Carlos Fraticelli, ocurrida el 19 de mayo de 2000, en Santa Fe."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "Homenajes. Gracias por el canto",
-          "genero": "Documental",
-          "descripcion": "Artistas consagradas como Susana Rinaldi, Charo Bogarín y Julieta Laso homenajean a grandes cantantes latinoamericanas de la canción a través de su voz y un recorrido por la historia personal que las marcó a lo largo de sus carreras."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:00",
-          "duracion": 60,
-          "titulo": "Espíritu Newbery",
-          "genero": "Deportivo",
-          "descripcion": "Si Jorge Newbery no hubiese nacido, no existiría el boxeo y la ciudad habría quedado a oscuras. Gracias a su intervención, muchas actividades llegaron a ser populares y cotidianas."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "11:30",
-          "duracion": 30,
           "titulo": "Soy del pueblo",
           "genero": "Documental",
           "descripcion": "La historia de hombres y mujeres que con su obra y estilo lograron su lugar en el alma del pueblo y en la memoria colectiva del país. Una propuesta que recuerda a artistas como Tita Merello, Alberto Olmedo, Sandro y muchos otros."
         },
         {
-          "inicio": "11:30",
-          "fin": "13:00",
-          "duracion": 90,
-          "titulo": "Artistas",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una serie de entrevistas que documentan la vida y obra de ocho artistas plásticos argentinos. Cada charla deja entrever a ocho personalidades que han cambiado la perspectiva visual del arte contemporáneo del país."
+          "inicio": "04:00",
+          "fin": "05:00",
+          "duracion": 60,
+          "titulo": "El caso Natalia Fraticelli",
+          "genero": "Entretenimientos",
+          "descripcion": "Investigación sobre la muerte de Natalia Fraticelli, hija del juez Carlos Fraticelli, ocurrida el 19 de mayo de 2000, en Santa Fe."
         },
         {
-          "inicio": "13:00",
-          "fin": "13:30",
+          "inicio": "05:00",
+          "fin": "06:00",
+          "duracion": 60,
+          "titulo": "Atlántico Sur",
+          "genero": "Documental",
+          "descripcion": "Una aventura científica que nos sumerge en el fondo del mar del sur del país y explora la biodiversidad que la rodea. Además, profundiza en la historia y en la vida salvaje de la región, junro al trabajo de naturistas y científicos."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:30",
+          "duracion": 30,
+          "titulo": "El origen de las especies",
+          "genero": "Documental",
+          "descripcion": "Es una serie documental que investiga el origen, el auténtico espíritu, la identidad y tradición del folklore. Por entrevistas a músicos, investigadores y docentes se conocen los instrumentos y se vivencian las principales festividades."
+        },
+        {
+          "inicio": "06:30",
+          "fin": "07:00",
           "duracion": 30,
           "titulo": "Arquitectos. Maestros del espacio",
           "genero": "Entretenimientos",
           "descripcion": "Un catálogo audiovisual sobre la obra de grandes arquitectos argentinos. Rafael Spregelburd presenta propuestas arquitectónicas que forman parte de la vida cotidiana de muchos argentinos."
         },
         {
-          "inicio": "13:30",
-          "fin": "13:45",
-          "duracion": 15,
-          "titulo": "Mi oficio. Mi historia",
-          "genero": "Documental",
-          "descripcion": "Se centra en el trabajo que realizan artesanos independientes de Argentina. Excelencia, calidad, autenticidad y creatividad se conjugan con un comportamiento ético y responsable a la hora de transmitir sus saberes."
+          "inicio": "07:00",
+          "fin": "07:30",
+          "duracion": 30,
+          "titulo": "Espíritu Newbery",
+          "genero": "Deportivo",
+          "descripcion": "Si Jorge Newbery no hubiese nacido, no existiría el boxeo y la ciudad habría quedado a oscuras. Gracias a su intervención, muchas actividades llegaron a ser populares y cotidianas."
         },
         {
-          "inicio": "13:45",
-          "fin": "14:00",
-          "duracion": 15,
-          "titulo": "El potencial argentino",
+          "inicio": "07:30",
+          "fin": "08:00",
+          "duracion": 30,
+          "titulo": "Retumbando la palabra",
           "genero": "Documental",
-          "descripcion": "Un documental que expone la profunda crisis social y educativa que atraviesa Argentina tras décadas de políticas cortoplacistas, populismo y clientelismo."
+          "descripcion": "Serie documental que propone analizar el freestyle rap, la nueva tradición de la juventud, para demostrar su relevancia coyuntural, histórica y política como movimiento juvenil."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "09:00",
+          "duracion": 60,
+          "titulo": "Encuentro en el estudio",
+          "genero": "Documental",
+          "descripcion": "Lalo Mir recibe en los estudios Ion a muchas de las figuras representativas de la escena musical argentina. El ciclo ofrece la historia esencial de los artistas, refleja las identidades de época y desgrana acordes y melodías."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "Diálogos en el tiempo",
+          "genero": "Entretenimientos",
+          "descripcion": "En las paredes de cuevas y aleros de diversos lugares de la Argentina permanecen las huellas de quienes vivieron hace miles de años. Grabados y pinturas, negativos de manos, figuras animales, formas humanas, diseños abstractos."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "Historias de adopción. Familias para armar",
+          "genero": "Documental",
+          "descripcion": "¿Qué es la adopción? ¿Cómo se construyen los vínculos entre quienes armarán una familia? Relatos de vida, la palabra de los especialistas y la invitación a reflexionar sobre diferentes maneras de pensar la familia hoy."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:30",
+          "duracion": 30,
+          "titulo": "Oficios: Curso de plomería",
+          "genero": "Entretenimientos",
+          "descripcion": "El docente de plomería, Osvaldo Ariel Cano, nos enseña los materiales a utilizar en una instalación del sistema de plomería. También, aprendemos sobre la fusión de los materiales, como por ejemplo: la termofusión."
+        },
+        {
+          "inicio": "10:30",
+          "fin": "11:00",
+          "duracion": 30,
+          "titulo": "La isla sumergida",
+          "genero": "Entretenimientos",
+          "descripcion": "En el extremo sur del continente americano, existe una isla sumergida que, aún hoy, guarda misterios. Su origen y su evolución esconden una valiosa información sobre las riquezas del Mar Argentino."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:30",
+          "duracion": 30,
+          "titulo": "Güemes",
+          "genero": "Entretenimientos",
+          "descripcion": "Un retrato humano, histórico, político y militar de la figura más trascendente de la provincia de Salta y del noroeste argentino: Martín Miguel de Güemes."
+        },
+        {
+          "inicio": "11:30",
+          "fin": "12:30",
+          "duracion": 60,
+          "titulo": "La anteúltima pregunta",
+          "genero": "Entretenimientos",
+          "descripcion": "A partir de los grandes interrogantes que acompañan desde siempre a la humanidad, se despliega este acercamiento a la astrofísica y a la astronomía actual, un programa de contenido científico en el que siempre se aprende algo nuevo."
+        },
+        {
+          "inicio": "12:30",
+          "fin": "13:00",
+          "duracion": 30,
+          "titulo": "Nacidos por escrito",
+          "genero": "Serie / Ficción",
+          "descripcion": "Este ciclo conducido por Silvia Hopenhayn busca relevar personajes de distintos cuentos y novelas que, a través de la vida imaginada por los escritores, reflejan verdades de este mundo y de nuestra identidad."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "Equilibrios, parques nacionales",
+          "genero": "Entretenimientos",
+          "descripcion": "Leonardo Proverbio, reconocido escalador argentino, recorre los parques nacionales más importante del país para conocer la maravilla de estos ambientes en los que conviven múltiples actores."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "La isla sumergida",
+          "genero": "Entretenimientos",
+          "descripcion": "En el extremo sur del continente americano, existe una isla sumergida que, aún hoy, guarda misterios. Su origen y su evolución esconden una valiosa información sobre las riquezas del Mar Argentino."
         },
         {
           "inicio": "14:00",
           "fin": "14:30",
           "duracion": 30,
-          "titulo": "Sistema. Cuerpo humano",
-          "genero": "Documental",
-          "descripcion": "Una serie documental sobre el cuerpo humano y sus órganos, que propone un recorrido por los diferentes sistemas para comprender cómo funcionan, cómo están compuestos y para qué sirve cada uno de ellos."
+          "titulo": "Güemes",
+          "genero": "Entretenimientos",
+          "descripcion": "Un retrato humano, histórico, político y militar de la figura más trascendente de la provincia de Salta y del noroeste argentino: Martín Miguel de Güemes."
         },
         {
           "inicio": "14:30",
           "fin": "15:00",
           "duracion": 30,
-          "titulo": "Al ras del cielo",
+          "titulo": "Memorias del frente",
           "genero": "Entretenimientos",
-          "descripcion": "El cielo no es ajeno a la vida cotidiana y, en muchas de nuestras actividades, lo usamos como guía. ¿Cómo influyen los astros a la hora de diseñar una casa, en la creación de los calendarios o en la navegación?"
+          "descripcion": "Un grupo de investigadoras e investigadores especializados en arqueología del conflicto se adentra en distintas regiones de la Argentina para buscar rastros y evidencias materiales de combates históricos del siglo XIX."
         },
         {
           "inicio": "15:00",
-          "fin": "16:00",
+          "fin": "15:30",
+          "duracion": 30,
+          "titulo": "Oficios: Curso de herrería",
+          "genero": "Entretenimientos",
+          "descripcion": "La profesora y artista María Claudia Martínez, autora de obras de hierro en gran tamaño, enseña a fabricar y a diseñar objetos decorativos o utilitarios. Un curso de cinco clases para destinar la herrería al uso personal o laboral."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "16:30",
           "duracion": 60,
           "titulo": "Funcional",
           "genero": "Entretenimientos",
           "descripcion": "Una producción que explora el impacto del diseño en ámbitos cotidianos como la ciudad, la vivienda, el trabajo y la salud. El ciclo incluye entrevistas a profesionales formados en el país y a referentes académicos del campo."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:30",
-          "duracion": 30,
-          "titulo": "El loco de los huesos",
-          "genero": "Serie / Ficción",
-          "descripcion": "Una docuficción sobre la vida y la obra de Florentino Ameghino, el naturalista argentino; posiblemente, el padre del pensamiento científico latinoamericano."
         },
         {
           "inicio": "16:30",
@@ -4344,9 +2381,9 @@
           "inicio": "17:00",
           "fin": "17:30",
           "duracion": 30,
-          "titulo": "El origen de las especies",
-          "genero": "Documental",
-          "descripcion": "Es una serie documental que investiga el origen, el auténtico espíritu, la identidad y tradición del folklore. Por entrevistas a músicos, investigadores y docentes se conocen los instrumentos y se vivencian las principales festividades."
+          "titulo": "Al ras del cielo",
+          "genero": "Entretenimientos",
+          "descripcion": "El cielo no es ajeno a la vida cotidiana y, en muchas de nuestras actividades, lo usamos como guía. ¿Cómo influyen los astros a la hora de diseñar una casa, en la creación de los calendarios o en la navegación?"
         },
         {
           "inicio": "17:30",
@@ -4358,313 +2395,69 @@
         },
         {
           "inicio": "18:00",
-          "fin": "18:15",
-          "duracion": 15,
-          "titulo": "Productores",
-          "genero": "Documental",
-          "descripcion": "Una serie documental que invita a conocer a emprendedores de distintas regiones de Argentina. A través de sus historias, descubrimos oficios, tradiciones y pasiones que construyen la cultura productiva y gastronómica del país."
-        },
-        {
-          "inicio": "18:15",
-          "fin": "18:30",
-          "duracion": 15,
-          "titulo": "Ensamblados",
-          "genero": "Entretenimientos",
-          "descripcion": "Bienvenidos al maravilloso mundo de la música clásica y al universo de la orquesta. Con el humor como aliado, haremos un recorrido histórico, didáctico y musical."
-        },
-        {
-          "inicio": "18:30",
           "fin": "19:00",
-          "duracion": 30,
-          "titulo": "Nacidos por escrito",
+          "duracion": 60,
+          "titulo": "Artistas",
           "genero": "Serie / Ficción",
-          "descripcion": "Este ciclo conducido por Silvia Hopenhayn busca relevar personajes de distintos cuentos y novelas que, a través de la vida imaginada por los escritores, reflejan verdades de este mundo y de nuestra identidad."
+          "descripcion": "Una serie de entrevistas que documentan la vida y obra de ocho artistas plásticos argentinos. Cada charla deja entrever a ocho personalidades que han cambiado la perspectiva visual del arte contemporáneo del país."
         },
         {
           "inicio": "19:00",
+          "fin": "19:30",
+          "duracion": 30,
+          "titulo": "Homenajes. Gracias por el canto",
+          "genero": "Entretenimientos",
+          "descripcion": "Clara Trucco, la joven nacida en San Martín de los Andes que integró bandas como Fémina y quien estuvo nominada dos veces a los premios Gardel, repasa la vida y obra de María Gabriela Epumer."
+        },
+        {
+          "inicio": "19:30",
           "fin": "20:00",
-          "duracion": 60,
-          "titulo": "El caso Natalia Fraticelli",
-          "genero": "Entretenimientos",
-          "descripcion": "Investigación sobre la muerte de Natalia Fraticelli, hija del juez Carlos Fraticelli, ocurrida el 19 de mayo de 2000, en Santa Fe."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "21:30",
-          "duracion": 90,
-          "titulo": "Artigas",
-          "genero": "Entretenimientos",
-          "descripcion": "El británico John Roberts viaja a Sudamérica para develar los misterios que rodean a Artigas, el primer caudillo rioplatense cuyo sueño de una democracia gaucha y federal chocó contra los intereses de Buenos Aires y del Imperio portugués."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "22:00",
           "duracion": 30,
-          "titulo": "Biografías de la literatura",
-          "genero": "Entretenimientos",
-          "descripcion": "Recorrido por la vida y la obra de autores relevantes de las letras argentinas, como Salvadora Onrubia, Antonio Di Benedetto, David Viñas, Rodolfo Fogwill, así como otros hombres y mujeres importantes de la cultura del país."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "22:30",
-          "duracion": 30,
-          "titulo": "Cero drama",
-          "genero": "Cine",
-          "descripcion": "Tn grupo de actores con discapacidad se preparó para poner en escena cuatro obras inspiradas en el circo criollo. Cada uno de ellos fue parte de una experiencia enriquecedora en la que afrontaron juntos los desafíos de la actuación."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "23:00",
-          "duracion": 30,
-          "titulo": "Quizás porque",
+          "titulo": "Presidio",
           "genero": "Documental",
-          "descripcion": "Historias del rock argentino contadas por sus protagonistas. El ciclo va más allá de los éxitos musicales y recuerda largas noches de insomnio, discusiones de bar y el espíritu de aquellos artistas y bandas."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
-          "duracion": 60,
-          "titulo": "Cineastas",
-          "genero": "Cine",
-          "descripcion": "Ciclo que recorre la obra y la vida de grandes realizadores del cine argentino, combinando entrevistas profundas con la proyección de sus películas más icónicas."
-        }
-      ]
-    },
-    "cnn_es": {
-      "lunes": [
-        {
-          "inicio": "00:00",
-          "fin": "01:00",
-          "duracion": 60,
-          "titulo": "México opina : Medicamentos GLP-1: usos contra la diabetes y la obesidad",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "Mirador mundial",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "03:00",
-          "duracion": 60,
-          "titulo": "Luigi Mangione: cuando un asesinato se convierte en un meme",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuando Luigi Mangione mató a Brian Thompson, director ejecutivo de United Healthcare, muchos vieron en él a un héroe y otros, a un asesino a sangre fría. Mientras afronta cadena perpetua, este programa explora la obsesión del público y sus peligros."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "04:00",
-          "duracion": 60,
-          "titulo": "México opina : Medicamentos GLP-1: usos contra la diabetes y la obesidad",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "05:00",
-          "duracion": 60,
-          "titulo": "Oppenheimer presenta : Avalancha de despidos por la inteligencia artificial",
-          "genero": "Entretenimientos",
-          "descripcion": "Un análisis de las principales tendencias mundiales y cómo afecta a los televidentes."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "Mirador mundial",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "Choque de opiniones",
-          "genero": "Entretenimientos",
-          "descripcion": "El punto de encuentro de visiones opuestas sobre eventos importantes de actualidad con temas de debate político."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "08:00",
-          "duracion": 60,
-          "titulo": "Luigi Mangione: cuando un asesinato se convierte en un meme",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuando Luigi Mangione mató a Brian Thompson, director ejecutivo de United Healthcare, muchos vieron en él a un héroe y otros, a un asesino a sangre fría. Mientras afronta cadena perpetua, este programa explora la obsesión del público y sus peligros."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "09:00",
-          "duracion": 60,
-          "titulo": "México opina : Medicamentos GLP-1: usos contra la diabetes y la obesidad",
-          "genero": "Entretenimientos",
-          "descripcion": "Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:30",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "GloboEconomía : La vital defensa de la democracia",
-          "genero": "Entretenimientos",
-          "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "11:00",
-          "duracion": 60,
-          "titulo": "CNN América",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "11:00",
-          "fin": "12:00",
-          "duracion": 60,
-          "titulo": "CNN América",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "CNN América",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "13:00",
-          "fin": "13:30",
-          "duracion": 30,
-          "titulo": "Conexión Global : El fin de la era Netanyahu en Israel",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "GloboEconomía : La vital defensa de la democracia",
-          "genero": "Entretenimientos",
-          "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "Choque de opiniones",
-          "genero": "Entretenimientos",
-          "descripcion": "El punto de encuentro de visiones opuestas sobre eventos importantes de actualidad con temas de debate político."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "16:00",
-          "duracion": 60,
-          "titulo": "Redacción con Nacho Girón",
-          "genero": "Cine",
-          "descripcion": "Las principales historias de Estados Unidos y el mundo."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "17:00",
-          "duracion": 60,
-          "titulo": "Redacción con Nacho Girón",
-          "genero": "Cine",
-          "descripcion": "Las principales historias de Estados Unidos y el mundo."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "18:00",
-          "duracion": 60,
-          "titulo": "Redacción con Nacho Girón",
-          "genero": "Cine",
-          "descripcion": "Las principales historias de Estados Unidos y el mundo."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "18:30",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "19:00",
-          "duracion": 30,
-          "titulo": "Conexión Global : El fin de la era Netanyahu en Israel",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
-          "duracion": 60,
-          "titulo": "Directo USA",
-          "genero": "Entretenimientos",
-          "descripcion": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C."
+          "descripcion": "La colonia penal de Ushuaia, uno de los destinos para los anarquistas de la Argentina de principios del siglo XX, una colonia construida a prueba de fugas. Así comienza la historia de Simón Radowitzky."
         },
         {
           "inicio": "20:00",
+          "fin": "20:15",
+          "duracion": 15,
+          "titulo": "Mi oficio. Mi historia",
+          "genero": "Documental",
+          "descripcion": "Tras la muertre de su padre, la salteña Paulina Canavides, nos cuenta cómo el legado familiar le abrió camino hacia una transformación personal en la artesanía textil."
+        },
+        {
+          "inicio": "20:15",
+          "fin": "20:30",
+          "duracion": 15,
+          "titulo": "El potencial argentino",
+          "genero": "Documental",
+          "descripcion": "Un documental que expone la profunda crisis social y educativa que atraviesa Argentina tras décadas de políticas cortoplacistas, populismo y clientelismo."
+        },
+        {
+          "inicio": "20:30",
           "fin": "21:00",
-          "duracion": 60,
-          "titulo": "Perspectivas con Mario González",
-          "genero": "Entretenimientos",
-          "descripcion": "Analizando los temas que más conciernen e impactan al país."
+          "duracion": 30,
+          "titulo": "Sistemas. Cuerpo humano",
+          "genero": "Documental",
+          "descripcion": "El documental hace un recorrido por los diferentes sistemas del cuerpo humano para comprender cómo funcionan, cómo están compuestos y para qué sirve cada uno de ellos."
         },
         {
           "inicio": "21:00",
-          "fin": "22:00",
-          "duracion": 60,
-          "titulo": "Directo USA",
+          "fin": "21:30",
+          "duracion": 30,
+          "titulo": "Biografías de la literatura",
           "genero": "Entretenimientos",
-          "descripcion": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "CNN negocios",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio de conversación alrededor del volátil mundo empresarial y económico."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
-          "duracion": 60,
-          "titulo": "Conclusiones",
-          "genero": "Noticiero",
-          "descripcion": "Un programa de análisis que monitorea los acontecimientos claves del día, que combina un análisis profundo con expertos, los protagonistas de los sucesos más destacados de la jornada y conclusiones que ayudan a evaluar el impacto de las noticias."
+          "descripcion": "Un recorrido por la vida y la obra de Antonio Di Benedetto, destacando su narrativa única y su experiencia durante la dictadura militar."
         }
       ],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
+    },
+    "cnn_es": {
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:00",
@@ -4697,68 +2490,6 @@
           "titulo": "CNN negocios",
           "genero": "Entretenimientos",
           "descripcion": "Espacio de conversación alrededor del volátil mundo empresarial y económico."
-        }
-      ],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [],
-      "sabado": [],
-      "domingo": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "GloboEconomía : La vital defensa de la democracia",
-          "genero": "Entretenimientos",
-          "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas."
-        },
-        {
-          "inicio": "00:30",
-          "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Conexión Global : El fin de la era Netanyahu en Israel",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "Mirador mundial",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "03:00",
-          "duracion": 60,
-          "titulo": "Oppenheimer presenta : Exclusivo: Javier Milei",
-          "genero": "Entretenimientos",
-          "descripcion": "Un análisis de las principales tendencias mundiales y cómo afecta a los televidentes."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "03:30",
-          "duracion": 30,
-          "titulo": "El mundo maravilloso de Quest : Oporto, Portugal",
-          "genero": "Entretenimientos",
-          "descripcion": "El trotamundos Richard Quest viaja a diferentes ciudades para descubrir curiosidades que resultan imposibles de ver para los turistas."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "GloboEconomía : La vital defensa de la democracia",
-          "genero": "Entretenimientos",
-          "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas."
         },
         {
           "inicio": "04:00",
@@ -4770,81 +2501,49 @@
         },
         {
           "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "Mirador mundial",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes."
-        },
-        {
-          "inicio": "05:30",
           "fin": "06:00",
-          "duracion": 30,
+          "duracion": 60,
           "titulo": "Deportes CNN",
           "genero": "Deportivo",
           "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
         },
         {
           "inicio": "06:00",
-          "fin": "06:30",
-          "duracion": 30,
-          "titulo": "El mundo maravilloso de Quest : Oporto, Portugal",
-          "genero": "Entretenimientos",
-          "descripcion": "El trotamundos Richard Quest viaja a diferentes ciudades para descubrir curiosidades que resultan imposibles de ver para los turistas."
-        },
-        {
-          "inicio": "06:30",
           "fin": "07:00",
-          "duracion": 30,
-          "titulo": "Conexión Global : El fin de la era Netanyahu en Israel",
+          "duracion": 60,
+          "titulo": "Directo USA",
           "genero": "Entretenimientos",
-          "descripcion": ""
+          "descripcion": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C."
         },
         {
           "inicio": "07:00",
           "fin": "08:00",
           "duracion": 60,
-          "titulo": "Héroes de CNN: un tributo estelar",
+          "titulo": "Perspectivas con Mario González",
           "genero": "Entretenimientos",
-          "descripcion": "Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton —premio Legacy—, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de \"CNN Hero of the Year\" elegido por el público."
+          "descripcion": "Analizando los temas que más conciernen e impactan al país."
         },
         {
           "inicio": "08:00",
-          "fin": "08:30",
-          "duracion": 30,
-          "titulo": "Mirador mundial",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes."
-        },
-        {
-          "inicio": "08:30",
           "fin": "09:00",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
+          "duracion": 60,
+          "titulo": "CNN negocios",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio de conversación alrededor del volátil mundo empresarial y económico."
         },
         {
           "inicio": "09:00",
           "fin": "10:00",
           "duracion": 60,
-          "titulo": "Oppenheimer presenta : Exclusivo: Javier Milei",
-          "genero": "Entretenimientos",
-          "descripcion": "Un análisis de las principales tendencias mundiales y cómo afecta a los televidentes."
+          "titulo": "Deportes CNN",
+          "genero": "Deportivo",
+          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
         },
         {
           "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "GloboEconomía : La vital defensa de la democracia",
-          "genero": "Entretenimientos",
-          "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas."
-        },
-        {
-          "inicio": "10:30",
           "fin": "11:00",
-          "duracion": 30,
-          "titulo": "Conexión Global : El fin de la era Netanyahu en Israel",
+          "duracion": 60,
+          "titulo": "CNN América",
           "genero": "Entretenimientos",
           "descripcion": ""
         },
@@ -4852,131 +2551,145 @@
           "inicio": "11:00",
           "fin": "12:00",
           "duracion": 60,
-          "titulo": "Choque de opiniones",
+          "titulo": "CNN América",
           "genero": "Entretenimientos",
-          "descripcion": "El punto de encuentro de visiones opuestas sobre eventos importantes de actualidad con temas de debate político."
+          "descripcion": ""
         },
         {
           "inicio": "12:00",
           "fin": "13:00",
+          "duracion": 60,
+          "titulo": "CNN América",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "13:00",
+          "fin": "14:00",
           "duracion": 60,
           "titulo": "Conclusiones",
           "genero": "Noticiero",
           "descripcion": "Un programa de análisis que monitorea los acontecimientos claves del día, que combina un análisis profundo con expertos, los protagonistas de los sucesos más destacados de la jornada y conclusiones que ayudan a evaluar el impacto de las noticias."
         },
         {
-          "inicio": "13:00",
-          "fin": "13:30",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "El mundo maravilloso de Quest : Oporto, Portugal",
-          "genero": "Entretenimientos",
-          "descripcion": "El trotamundos Richard Quest viaja a diferentes ciudades para descubrir curiosidades que resultan imposibles de ver para los turistas."
-        },
-        {
           "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "Conexión Global : El fin de la era Netanyahu en Israel",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "14:30",
           "fin": "15:00",
-          "duracion": 30,
-          "titulo": "GloboEconomía : La vital defensa de la democracia",
-          "genero": "Entretenimientos",
-          "descripcion": "Una perspectiva nueva de las tendencias que forjan el mundo financiero. Los acontecimientos, anuncios y negociaciones que se realizan en Europa, Estados Unidos y Asia, y su impacto en las Américas."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "16:00",
-          "duracion": 60,
-          "titulo": "Choque de opiniones",
-          "genero": "Entretenimientos",
-          "descripcion": "El punto de encuentro de visiones opuestas sobre eventos importantes de actualidad con temas de debate político."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:30",
-          "duracion": 30,
-          "titulo": "Deportes CNN",
-          "genero": "Deportivo",
-          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "17:00",
-          "duracion": 30,
-          "titulo": "El mundo maravilloso de Quest : Oporto, Portugal",
-          "genero": "Entretenimientos",
-          "descripcion": "El trotamundos Richard Quest viaja a diferentes ciudades para descubrir curiosidades que resultan imposibles de ver para los turistas."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "18:00",
-          "duracion": 60,
-          "titulo": "Héroes de CNN: un tributo estelar",
-          "genero": "Entretenimientos",
-          "descripcion": "Anderson Cooper y Laura Coates presentan la vigésima celebración anual, rindiendo homenaje a Dolly Parton —premio Legacy—, reconociendo a los cinco finalistas de CNN Heroes y revelando al ganador de \"CNN Hero of the Year\" elegido por el público."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "19:00",
-          "duracion": 60,
-          "titulo": "Oppenheimer presenta : Exclusivo: Javier Milei",
-          "genero": "Entretenimientos",
-          "descripcion": "Un análisis de las principales tendencias mundiales y cómo afecta a los televidentes."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
           "duracion": 60,
           "titulo": "México opina : Medicamentos GLP-1: usos contra la diabetes y la obesidad",
           "genero": "Entretenimientos",
           "descripcion": "Un programa en donde los televidentes y cibernautas podrán participar expresando sus opiniones y enviando comentarios."
         },
         {
+          "inicio": "15:00",
+          "fin": "16:00",
+          "duracion": 60,
+          "titulo": "Redacción con Nacho Girón",
+          "genero": "Cine",
+          "descripcion": "Las principales historias de Estados Unidos y el mundo."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "17:00",
+          "duracion": 60,
+          "titulo": "Redacción con Nacho Girón",
+          "genero": "Cine",
+          "descripcion": "Las principales historias de Estados Unidos y el mundo."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "18:00",
+          "duracion": 60,
+          "titulo": "Redacción con Nacho Girón",
+          "genero": "Cine",
+          "descripcion": "Las principales historias de Estados Unidos y el mundo."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "19:00",
+          "duracion": 60,
+          "titulo": "Deportes CNN",
+          "genero": "Deportivo",
+          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:00",
+          "duracion": 60,
+          "titulo": "Directo USA",
+          "genero": "Entretenimientos",
+          "descripcion": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C."
+        },
+        {
           "inicio": "20:00",
           "fin": "21:00",
           "duracion": 60,
-          "titulo": "Mirador mundial",
+          "titulo": "Perspectivas con Mario González",
           "genero": "Entretenimientos",
-          "descripcion": "Cada fin de semana, Mirador Mundial trae los eventos y acontecimientos más relevantes e impactantes."
+          "descripcion": "Analizando los temas que más conciernen e impactan al país."
         },
         {
           "inicio": "21:00",
           "fin": "22:00",
           "duracion": 60,
-          "titulo": "Choque de opiniones",
+          "titulo": "Directo USA",
           "genero": "Entretenimientos",
-          "descripcion": "El punto de encuentro de visiones opuestas sobre eventos importantes de actualidad con temas de debate político."
+          "descripcion": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C."
         },
         {
           "inicio": "22:00",
           "fin": "23:00",
           "duracion": 60,
-          "titulo": "Luigi Mangione: cuando un asesinato se convierte en un meme",
+          "titulo": "CNN negocios",
           "genero": "Entretenimientos",
-          "descripcion": "Cuando Luigi Mangione mató a Brian Thompson, director ejecutivo de United Healthcare, muchos vieron en él a un héroe y otros, a un asesino a sangre fría. Mientras afronta cadena perpetua, este programa explora la obsesión del público y sus peligros."
+          "descripcion": "Espacio de conversación alrededor del volátil mundo empresarial y económico."
         },
         {
           "inicio": "23:00",
           "fin": "00:00",
           "duracion": 60,
-          "titulo": "Oppenheimer presenta : Avalancha de despidos por la inteligencia artificial",
-          "genero": "Entretenimientos",
-          "descripcion": "Un análisis de las principales tendencias mundiales y cómo afecta a los televidentes."
+          "titulo": "Conclusiones",
+          "genero": "Noticiero",
+          "descripcion": "Un programa de análisis que monitorea los acontecimientos claves del día, que combina un análisis profundo con expertos, los protagonistas de los sucesos más destacados de la jornada y conclusiones que ayudan a evaluar el impacto de las noticias."
         }
-      ]
+      ],
+      "miercoles": [
+        {
+          "inicio": "00:00",
+          "fin": "01:00",
+          "duracion": 60,
+          "titulo": "Deportes CNN",
+          "genero": "Deportivo",
+          "descripcion": "La oportunidad de disfrutar de los mayores eventos deportivos del fascinante mundo de los deportes con los titulares más recientes."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "02:00",
+          "duracion": 60,
+          "titulo": "Perspectivas con Mario González",
+          "genero": "Entretenimientos",
+          "descripcion": "Analizando los temas que más conciernen e impactan al país."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "Directo USA",
+          "genero": "Entretenimientos",
+          "descripcion": "Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "04:00",
+          "duracion": 60,
+          "titulo": "CNN negocios",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio de conversación alrededor del volátil mundo empresarial y económico."
+        }
+      ],
+      "jueves": [],
+      "viernes": [],
+      "sabado": [],
+      "domingo": []
     }
   }
 }
