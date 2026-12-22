@@ -1,218 +1,9 @@
 {
   "categoria": "documentales",
-  "actualizado": "2026-12-21 15:37 ART",
+  "actualizado": "2026-12-22 13:28 ART",
   "programacion": {
     "discovery": {
-      "lunes": [
-        {
-          "inicio": "00:40",
-          "fin": "01:30",
-          "duracion": 50,
-          "titulo": "Ed Stafford: rituales del mundo",
-          "genero": "Entretenimientos",
-          "descripcion": "Ed va más allá de la supervivencia y la exploración para vivir los ritos de iniciación más duros del mundo. Se sumerge en seis culturas tribales y participa en sus rituales de mayoría de edad para descubrir lo que revelan sobre la comunidad en la vida moderna. Ed soporta la ceremonia de las hormigas bala, lo más doloroso después del parto. Lo acompañan en estas 24 horas de agonía unos jóvenes brasileños, que lo hacen 20 veces para convertirse en hombres. ¿Podrá Ed hacerlo por lo menos una vez?"
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:19",
-          "duracion": 49,
-          "titulo": "Mirada policial",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Carolina del Norte, un ladrón en fuga toma a una mujer embarazada como escudo humano. Luego, oficiales en Ohio se encuentran con una lluvia de balas durante una persecución y, en California, un oficial se enfrenta a una adolescente que empuña un cuchillo."
-        },
-        {
-          "inicio": "02:19",
-          "fin": "03:03",
-          "duracion": 44,
-          "titulo": "Mirada policial",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Ohio, los oficiales llegan a un robo y ven que el gerente de la tienda es un rehén. Luego, en Nueva York, la policía lucha por salvar la vida de una madre y su bebé cuando un conductor ebrio los atropella. Y en Michigan, una oficial se infiltra."
-        },
-        {
-          "inicio": "03:03",
-          "fin": "03:47",
-          "duracion": 44,
-          "titulo": "Mirada policial",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Florida, un asesinato conmociona incluso a los oficiales endurecidos. Además, la policía de Connecticut persigue a un agresor doméstico armado y, en Nevada, un oficial salta una valla para salvar a una mujer que cuelga sobre una autopista."
-        },
-        {
-          "inicio": "03:47",
-          "fin": "04:31",
-          "duracion": 44,
-          "titulo": "Mirada policial",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. Un delincuente roba un camión y embiste todo lo que se encuentra en su camino. Una persecución se intensifica hasta llegar a un final espantoso. Los agentes de Oklahoma City temen una emboscada cuando el sospechoso se fuga de una camioneta robada."
-        },
-        {
-          "inicio": "04:31",
-          "fin": "05:16",
-          "duracion": 45,
-          "titulo": "Mirada policial",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En California, un cuerpo en el bosque produce una persecución a alta velocidad. En Utah, la búsqueda de un motociclista se vuelve peligrosa cuando roba una patrulla. En Illinois, los oficiales van a salvar a una pareja atrapada en su casa en llamas."
-        },
-        {
-          "inicio": "05:16",
-          "fin": "06:00",
-          "duracion": 44,
-          "titulo": "Mirada policial",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Michigan, la familia de un tirador le ruega que se entregue. En Florida, un crucero de un día sale mal y los rescatistas se apresuran a salvar a dos familias que se están ahogando. Luego, en Detroit, sospechosos de robar marihuana huyen por la ciudad."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:40",
-          "duracion": 40,
-          "titulo": "Operación Alaska",
-          "genero": "Documental",
-          "descripcion": "Seguimos a un grupo de personas que se disponen a construir increíbles cabañas en áreas escarpadas y remotas en la naturaleza de Alaska. El duro verano muestra sus consecuencias mientras los constructores completan sus proyectos."
-        },
-        {
-          "inicio": "06:40",
-          "fin": "07:24",
-          "duracion": 44,
-          "titulo": "Mexicánicos",
-          "genero": "Entretenimientos",
-          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. El luchador Místico ama los Mustangs desde pequeño y ahorró durante años hasta que pudo comprar uno. Ahora posee cuatro y quiere personalizar uno del año 2005 y bautizarlo como el Misticmóvil."
-        },
-        {
-          "inicio": "07:24",
-          "fin": "08:07",
-          "duracion": 43,
-          "titulo": "Extraídos",
-          "genero": "Cine",
-          "descripcion": "Los competidores se enfrentan a condiciones extremas en la naturaleza mientras sus familias observan a través de una transmisión en vivo y pueden decidir su destino negociando el envío de salvavidas esenciales o presionando el botón 'Extraer', eliminando a su familia de la competencia. Mientras los supervivientes luchan contra el agotamiento en la naturaleza, un engaño descubierto en el cuartel general desata el conflicto, y un despiadado destierro en la isla provoca la extracción de uno de los participantes."
-        },
-        {
-          "inicio": "08:07",
-          "fin": "08:51",
-          "duracion": 44,
-          "titulo": "BodyCam by Law&Crime",
-          "genero": "Entretenimientos",
-          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Oklahoma, un presunto narcotraficante huye en una peligrosa persecución por la autopista. Luego, en Michigan, un oficial es atacado por un hombre armado y enmascarado. Además, en Misuri, una operación encubierta falla, cuando el sospechoso armado logra escapar a pie."
-        },
-        {
-          "inicio": "08:51",
-          "fin": "09:35",
-          "duracion": 44,
-          "titulo": "Mexicánicos",
-          "genero": "Entretenimientos",
-          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. A través de las redes, Isabel recibe el video de una chica que quiere cumplirle un sueño alocado a su padre: a partir de dos camionetas Chevrolet GMC 91, quiere construir un vehículo con dos frentes."
-        },
-        {
-          "inicio": "09:35",
-          "fin": "10:22",
-          "duracion": 47,
-          "titulo": "Supervivencia al desnudo",
-          "genero": "Entretenimientos",
-          "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Jonathan y Alison están aislados en una de las islas Maldivas. La insolación y el hambre conspiran para evitar que completen 21 días de Supervivencia al desnudo."
-        },
-        {
-          "inicio": "10:22",
-          "fin": "11:15",
-          "duracion": 53,
-          "titulo": "Joyas sobre ruedas: por el mundo",
-          "genero": "Entretenimientos",
-          "descripcion": "Los fanáticos están listos para presenciar una aventura llena de adrenalina mientras el elenco se prepara para otra escapada alrededor del mundo. Los presentadores aparecen reparando y probando deslumbrantes motores en distintos destinos. De camino al interior, Mike y Elvis están a la caza de la camioneta favorita de Australia, la HiLux. A pesar de su aspecto desgastado por años de uso agrícola, pretenden transformar este vehículo utilitario de alto kilometraje en la bestia todoterreno."
-        },
-        {
-          "inicio": "11:15",
-          "fin": "12:09",
-          "duracion": 54,
-          "titulo": "Joyas sobre ruedas: por el mundo",
-          "genero": "Entretenimientos",
-          "descripcion": "Los fanáticos están listos para presenciar una aventura llena de adrenalina mientras el elenco se prepara para otra escapada alrededor del mundo. Los presentadores aparecen reparando y probando deslumbrantes motores en distintos destinos. Mike y Elvis van a la playa en busca del auto de surf definitivo: el icónico Holden Sandman. Con un cambio visual inteligente y algunas mejoras mecánicas cruciales, los chicos esperan tomar una furgoneta estándar y crear su propio homenaje a Sandman."
-        },
-        {
-          "inicio": "12:09",
-          "fin": "13:02",
-          "duracion": 53,
-          "titulo": "Joyas sobre ruedas: por el mundo",
-          "genero": "Entretenimientos",
-          "descripcion": "Los fanáticos están listos para presenciar una aventura llena de adrenalina mientras el elenco se prepara para otra escapada alrededor del mundo. Los presentadores aparecen reparando y probando deslumbrantes motores en distintos destinos. Mike y Elvis ofrecen su experiencia al experto en gasolina y youtuber Freddy, también conocido como Tavarish, en su ambicioso McLaren P1. ¿Podrán los chicos ayudar a construir el McLaren más rápido del mundo?"
-        },
-        {
-          "inicio": "13:02",
-          "fin": "14:43",
-          "duracion": 101,
-          "titulo": "Supervivencia al desnudo",
-          "genero": "Entretenimientos",
-          "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Dos supervivientes, luchan por soportar ventiún días de deshidratación extrema, en los Everglades, luego de ser azotados por la sequía. Sin agua potable disponible, la pareja se enfrenta al riesgo de quedarse sin agua antes de tiempo."
-        },
-        {
-          "inicio": "14:43",
-          "fin": "15:38",
-          "duracion": 55,
-          "titulo": "Desolado con Ed Stafford",
-          "genero": "Entretenimientos",
-          "descripcion": "Ed Stafford demuestra que puede enfrentar nuevos retos en cualquier tipo de ambiente, llevando con él únicamente una cámara. Este sujeto no solo encuentra todo lo que necesita para sobrevivir, sino que también logra prosperar en algunos de los entornos más difíciles del planeta. Cada lugar representa una prueba única y mortal que podría matarlo en tan sólo unas horas, ya que está totalmente expuesto. Ed buscará subsistir sin comida, agua y ni tan siquiera un cuchillo, disponiendo de diez días para tener éxito o sucumbir ante las implacables fuerzas del mundo natural. Ed, el experto en supervivencia, aterriza en una selva de Guatemala infestada de cocodrilos e, inspirado por los antiguos mayas que la habitaron, llega a medidas extremas para hallar comida."
-        },
-        {
-          "inicio": "15:38",
-          "fin": "16:31",
-          "duracion": 53,
-          "titulo": "Desolado con Ed Stafford",
-          "genero": "Serie / Ficción",
-          "descripcion": "Ed Stafford demuestra que puede enfrentar nuevos retos en cualquier tipo de ambiente, llevando con él únicamente una cámara. Este sujeto no solo encuentra todo lo que necesita para sobrevivir, sino que también logra prosperar en algunos de los entornos más difíciles del planeta. Cada lugar representa una prueba única y mortal que podría matarlo en tan sólo unas horas, ya que está totalmente expuesto. Ed buscará subsistir sin comida, agua y ni tan siquiera un cuchillo, disponiendo de diez días para tener éxito o sucumbir ante las implacables fuerzas del mundo natural. Ed pone a prueba sus habilidades en los desiertos de Namibia. La temporada de sequía llega a su fin y Ed debe fortalecerse en el calor para cazar al jabalí."
-        },
-        {
-          "inicio": "16:31",
-          "fin": "17:24",
-          "duracion": 53,
-          "titulo": "Desolado con Ed Stafford",
-          "genero": "Entretenimientos",
-          "descripcion": "Ed Stafford demuestra que puede enfrentar nuevos retos en cualquier tipo de ambiente, llevando con él únicamente una cámara. Este sujeto no solo encuentra todo lo que necesita para sobrevivir, sino que también logra prosperar en algunos de los entornos más difíciles del planeta. Cada lugar representa una prueba única y mortal que podría matarlo en tan sólo unas horas, ya que está totalmente expuesto. Ed buscará subsistir sin comida, agua y ni tan siquiera un cuchillo, disponiendo de diez días para tener éxito o sucumbir ante las implacables fuerzas del mundo natural. Dejan a Ed en las laderas de los Andes, en la Patagonia argentina, y se enfrenta a la exposición extrema al sol excesivo y las temperaturas heladas mientras come renacuajos y huevos de hormiga."
-        },
-        {
-          "inicio": "17:24",
-          "fin": "19:05",
-          "duracion": 101,
-          "titulo": "Supervivencia al desnudo",
-          "genero": "Entretenimientos",
-          "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Tres supervivientes del desafío de los 14 días regresan para superar 21 días en la densa jungla sudamericana. Pero se ven afectados por lluvias torrenciales y deben evacuar debido a inundaciones repentinas que amenazan sus vidas."
-        },
-        {
-          "inicio": "19:05",
-          "fin": "20:14",
-          "duracion": 69,
-          "titulo": "Supervivencia al desnudo: Brasil",
-          "genero": "Entretenimientos",
-          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. Los diez nuevos participantes se enfrentan a una región que atraviesa la peor sequía de los últimos 100 años y está infestada de depredadores nocturnos. El primer día será vital encontrar agua y construir un refugio antes de que se ponga el sol."
-        },
-        {
-          "inicio": "20:14",
-          "fin": "21:13",
-          "duracion": 59,
-          "titulo": "Supervivencia al desnudo: Brasil",
-          "genero": "Entretenimientos",
-          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. Algunos sufren el calor extremo y otros la presencia de depredadores durante la noche. Comienzan los problemas de convivencia y el debilitamiento por la falta de proteínas. La caza con arco y las trampas serán la gran apuesta."
-        },
-        {
-          "inicio": "21:13",
-          "fin": "22:15",
-          "duracion": 62,
-          "titulo": "Supervivencia al desnudo: Brasil",
-          "genero": "Documental",
-          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. Dos participantes protagonizan el primer romance en la historia del desafío. También hay quienes sufren la nostalgia y quieren abandonar. Mientras algunos consiguen proteínas, el clima abrasador arruina las reservas de otros."
-        },
-        {
-          "inicio": "22:15",
-          "fin": "23:16",
-          "duracion": 61,
-          "titulo": "Supervivencia al desnudo: Brasil",
-          "genero": "Documental",
-          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. Continúan las deserciones. Mientras algunos permanecen solos, otros prefieren migrar en busca de más sobrevivientes. Las diferencias aparecen en algunas duplas, incluso en la pareja. Un participante llega al límite de su paciencia y quiere irse."
-        },
-        {
-          "inicio": "23:16",
-          "fin": "00:13",
-          "duracion": 57,
-          "titulo": "Supervivencia al desnudo: Brasil",
-          "genero": "Entretenimientos",
-          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. La retirada de un participante, altera las circunstancias de los supervivientes, formandose un nuevo trío, a medida que continúa el desafío. Mientras tanto, algunos concursantes tienen dificultades por la escasez de recurso, en cambio, otros logran una captura considerable. Por otra parte, un romance incipiente se enfría y las tensiones en el campamento se intensifican."
-        }
-      ],
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:13",
@@ -272,144 +63,144 @@
         },
         {
           "inicio": "06:00",
-          "fin": "06:44",
-          "duracion": 44,
+          "fin": "06:39",
+          "duracion": 39,
           "titulo": "Operación Alaska",
           "genero": "Documental",
           "descripcion": "Seguimos a un grupo de personas que se disponen a construir increíbles cabañas en áreas escarpadas y remotas en la naturaleza de Alaska. Con el retorno de la primavera, los constructores empiezan a edificar un sitio de pesca, un refugio de ski y una cabaña en la remota Alaska."
         },
         {
-          "inicio": "06:44",
-          "fin": "07:28",
+          "inicio": "06:39",
+          "fin": "07:23",
           "duracion": 44,
           "titulo": "Mexicánicos",
           "genero": "Entretenimientos",
           "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. El Presidente Municipal de Guadalajara y la directora de Gestión Integral de los Derechos de los Animales se acercan al taller para ver qué tan cierto es el lema de Martín de que 'a todo lo que tiene ruedas, se le puede poner un motor'."
         },
         {
-          "inicio": "07:28",
-          "fin": "08:12",
-          "duracion": 44,
+          "inicio": "07:23",
+          "fin": "08:05",
+          "duracion": 42,
           "titulo": "Extraídos",
           "genero": "Documental",
           "descripcion": "Los competidores se enfrentan a condiciones extremas en la naturaleza mientras sus familias observan a través de una transmisión en vivo y pueden decidir su destino negociando el envío de salvavidas esenciales o presionando el botón 'Extraer', eliminando a su familia de la competencia. Mientras los tres supervivientes restantes soportan un destierro en la isla, las familias en el cuartel general luchan por asegurar recursos vitales para sus seres queridos, determinando quién será el último en pie, por el premio de doscientos cincuenta mil dólares."
         },
         {
-          "inicio": "08:12",
-          "fin": "08:56",
+          "inicio": "08:05",
+          "fin": "08:49",
           "duracion": 44,
           "titulo": "Mirada Policial",
           "genero": "Entretenimientos",
           "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Arizona, un policía y un bombero responden a una grave colisión vehicular. En Florida, la policía persigue a un sospechoso que elige una ruta de escape inesperada, y en Georgia, los oficiales buscan a un hombre armado escondido en el bosque."
         },
         {
-          "inicio": "08:56",
-          "fin": "09:40",
+          "inicio": "08:49",
+          "fin": "09:33",
           "duracion": 44,
           "titulo": "Mexicánicos",
           "genero": "Entretenimientos",
           "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Ignacio Romo pide a Martín una réplica de un Oldsmobile de 1904 para sumar a su vasta colección de autos antiguos. La particularidad que tendrá este modelo es que llevará suspensión y marcha antigua para cuatro personas."
         },
         {
-          "inicio": "09:40",
-          "fin": "10:24",
+          "inicio": "09:33",
+          "fin": "10:17",
           "duracion": 44,
           "titulo": "Mexicánicos",
           "genero": "Entretenimientos",
           "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Martín Vaca recibe a José Eduardo Derbez, quien quiere transformar su querido Jee, un vehiculo que lo usa a diario en la Ciudad de México. Sin embargo, lo considera algo aburrido y le pide a los Mexicánicos una personalización que roce lo excentrico y gótico."
         },
         {
-          "inicio": "10:24",
-          "fin": "11:12",
-          "duracion": 48,
+          "inicio": "10:17",
+          "fin": "11:11",
+          "duracion": 54,
           "titulo": "Mexicánicos",
           "genero": "Entretenimientos",
           "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Martín Vaca llega a San Antonio, donde la frontera parece solo una línea en el mapa. Luego, la aventura inicia entre la adrenalina y el lodo, tras reencontrarse con su amigo José Ángel, quien competirá en una carrera de Mud Drags con su auto Mexican Power."
         },
         {
-          "inicio": "11:12",
-          "fin": "12:00",
-          "duracion": 48,
+          "inicio": "11:11",
+          "fin": "12:03",
+          "duracion": 52,
           "titulo": "Mexicánicos",
           "genero": "Deportivo",
           "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Jesús Gallo, el CEO de Renault México, invita a Martín a un proyecto irresistible; debe personalizar uno de sus vehículos más emblemáticos de la marca y llevar su sello al extremo, debe inspirarse en el automovilismo de alto desempeño, una pasión que une a los mexicanos."
         },
         {
-          "inicio": "12:00",
-          "fin": "12:50",
-          "duracion": 50,
+          "inicio": "12:03",
+          "fin": "12:56",
+          "duracion": 53,
           "titulo": "Supervivencia al desnudo",
           "genero": "Deportivo",
           "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. En la abrasadora sabana de Guyana, dos superfans luchan contra el calor opresivo y los implacables ataques de insectos. Las temperaturas conducen a una deshidratación severa y obligan a uno de ellos a beber líquidos insalubres."
         },
         {
-          "inicio": "12:50",
-          "fin": "14:19",
-          "duracion": 89,
+          "inicio": "12:56",
+          "fin": "14:31",
+          "duracion": 95,
           "titulo": "Supervivencia al desnudo",
           "genero": "Entretenimientos",
           "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Los participantes se encuentran en las selvas de Panamá. Pero antes de que empiece su desafío de 21 días, deben repensar sus estrategias de supervivencia en término de género."
         },
         {
-          "inicio": "14:19",
-          "fin": "15:52",
-          "duracion": 93,
+          "inicio": "14:31",
+          "fin": "16:06",
+          "duracion": 95,
           "titulo": "Supervivencia al desnudo",
           "genero": "Entretenimientos",
           "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Matt Wright y Gary Golding, expertos en supervivencia, son puestos a prueba por cobras fatales y elefantes territoriales en una zona difícil de África. Pero Matt y Gary no están solos."
         },
         {
-          "inicio": "15:52",
-          "fin": "16:42",
-          "duracion": 50,
+          "inicio": "16:06",
+          "fin": "16:57",
+          "duracion": 51,
           "titulo": "Supervivencia al desnudo",
           "genero": "Entretenimientos",
           "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. El pantano de aguas negras de Florida empuja a un granjero testarudo y a un macho alfa militar de élite hasta sus límites. Amenazados por serpientes venenosas y peligrosos jabalíes sumado a las lluvias torrenciales, los sobrevivientes deben trabajar juntos o fracasar solos."
         },
         {
-          "inicio": "16:42",
-          "fin": "17:50",
-          "duracion": 68,
+          "inicio": "16:57",
+          "fin": "18:06",
+          "duracion": 69,
           "titulo": "Supervivencia al desnudo",
           "genero": "Entretenimientos",
           "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Un hombre australiano y una bióloga estadounidense crean un vínculo íntimo al enfrentarse juntos al desierto de Namibia."
         },
         {
-          "inicio": "17:50",
-          "fin": "18:40",
-          "duracion": 50,
+          "inicio": "18:06",
+          "fin": "19:01",
+          "duracion": 55,
           "titulo": "Supervivencia al desnudo",
           "genero": "Entretenimientos",
           "descripcion": "Esto es la supervivencia del más fuerte a un nivel nunca visto. Cada semana, dos completos extraños, hombre y mujer, se encontrarán aislados y, literalmente, expuestos a uno de los ambientes más extremos del mundo. Cada dúo quedará aislado sin alimentos, agua y ropa. Ellos deben sobrevivir sin ayuda externa durante veintiún días. Cada uno podrá llevar un solo objeto consigo, y los únicos premios serán su orgullo personal y la sensación de triunfo. Wes y Suzänne, dos estrellas de la supervivencia, se enfrentan a la implacable selva ecuatoriana. Pumas agresivos, serpientes venenosas y tormentas constantes hacen que cada paso sea peligroso."
         },
         {
-          "inicio": "18:40",
-          "fin": "20:20",
-          "duracion": 100,
+          "inicio": "19:01",
+          "fin": "20:38",
+          "duracion": 97,
           "titulo": "Supervivencia al desnudo: Apocalípsis",
           "genero": "Entretenimientos",
           "descripcion": "Doce participantes, divididos en cuatro equipos, trabajan para encontrar la manera de salir de un páramo arrasado y apocalíptico. Acechado por mambas negras, leones y cocodrilos, Wes contempla irse. El arco de Teal logra un triunfo. Joe prepara una alarma con alambre y casquillos. El intento de Steven y Frank de convertir láminas de metal en un techo podría acabar desastrosamente."
         },
         {
-          "inicio": "20:20",
-          "fin": "22:00",
-          "duracion": 100,
+          "inicio": "20:38",
+          "fin": "22:17",
+          "duracion": 99,
           "titulo": "Supervivencia al desnudo: Apocalípsis",
           "genero": "Entretenimientos",
           "descripcion": "Doce participantes, divididos en cuatro equipos, trabajan para encontrar la manera de salir de un páramo arrasado y apocalíptico. Wes y Stee se aventuran en aguas llenas de cocodrilos. Teal y Waz usan una mosquitera para atrapar seis tortugas acuáticas. Una ola de calor pone a Frank y Joe al borde de la muerte mientras los médicos evalúan si pueden continuar."
         },
         {
-          "inicio": "22:00",
-          "fin": "23:40",
-          "duracion": 100,
+          "inicio": "22:17",
+          "fin": "23:55",
+          "duracion": 98,
           "titulo": "Supervivencia al desnudo: Apocalípsis",
           "genero": "Entretenimientos",
           "descripcion": "Doce participantes, divididos en cuatro equipos, trabajan para encontrar la manera de salir de un páramo arrasado y apocalíptico. En la última fuente de agua, una jaula abandonada podría ser el único refugio viable. Teal y Frank se alzan con el arco. Un segundo cocodrilo pone nervioso a Wes."
         },
         {
-          "inicio": "23:40",
-          "fin": "01:20",
-          "duracion": 100,
+          "inicio": "23:55",
+          "fin": "01:34",
+          "duracion": 99,
           "titulo": "Supervivencia al desnudo: Apocalípsis",
           "genero": "Entretenimientos",
           "descripcion": "Doce participantes, divididos en cuatro equipos, trabajan para encontrar la manera de salir de un páramo arrasado y apocalíptico. A días del final, la caída en picada de Teal pone en peligro su desafío. Desesperados por comida, los supervivientes usan alambre recuperado para dragar el estanque. Sin rescate, deben escapar del paisaje apocalíptico para regresar a la civilización."
@@ -417,230 +208,318 @@
       ],
       "miercoles": [
         {
-          "inicio": "01:20",
-          "fin": "02:10",
-          "duracion": 50,
+          "inicio": "01:34",
+          "fin": "02:22",
+          "duracion": 48,
           "titulo": "BodyCam by Law&Crime",
           "genero": "Infantil",
           "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. La policía de Arkansas detiene a un hombre que tiene un cuchillo. En Delray Beach, los oficiales deben rescatar a dos niños de su madre que está drogada. En Utah, un invasor ataca a un oficial."
         },
         {
-          "inicio": "02:10",
-          "fin": "02:56",
-          "duracion": 46,
+          "inicio": "02:22",
+          "fin": "03:05",
+          "duracion": 43,
           "titulo": "BodyCam by Law&Crime",
           "genero": "Entretenimientos",
           "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Georgia, los agentes encuentran un automóvil sin señal del conductor, Aaron Davis, quien fue visto por última vez con su mejor amigo Brandon. Brandon parece cooperativo cuando los oficiales allanan su casa, pero cuando sienten juego sucio, sale corriendo."
         },
         {
-          "inicio": "02:56",
-          "fin": "03:42",
-          "duracion": 46,
+          "inicio": "03:05",
+          "fin": "03:49",
+          "duracion": 44,
           "titulo": "BodyCam by Law&Crime",
           "genero": "Entretenimientos",
           "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. La policía de Oceanside persigue a un sospechoso violento tras un tiroteo doméstico. Los agentes también interceptan a un conductor temerario que se dirigía hacia corredores de una carrera de 10 km; y rescatan a los residentes de un incendio en un edificio."
+        },
+        {
+          "inicio": "03:49",
+          "fin": "04:33",
+          "duracion": 44,
+          "titulo": "Mirada policial",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En California, una discusión en un bar desemboca en una situación mortal con rehenes. En Nuevo México, un ladrón dispara contra un oficial antes de darse a la fuga. En Wisconsin, un sospechoso desaparece en un desierto helado después de volcar su auto."
+        },
+        {
+          "inicio": "04:33",
+          "fin": "05:16",
+          "duracion": 43,
+          "titulo": "Mirada policial",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Florida, cuando un ladrón se da a la fuga, atrae a los agentes y a su K-9 a una emboscada mortal. En Wisconsin, una parada de tráfico se convierte en una persecución. Luego, na oficial debe embestir a un sospechoso de frente para sacarlo de la carretera."
+        },
+        {
+          "inicio": "05:16",
+          "fin": "06:00",
+          "duracion": 44,
+          "titulo": "Mirada policial",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Texas, un oficial recibe varios disparos durante una persecución. La carrera continúa mientras los refuerzos intentan localizar al oficial herido. En el estado de Washington, un fugitivo roba varios vehículos, provocando destrucción en las carreteras."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:35",
+          "duracion": 35,
+          "titulo": "Operación Alaska",
+          "genero": "Documental",
+          "descripcion": "Seguimos a un grupo de personas que se disponen a construir increíbles cabañas en áreas escarpadas y remotas en la naturaleza de Alaska. Tres nuevos equipos de construcción llegan y comienzan a trabajar en sus cabañas únicas en el remoto desierto de Alaska. Los cimientos de una cabaña se componen de dos contenedores de envío, y la entrega en la montaña es un verdadero desafío."
+        },
+        {
+          "inicio": "06:35",
+          "fin": "07:19",
+          "duracion": 44,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Dos hermanas llegan al taller desde Puerto Vallarta con las partes de una camioneta Ford de 1949 para que Martín las convierta en un auto nuevo que las chicas regalarán a su padre."
+        },
+        {
+          "inicio": "07:19",
+          "fin": "08:03",
+          "duracion": 44,
+          "titulo": "Extraídos",
+          "genero": "Documental",
+          "descripcion": "Los competidores se enfrentan a condiciones extremas en la naturaleza mientras sus familias observan a través de una transmisión en vivo y pueden decidir su destino negociando el envío de salvavidas esenciales o presionando el botón 'Extraer', eliminando a su familia de la competencia. Once concursantes sin entrenamiento se lanzan a la implacable naturaleza canadiense."
+        },
+        {
+          "inicio": "08:03",
+          "fin": "08:48",
+          "duracion": 45,
+          "titulo": "Mirada Policial",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Indiana, un posible asesinato y secuestro termina en enfrentamiento armado con un sospechoso atrincherado. En Florida, agentes intentan rescatar a un hombre inconsciente atrapado en una lancha fuera de control."
+        },
+        {
+          "inicio": "08:48",
+          "fin": "09:40",
+          "duracion": 52,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. El luchador Místico ama los Mustangs desde pequeño y ahorró durante años hasta que pudo comprar uno. Ahora posee cuatro y quiere personalizar uno del año 2005 y bautizarlo como el Misticmóvil."
+        },
+        {
+          "inicio": "09:40",
+          "fin": "10:31",
+          "duracion": 51,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Martín y su equipo restauran una Bronco de los 90 para cumplir el sueño familiar del actor Pablo Cruz, mientras transforman una Suburban último modelo en una limusina de lujo para Los Cabos."
+        },
+        {
+          "inicio": "10:31",
+          "fin": "11:21",
+          "duracion": 50,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Martín y su equipo convierten un camión ISUZU ELF100 en un 'Vacamión' totalmente funcional y de impacto visual. Además, transforman una Escalade 2006 y un Seat Arona 2021 en carrozas para clientes de Chiapas."
+        },
+        {
+          "inicio": "11:21",
+          "fin": "12:13",
+          "duracion": 52,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Martín y su equipo transforman una Silverado 2024 en un tren turístico para Zacatecas y recrean un auto lunar a partir de un carrito de golf para una experiencia VIP aeroportuaria."
+        },
+        {
+          "inicio": "12:13",
+          "fin": "13:14",
+          "duracion": 61,
+          "titulo": "Supervivencia al desnudo: Brasil",
+          "genero": "Documental",
+          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. Continúan las deserciones. Mientras algunos permanecen solos, otros prefieren migrar en busca de más sobrevivientes. Las diferencias aparecen en algunas duplas, incluso en la pareja. Un participante llega al límite de su paciencia y quiere irse."
+        },
+        {
+          "inicio": "13:14",
+          "fin": "14:14",
+          "duracion": 60,
+          "titulo": "Supervivencia al desnudo: Brasil",
+          "genero": "Entretenimientos",
+          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. La retirada de un participante, altera las circunstancias de los supervivientes, formandose un nuevo trío, a medida que continúa el desafío. Mientras tanto, algunos concursantes tienen dificultades por la escasez de recurso, en cambio, otros logran una captura considerable. Por otra parte, un romance incipiente se enfría y las tensiones en el campamento se intensifican."
+        },
+        {
+          "inicio": "14:14",
+          "fin": "15:13",
+          "duracion": 59,
+          "titulo": "Supervivencia al desnudo: Brasil",
+          "genero": "Entretenimientos",
+          "descripcion": "Por primera vez, diez brasileños se enfrentan al reto más extremo del planeta. En equipos, un hombre y una mujer intentarán sobrevivir sin comida, agua ni ropa durante 21 días en la inhóspita sabana colombiana. La tensión física que soportan los supervivientes ya es enorme. Para colmo, una gran tormenta pone a prueba la resistencia de los participantes y la de sus refugios."
+        },
+        {
+          "inicio": "15:13",
+          "fin": "16:05",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Sudáfrica, a doce mil kilómetros de Francia, Patrick y Gabrielle deberán sobrevivir durante veintiún días en condiciones climáticas extremas."
+        },
+        {
+          "inicio": "16:05",
+          "fin": "16:57",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Colombia, dos desconocidos tendrán que enfrentarse a la especie animal más venenosa del planeta, en condiciones climáticas desafiantes. ¿Podrán afrontar este entorno hostil, abandonados y desnudos?"
+        },
+        {
+          "inicio": "16:57",
+          "fin": "17:50",
+          "duracion": 53,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Croacia, dos participantes se enfrentarán a uno de los bosques más inhóspitos de Europa. Con condiciones climáticas adversas y rodeados de grandes depredadores. ¿Lograrán sobrevivir?"
+        },
+        {
+          "inicio": "17:50",
+          "fin": "18:42",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. Emmanuelle, de 34 años y Kevin, de 26 años, no se conocen, pero quieren intentar juntos una experiencia extrema: sobrevivir tres semanas en el corazón de la selva colombiana, donde el peligro es omnipresente."
+        },
+        {
+          "inicio": "18:42",
+          "fin": "19:33",
+          "duracion": 51,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Colombia, dos desconocidos tendrán que enfrentarse a las especies más peligrosas de animales, y a condiciones climáticas muy adversas. ¿Lo lograrán?"
+        },
+        {
+          "inicio": "19:33",
+          "fin": "20:23",
+          "duracion": 50,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Sudáfrica, dos participantes franceses tendrán que sobrevivir a los desafíos meteorológicos y el peligro de los animales salvajes de la sabana africana."
+        },
+        {
+          "inicio": "20:23",
+          "fin": "21:15",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Sudáfrica, a doce mil kilómetros de Francia, Patrick y Gabrielle deberán sobrevivir durante veintiún días en condiciones climáticas extremas."
+        },
+        {
+          "inicio": "21:15",
+          "fin": "22:06",
+          "duracion": 51,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Colombia, dos desconocidos tendrán que enfrentarse a la especie animal más venenosa del planeta, en condiciones climáticas desafiantes. ¿Podrán afrontar este entorno hostil, abandonados y desnudos?"
+        },
+        {
+          "inicio": "22:06",
+          "fin": "22:58",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Croacia, dos participantes se enfrentarán a uno de los bosques más inhóspitos de Europa. Con condiciones climáticas adversas y rodeados de grandes depredadores. ¿Lograrán sobrevivir?"
+        },
+        {
+          "inicio": "22:58",
+          "fin": "23:50",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. Emmanuelle, de 34 años y Kevin, de 26 años, no se conocen, pero quieren intentar juntos una experiencia extrema: sobrevivir tres semanas en el corazón de la selva colombiana, donde el peligro es omnipresente."
+        },
+        {
+          "inicio": "23:50",
+          "fin": "00:42",
+          "duracion": 52,
+          "titulo": "Naked and Afraid France",
+          "genero": "Entretenimientos",
+          "descripcion": "Cada semana, un par de desconocidos se enfrentará al último desafío de supervivencia: sobrevivir juntos durante 21 días en algunos de los entornos más duros del mundo, sin comida, sin agua, sin herramientas y sin ropa. En el norte de Sudáfrica, dos participantes franceses deberán sobrevivir a los desafíos meteorológicos y el peligro de los animales salvajes en la sabana africana."
         }
       ],
-      "jueves": [],
+      "jueves": [
+        {
+          "inicio": "00:42",
+          "fin": "01:32",
+          "duracion": 50,
+          "titulo": "Contrabando en la frontera",
+          "genero": "Cine",
+          "descripcion": "Siga el trabajo de la agencia de Aduanas y Protección Fronteriza de Estados Unidos, cuyo trabajo es defender la frontera y evitar que terroristas, drogas y armas ilegales ingresen al país. Se encuentra metanfetamina escondida dentro de un camión lleno de brócoli congelado y se sorprende a un hombre contrabandeando pastillas. Además, un viajero intenta cruzar la frontera con un trofeo de venado y se detiene a un ciudadano estadounidense ebrio."
+        },
+        {
+          "inicio": "01:32",
+          "fin": "02:18",
+          "duracion": 46,
+          "titulo": "Contrabando en la frontera",
+          "genero": "Cine",
+          "descripcion": "Siga el trabajo de la agencia de Aduanas y Protección Fronteriza de Estados Unidos, cuyo trabajo es defender la frontera y evitar que terroristas, drogas y armas ilegales ingresen al país. El cartel intenta colar un último envío por la frontera antes de la medianoche. Los agentes descubren una entrega que no es lo que parece. Además, a una mujer le encuentran una estatua de la Santa Muerte, indicando que puede tener conexiones con un cártel."
+        },
+        {
+          "inicio": "02:18",
+          "fin": "03:03",
+          "duracion": 45,
+          "titulo": "BodyCam by Law&Crime",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. La policía debe irrumpir en un apartamento para salvar la vida de dos mujeres, mientras el atacante con un machete lleva a los agentes a una peligrosa persecución. En Wisconsin, una tormenta de invierno provoca un choque de varios vehículos."
+        },
+        {
+          "inicio": "03:03",
+          "fin": "03:47",
+          "duracion": 44,
+          "titulo": "BodyCam by Law&Crime",
+          "genero": "Infantil",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. La policía de Arkansas detiene a un hombre que tiene un cuchillo. En Delray Beach, los oficiales deben rescatar a dos niños de su madre que está drogada. En Utah, un invasor ataca a un oficial."
+        },
+        {
+          "inicio": "03:47",
+          "fin": "04:31",
+          "duracion": 44,
+          "titulo": "BodyCam by Law&Crime",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Georgia, los agentes encuentran un automóvil sin señal del conductor, Aaron Davis, quien fue visto por última vez con su mejor amigo Brandon. Brandon parece cooperativo cuando los oficiales allanan su casa, pero cuando sienten juego sucio, sale corriendo."
+        },
+        {
+          "inicio": "04:31",
+          "fin": "05:15",
+          "duracion": 44,
+          "titulo": "BodyCam by Law&Crime",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. La policía de Oceanside persigue a un sospechoso violento tras un tiroteo doméstico. Los agentes también interceptan a un conductor temerario que se dirigía hacia corredores de una carrera de 10 km; y rescatan a los residentes de un incendio en un edificio."
+        },
+        {
+          "inicio": "05:15",
+          "fin": "06:00",
+          "duracion": 45,
+          "titulo": "Mirada policial",
+          "genero": "Entretenimientos",
+          "descripcion": "En el 2016, la policía metropolitana de Londres puso en funcionamiento veinte mil cámaras que se pueden llevar sobre el cuerpo. Durante los seis meses siguientes, la policía de Surrey implementó mil doscientos cámaras para sus oficiales, y cerca del final de año, la mayor parte de los oficiales de policía del Reino Unido tendrían acceso a una. Esto también sucede en Estados Unidos, Australia y muchos lugares de Europa, que ya usan estas cámaras para captar crímenes. En Wisconsin, un ladrón esposado escapa de la custodia policial en una patrulla y se esconde. En Oklahoma, una simple conversación termina en tiroteo en una gasolinera con un oficial caído."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:44",
+          "duracion": 44,
+          "titulo": "Operación Alaska",
+          "genero": "Documental",
+          "descripcion": "Seguimos a un grupo de personas que se disponen a construir increíbles cabañas en áreas escarpadas y remotas en la naturaleza de Alaska. Los 9000 kilogramos de material de Dave y Hans llegan a la costa ilesos. Luego, Adam Tschappat hace un trabajo de precisión para su cabaña en las montañas Wrangell."
+        },
+        {
+          "inicio": "06:44",
+          "fin": "07:28",
+          "duracion": 44,
+          "titulo": "Mexicánicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Muestra los retos de ingeniería y creatividad a los que se enfrenta el reconocido restaurador y mecánico mexicano Martín Vaca y su equipo, quienes llevan más de 50 años construyendo los autos más increíbles del mundo. Después de haber sido expositor en 2013 en la NDHA de Austin, Texas, Martín siente que este es su momento para volver a exponer en Estados Unidos y mostrarle al mercado mundial lo que es capaz de hacer en el rubro de las carrozas."
+        },
+        {
+          "inicio": "07:28",
+          "fin": "08:12",
+          "duracion": 44,
+          "titulo": "Extraídos",
+          "genero": "Documental",
+          "descripcion": "Los competidores se enfrentan a condiciones extremas en la naturaleza mientras sus familias observan a través de una transmisión en vivo y pueden decidir su destino negociando el envío de salvavidas esenciales o presionando el botón 'Extraer', eliminando a su familia de la competencia. Quedan diez familias mientras la supervivencia en la naturaleza se vuelve más brutal y el juego en el cuartel general se vuelve más despiadado."
+        }
+      ],
       "viernes": [],
       "sabado": [],
       "domingo": []
     },
     "natgeo": {
-      "lunes": [
-        {
-          "inicio": "01:19",
-          "fin": "02:19",
-          "duracion": 60,
-          "titulo": "Alerta aeropuerto",
-          "genero": "Deportivo",
-          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. La policía antidrogas debe descubrir si tres pasajeras que intentan viajar a África en distintos vuelos están intentando transportar cocaína o sus sospechas se deben a un malentendido. Además, los agentes tienen la misión de revelar qué esconde en un curioso y tierno souvenir una pareja de supuestos recién casados que pretende viajar a Portugal. Mientras tanto, en el área de migraciones, los oficiales deben decidir si permitir el ingreso al país a una joven pareja que dice viajar para visitar a un familiar cercano y a un joven etíope con sospechosos hábitos de viaje."
-        },
-        {
-          "inicio": "02:19",
-          "fin": "03:19",
-          "duracion": 60,
-          "titulo": "Alerta aeropuerto",
-          "genero": "Serie / Ficción",
-          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. En este episodio, la policía antidrogas se prepara para un gran golpe contra las mafias del narcotráfico, mientras la Unidad Investigativa de Fronteras debe descubrir la verdadera identidad de un inquietante forastero. Los oficiales de vigilancia de las tiendas libres de impuestos buscan desenmascarar a un joven ladrón, mientras los agentes de fronteras enfrentan una misión prácticamente imposible."
-        },
-        {
-          "inicio": "03:19",
-          "fin": "04:04",
-          "duracion": 45,
-          "titulo": "Mayday: catástrofes aéreas",
-          "genero": "Documental",
-          "descripcion": "Conoce las historias de personas que han sufrido accidentes aéreos, sus familiares y los investigadores de seguridad que estudian las causas de estos desastres. Entre ellas están un error del piloto, un incendio en pleno vuelo o falta de mantenimiento. Al aterrizar en uno de los aeropuertos más desafiantes del mundo, un avión de pasajeros llega como si fuera un avión de combate, se sale de la pista y estalla en llamas."
-        },
-        {
-          "inicio": "04:04",
-          "fin": "04:51",
-          "duracion": 47,
-          "titulo": "Secreto en los océanos",
-          "genero": "Documental",
-          "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. En la antigüedad, el Mediterráneo fue el hogar de algunas de las civilizaciones más grandes que el mundo haya visto. Los datos científicos, combinados con gráficos digitales, pueden descubrir los misterios sobre el ascenso y la caída de los minoicos, griegos, cartagineses y los poderosos romanos, mientras que revelan las poderosas fuerzas naturales que operan en esta región única."
-        },
-        {
-          "inicio": "04:51",
-          "fin": "05:35",
-          "duracion": 44,
-          "titulo": "Solo contra el mundo: Hazen Audel",
-          "genero": "Documental",
-          "descripcion": "Hazen Audel, un apasionado de la aventura y la naturaleza, recorre desde la implacable selva de Papúa Nueva Guinea hasta el intenso invierno del norte de Europa para demostrar cómo las antiguas técnicas de supervivencia pueden marcar la diferencia entre vivir o morir. En las selvas del sureste de Asia, Hazen debe hacer uso de las temerarias técnicas de los pescadores de las tierras bajas de Laos para meterse en el corazón de imponentes cataratas y pescar en los peligrosísimos rápidos. Para llegar a esos ricos lugares de pesca, debe atravesar remolinos, trepar árboles llenos de serpientes y atravesar densas selvas plagadas de insectos. En el lugar de pesca, debe realizar una de las actividades más peligrosas: atravesar por la cuerda floja una torrentosa corriente."
-        },
-        {
-          "inicio": "05:35",
-          "fin": "06:19",
-          "duracion": 44,
-          "titulo": "Alerta aeropuerto",
-          "genero": "Deportivo",
-          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. La policía antidrogas debe descubrir si tres pasajeras que intentan viajar a África en distintos vuelos están intentando transportar cocaína o sus sospechas se deben a un malentendido. Además, los agentes tienen la misión de revelar qué esconde en un curioso y tierno souvenir una pareja de supuestos recién casados que pretende viajar a Portugal. Mientras tanto, en el área de migraciones, los oficiales deben decidir si permitir el ingreso al país a una joven pareja que dice viajar para visitar a un familiar cercano y a un joven etíope con sospechosos hábitos de viaje."
-        },
-        {
-          "inicio": "06:19",
-          "fin": "07:00",
-          "duracion": 41,
-          "titulo": "Hacia lo desconocido",
-          "genero": "Documental",
-          "descripcion": "Un vistazo dentro de las mentes de los atletas de aventura de élite a través de historias transformadoras sobre el miedo, la pérdida personal y la madre naturaleza. Gerd Serrasolses reflexiona sobre una misión de kayak en la que casi se ahoga, compartiendo cómo logra equilibrar los riesgos al mismo tiempo que se convierte en padre."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "07:59",
-          "duracion": 59,
-          "titulo": "Ciudades encontradas con Albert Lin",
-          "genero": "Entretenimientos",
-          "descripcion": "Lin trabaja con arqueólogos sobre el terreno para descubrir y recrear mundos no excavados que aún están ocultos bajo la tierra. En el desierto de Sudán, Albert Lin busca la capital perdida de un reino de guerreros que llegó a conquistar y gobernar el poderoso imperio de Egipto."
-        },
-        {
-          "inicio": "07:59",
-          "fin": "08:54",
-          "duracion": 55,
-          "titulo": "Tesoros perdidos de Egipto",
-          "genero": "Documental",
-          "descripcion": "La serie invita a adentrarse en el misterioso Egipto, a través del trabajo que realizan en la actualidad varios equipos internacionales de egiptólogos, repartidos en diferentes proyectos enclavados en uno los lugares con mayor interés para la arqueología. Los arqueólogos van, nuevamente, tras la pista de Tutankamón. Para reunir su historia, investigarán su tumba en búsqueda de los secretos que los primeros exploradores no vieron. Cerca de su sitio de excavación, encontrarán evidencia de un templo, que él mismo restauró, para venerar al dios cocodrilo, Sobek. Además, debajo de una misteriosa fortaleza en el desierto del este, descubrirán pistas sobre cómo Tutankamón consiguió suficiente oro como para llenar su tumba de tesoros."
-        },
-        {
-          "inicio": "08:54",
-          "fin": "09:58",
-          "duracion": 64,
-          "titulo": "Secreto en los océanos",
-          "genero": "Documental",
-          "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. El intento español de conquista aInglaterra fracasa al derrotar a la armada. Revelamos cómo los ingleses robaron tecnología de la nave para construir su propio imperio."
-        },
-        {
-          "inicio": "09:58",
-          "fin": "10:58",
-          "duracion": 60,
-          "titulo": "Ciudades encontradas con Albert Lin",
-          "genero": "Documental",
-          "descripcion": "Lin trabaja con arqueólogos sobre el terreno para descubrir y recrear mundos no excavados que aún están ocultos bajo la tierra. Albert Lin explora las montañas de Perú en busca de la ciudad perdida de los Chachapoya, o guerreros de las nubes, cuyo legado fue prácticamente eliminado de la historia por los Incas."
-        },
-        {
-          "inicio": "10:58",
-          "fin": "12:00",
-          "duracion": 62,
-          "titulo": "Mayday: catástrofes aéreas",
-          "genero": "Deportivo",
-          "descripcion": "Conoce las historias de personas que han sufrido accidentes aéreos, sus familiares y los investigadores de seguridad que estudian las causas de estos desastres. Entre ellas están un error del piloto, un incendio en pleno vuelo o falta de mantenimiento. Un helicóptero que transporta trabajadores petroleros a una plataforma de perforación se estrella contra el océano en la costa de Terranova. Un hombre sobrevive y en cuestión de horas, el equipo de rescate ha comenzado a encontrar a las víctimas y los restos destrozados en el océano. Los investigadores recopilan las pistas y finalmente revelan una falla fatal en el diseño del S-92."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "Alerta aeropuerto",
-          "genero": "Entretenimientos",
-          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Los policías revisan un equipaje en busca de una carga ilegal, mientras entre las pocas pertenencias de un joven encuentran un objeto que podría no ser lo que parece y llevan una búsqueda contra reloj para detener dos posibles ilícitos."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:01",
-          "duracion": 61,
-          "titulo": "Gordon Ramsay: sabores extremos",
-          "genero": "Entretenimientos",
-          "descripcion": "El chef Gordon Ramsay viaja a algunos de los lugares más increíbles y remotos de la Tierra en busca de inspiración culinaria, aventuras épicas y experiencias culturales que nunca olvidará. Gordon descubre la riqueza del patrimonio y los sabores de Jordania, desde el verde norte hasta el desierto de Wadi Rum al sur. Prepara café con un beduino, pastoreará ovejas por calles concurridas y aprenderá de varias mujeres jordanas muy difíciles de impresionar. Luego deberá competir contra la chef local María Haddad para impresionar a los príncipes de Petra."
-        },
-        {
-          "inicio": "14:01",
-          "fin": "15:01",
-          "duracion": 60,
-          "titulo": "Salvajemente famosos",
-          "genero": "Deportivo",
-          "descripcion": "El mundialmente famoso aventurero y experto en supervivencia Bear Grylls lleva a una celebridad a un fin de semana de aventura en la naturaleza. Los episodios son muy variados y van desde practicar paracaidismo en las montañas de Catskill hasta hacerle frente a los vientos y las lluvias torrenciales de Escocia. Y, como para asegurarse de que los famosos salgan de su área de confort, Grylls los invitó a pasar una noche al aire libre en un lugar rudimentario, sin ninguno de los lujos a los que seguramente están acostumbrados. El actor y estrella de fútbol americano, Terry Crews, acompaña a Bear Grylls en una épica travesía por Islandia. Bajarán a una montaña en heli-ski por una cuesta volcánica evitando generar una avalancha. 'Supervivencia' será el nombre del juego para el exdeportista al intentar atravesar una crecida de aguas gélidas en busca de un refugio para no sufrir de hipotermia. Pero nada lo preparará para ser lanzado de un aeroplano a 3700 metros de altura."
-        },
-        {
-          "inicio": "15:01",
-          "fin": "16:01",
-          "duracion": 60,
-          "titulo": "Solo contra el mundo: Hazen Audel",
-          "genero": "Documental",
-          "descripcion": "Hazen Audel, un apasionado de la aventura y la naturaleza, recorre desde la implacable selva de Papúa Nueva Guinea hasta el intenso invierno del norte de Europa para demostrar cómo las antiguas técnicas de supervivencia pueden marcar la diferencia entre vivir o morir. Hazen Audel enfrenta un desafío épico de supervivencia, al buscar cazadores en lo alto de la meseta de Bolaven, en la cuenca del Mekong."
-        },
-        {
-          "inicio": "16:01",
-          "fin": "17:02",
-          "duracion": 61,
-          "titulo": "Mayday: catástrofes aéreas",
-          "genero": "Documental",
-          "descripcion": "Conoce las historias de personas que han sufrido accidentes aéreos, sus familiares y los investigadores de seguridad que estudian las causas de estos desastres. Entre ellas están un error del piloto, un incendio en pleno vuelo o falta de mantenimiento. Para salvar a un avión de pasajeros con rehenes búlgaros será necesario convencer a los violentos secuestradores de que sus exigencias ya fueron cumplidas antes de que el avión se quede sin combustible."
-        },
-        {
-          "inicio": "17:02",
-          "fin": "17:59",
-          "duracion": 57,
-          "titulo": "Secreto en los océanos",
-          "genero": "Documental",
-          "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. Ocultos en los océanos, lagos y ríos de Estados Unidos hay restos de naufragios que revelarán los secretos del ascenso al poder de la mafia estadounidense en la década de 1920."
-        },
-        {
-          "inicio": "17:59",
-          "fin": "19:00",
-          "duracion": 61,
-          "titulo": "Ciudades encontradas con Albert Lin",
-          "genero": "Documental",
-          "descripcion": "Lin trabaja con arqueólogos sobre el terreno para descubrir y recrear mundos no excavados que aún están ocultos bajo la tierra. Albert Lin explora las montañas de Perú en busca de la ciudad perdida de los Chachapoya, o guerreros de las nubes, cuyo legado fue prácticamente eliminado de la historia por los Incas."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "19:58",
-          "duracion": 58,
-          "titulo": "Tesoros perdidos de Egipto",
-          "genero": "Serie / Ficción",
-          "descripcion": "La serie invita a adentrarse en el misterioso Egipto, a través del trabajo que realizan en la actualidad varios equipos internacionales de egiptólogos, repartidos en diferentes proyectos enclavados en uno los lugares con mayor interés para la arqueología. Los arqueólogos investigan la evolución de las estructuras más emblemáticas del antiguo Egipto, las pirámides, para explicar por qué nacen como simples monumentos y se convierten, en menos de cien años, en una de las maravillas del mundo. Mientras un equipo busca la cámara funeraria de un rey en el corazón de una pirámide en ruinas de 4500 años de antigüedad, otro experto explora una misteriosa tumba cercana a la primera pirámide del mundo."
-        },
-        {
-          "inicio": "19:58",
-          "fin": "21:00",
-          "duracion": 62,
-          "titulo": "Alerta aeropuerto",
-          "genero": "Entretenimientos",
-          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Un difícil caso mantiene en vilo al Comando Antinarcóticos cuando dos pasajeros que dicen ser hermanos, son detenidos al descubrirse que ingirieron cápsulas con estupefacientes, pero uno de los sospechosos no se los deja tan fácil. Luego, los oficiales frustran los intentos de dos personas que intentan abordar el mismo vuelo, con destino a París: un muchacho con más de un kilogramo y medio de cocaína y un hombre que lleva casi quince. Por otra parte, los policías examinan el equipaje de un posible pasante, que está en leve estado de ebriedad, y en Migraciones los oficiales son testigos de un dramático caso, cuando se descubre que una mujer intenta sacar a sus hijos del país con un permiso falso, y debe ser separada de sus pequeños. Por último, en el sector de cargas, los agentes revisan exhaustivamente un cargamento sospechoso, de más de noventa cajas de plantas aromáticas."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "22:04",
-          "duracion": 64,
-          "titulo": "Contrabandistas con Mariana van Zeller",
-          "genero": "Entretenimientos",
-          "descripcion": "Explora el complejo y a menudo peligroso funcionamiento interno del inframundo global: redes de contrabando y mercados negros e informales. Mariana se adentra en el mundo de las estafas internacionales para comprender cómo funcionan y conocer a los delincuentes que se encuentran en el corazón de esta industria en auge. Su investigación la lleva desde las calles de Montego Bay hasta los elegantes barrios de Tel Aviv mientras persigue a algunos de los mayores estafadores telefónicos, de lotería y financieros del mundo y descubre por qué los estadounidenses son el blanco perfecto."
-        },
-        {
-          "inicio": "22:04",
-          "fin": "23:05",
-          "duracion": 61,
-          "titulo": "Alerta aeropuerto",
-          "genero": "Deportivo",
-          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Los agentes interceptan a una pasajera sospechosa que viaja junto con su pequeña de cinco años con destino a Barcelona. El personal femenino se encarga de mantener a la niña distraída, mientras se determina que la madre intentaba transportar más de 16 kilogramos de cocaína y debe quedar detenida, mientras su hija viaja sola a España. Luego, los oficiales detienen a un pasajero que pretendía transportar casi 9 kilogramos de cocaína en estado líquido, y reciben una alerta sobre una pasajera que podría intentar dejar el país traficando sustancias ilícitas."
-        },
-        {
-          "inicio": "23:05",
-          "fin": "00:05",
-          "duracion": 60,
-          "titulo": "Traficantes",
-          "genero": "Entretenimientos",
-          "descripcion": "Millones de personas entran a Estados Unidos por los aeropuertos cada año, y entre ellas se esconde un flujo de contrabando con malas intenciones. Defendiendo nuestras fronteras están los hombres y mujeres vigilantes del Departamento de Seguridad Nacional (DHS), cuyas agencias conforman una defensa de tres niveles de los aeropuertos estadounidenses. El DHS no se detendrá ante nada para atrapar a un contrabandista. La Oficina de Aduanas y Protección de Fronteras interroga a un hombre que viajaba desde Panamá ya que sospechan que ha ingerido bolitas de cocaína. Los agentes de Operaciones Aéreas y Marítimas localizan un barco cargado de cocaína con un valor de 51 millones de dólares."
-        }
-      ],
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:05",
@@ -883,256 +762,272 @@
           "titulo": "Secreto en los océanos",
           "genero": "Documental",
           "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. Emocionante evidencia sobre civilizaciones perdidas durante siglos bajo las olas han emergido desde misteriosas pirámides submarinas frente a las costas de Japón, hasta la legendaria ciudad de Atlantis. Sin embargo, ¿son estos antiguos sitios reales o simplemente accidentes de la geología? Al utilizar gráficos avanzados, y la visión de los principales arqueólogos marinos del mundo, puede revelarse la verdad sobre estos sitios."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:14",
+          "duracion": 44,
+          "titulo": "Solo contra el mundo: Hazen Audel",
+          "genero": "Documental",
+          "descripcion": "Hazen Audel, un apasionado de la aventura y la naturaleza, recorre desde la implacable selva de Papúa Nueva Guinea hasta el intenso invierno del norte de Europa para demostrar cómo las antiguas técnicas de supervivencia pueden marcar la diferencia entre vivir o morir. Hazen Audel se embarca en una desafiante misión en solitario que consiste en recorrer una antigua ruta de viaje marítimo hacía remotos campos de pesca conocidos por los nómades de la tribu Bajau, reconocidos como los 'gitanos del mar'."
+        },
+        {
+          "inicio": "04:14",
+          "fin": "04:58",
+          "duracion": 44,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Entretenimientos",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Los policías revisan un equipaje en busca de una carga ilegal, mientras entre las pocas pertenencias de un joven encuentran un objeto que podría no ser lo que parece y llevan una búsqueda contra reloj para detener dos posibles ilícitos."
+        },
+        {
+          "inicio": "04:58",
+          "fin": "05:42",
+          "duracion": 44,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Entretenimientos",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Los traficantes siguen encontrando nuevas formas de tráfico de drogas y la policía de El Dorado deberá estar atenta a todos los detalles, en la revisión de pasajeros, sus equipajes y el correo."
+        },
+        {
+          "inicio": "05:42",
+          "fin": "06:26",
+          "duracion": 44,
+          "titulo": "Traficantes",
+          "genero": "Entretenimientos",
+          "descripcion": "Millones de personas entran a Estados Unidos por los aeropuertos cada año, y entre ellas se esconde un flujo de contrabando con malas intenciones. Defendiendo nuestras fronteras están los hombres y mujeres vigilantes del Departamento de Seguridad Nacional (DHS), cuyas agencias conforman una defensa de tres niveles de los aeropuertos estadounidenses. El DHS no se detendrá ante nada para atrapar a un contrabandista. La Guardia Costera de los Estados Unidos, las Operaciones Aéreas y Marítimas y la Oficina de Investigaciones de Seguridad Nacional unen fuerzas en Florida para perseguir a una presunta red de tráfico de personas. En Texas, la Oficina de Aduanas y Protección Fronteriza de los Estados Unidos inspecciona un camión cargado con materiales de construcción y descubre un cargamento de cocaína ingeniosamente oculto: casi 200 kilos escondidos en rollos de plástico. Y en el Aeropuerto Internacional de Newark, una agente novata de la CBP está ansiosa por llevar a cabo su primera operación antidroga, aunque la sustancia en cuestión no es exactamente lo que esperaba."
+        },
+        {
+          "inicio": "06:26",
+          "fin": "07:00",
+          "duracion": 34,
+          "titulo": "Hacia lo desconocido",
+          "genero": "Documental",
+          "descripcion": "Un vistazo dentro de las mentes de los atletas de aventura de élite a través de historias transformadoras sobre el miedo, la pérdida personal y la madre naturaleza. Justine Dupont, una gran surfista, se prepara para enfrentarse a las mayores olas de su vida. Sin embargo, deberá enfrentarse al miedo y al enorme riesgo para conseguirlo."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:59",
+          "duracion": 59,
+          "titulo": "Ciudades perdidas con Albert Lin",
+          "genero": "Documental",
+          "descripcion": "Con la combinación perfecta entre tecnología y ciencia, el aventurero Albert Lin explora sitios arqueológicos de una manera novedosa con imágenes sorprendentes para descubrir misterios del pasado. El explorador y científico Albert Lin viaja a Acre, Israel, en busca de los tesoros perdidos de los misteriosos Caballeros Templarios."
+        },
+        {
+          "inicio": "07:59",
+          "fin": "08:54",
+          "duracion": 55,
+          "titulo": "Tesoros perdidos de Egipto",
+          "genero": "Serie / Ficción",
+          "descripcion": "La serie invita a adentrarse en el misterioso Egipto, a través del trabajo que realizan en la actualidad varios equipos internacionales de egiptólogos, repartidos en diferentes proyectos enclavados en uno los lugares con mayor interés para la arqueología. Los arqueólogos investigan uno de los grandes misterios del antiguo Egipto: las momias. Los equipos excavan tumbas y logran nuevos e impactantes descubrimientos."
+        },
+        {
+          "inicio": "08:54",
+          "fin": "09:52",
+          "duracion": 58,
+          "titulo": "Secreto en los océanos",
+          "genero": "Infantil",
+          "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. Secreto en los Océanos realiza el primer estudio preciso en 3D de una caverna tailandesa, donde se planeo una misión de vida o muerte para salvar a 12 niños de la cueva inundada."
+        },
+        {
+          "inicio": "09:52",
+          "fin": "10:52",
+          "duracion": 60,
+          "titulo": "Ciudades encontradas con Albert Lin",
+          "genero": "Entretenimientos",
+          "descripcion": "Lin trabaja con arqueólogos sobre el terreno para descubrir y recrear mundos no excavados que aún están ocultos bajo la tierra. El explorador Albert Lin visita Israel en busca de rastros de la civilización cananea, un pueblo misterioso que sobrevivió al apocalipsis bíblico."
+        },
+        {
+          "inicio": "10:52",
+          "fin": "11:52",
+          "duracion": 60,
+          "titulo": "Mayday: catástrofes aéreas",
+          "genero": "Documental",
+          "descripcion": "Conoce las historias de personas que han sufrido accidentes aéreos, sus familiares y los investigadores de seguridad que estudian las causas de estos desastres. Entre ellas están un error del piloto, un incendio en pleno vuelo o falta de mantenimiento. El vuelo 470 de Mozambique Airlines desaparece del radar cuando se dirige a Luanda, Angola. Unos guardabosques en Namibia finalmente descubren los restos que dan la primera pista importante, tras descartar posibles causas, los investigadores llegan a una conclusión escalofriante."
+        },
+        {
+          "inicio": "11:52",
+          "fin": "12:54",
+          "duracion": 62,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Deportivo",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Un joven capta la atención de los agentes al transportar como único equipaje el estuche de un instrumento musical, mientras el grupo extranjería investiga si un hombre que deambula hace días por el aeropuerto está cometiendo un delito."
+        },
+        {
+          "inicio": "12:54",
+          "fin": "13:55",
+          "duracion": 61,
+          "titulo": "Gordon Ramsay: sabores extremos",
+          "genero": "Entretenimientos",
+          "descripcion": "El chef Gordon Ramsay viaja a algunos de los lugares más increíbles y remotos de la Tierra en busca de inspiración culinaria, aventuras épicas y experiencias culturales que nunca olvidará. Gordon explora la impresionante costa irlandesa de Connemara, en busca de cangrejos, cordero fresco, ostras, orejas de mar y algas. Luego, se enfrenta a su antigua alumna, la chef Anna Haugh, en los emblemáticos acantilados de Moher."
+        },
+        {
+          "inicio": "13:55",
+          "fin": "14:55",
+          "duracion": 60,
+          "titulo": "Salvajemente famosos",
+          "genero": "Cine",
+          "descripcion": "El mundialmente famoso aventurero y experto en supervivencia Bear Grylls lleva a una celebridad a un fin de semana de aventura en la naturaleza. Los episodios son muy variados y van desde practicar paracaidismo en las montañas de Catskill hasta hacerle frente a los vientos y las lluvias torrenciales de Escocia. Y, como para asegurarse de que los famosos salgan de su área de confort, Grylls los invitó a pasar una noche al aire libre en un lugar rudimentario, sin ninguno de los lujos a los que seguramente están acostumbrados. Bear Grylls y Danica Patrick se internan en el desierto de Moab para una aventura llena de adrenalina y acción. Juntos enfrentan criaturas ponzoñosas, empinados peñascos ¡y el calor más sofocante! en su recorrido por un territorio extremadamente inhóspito. Pero nada se compara con el desafío final que llevará a Danica Patrick hasta el límite."
+        },
+        {
+          "inicio": "14:55",
+          "fin": "15:57",
+          "duracion": 62,
+          "titulo": "Solo contra el mundo: Hazen Audel",
+          "genero": "Documental",
+          "descripcion": "Hazen Audel, un apasionado de la aventura y la naturaleza, recorre desde la implacable selva de Papúa Nueva Guinea hasta el intenso invierno del norte de Europa para demostrar cómo las antiguas técnicas de supervivencia pueden marcar la diferencia entre vivir o morir. Hazen Audel se une a temerarios pescadores y se enfrenta a las aguas más salvajes del Mekong en un legendario desafío de pesca que pone broche de oro a su épico viaje de supervivencia."
+        },
+        {
+          "inicio": "15:57",
+          "fin": "16:57",
+          "duracion": 60,
+          "titulo": "Mayday: catástrofes aéreas",
+          "genero": "Documental",
+          "descripcion": "Conoce las historias de personas que han sufrido accidentes aéreos, sus familiares y los investigadores de seguridad que estudian las causas de estos desastres. Entre ellas están un error del piloto, un incendio en pleno vuelo o falta de mantenimiento. La evidencia de la desaparición del vuelo 804 de EgyptAir lleva a los investigadores a crear diferentes teorías sobre las posibles causas de la caída en espiral del avión en el Mediterráneo."
+        },
+        {
+          "inicio": "16:57",
+          "fin": "17:57",
+          "duracion": 60,
+          "titulo": "Secreto en los océanos",
+          "genero": "Documental",
+          "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. La búsqueda de un legendario barco fantasma en Alaska revela un territorio de Estados Unidos que se conocía como la América rusa."
+        },
+        {
+          "inicio": "17:57",
+          "fin": "18:59",
+          "duracion": 62,
+          "titulo": "Ciudades encontradas con Albert Lin",
+          "genero": "Entretenimientos",
+          "descripcion": "Lin trabaja con arqueólogos sobre el terreno para descubrir y recrear mundos no excavados que aún están ocultos bajo la tierra. El explorador Albert Lin visita Israel en busca de rastros de la civilización cananea, un pueblo misterioso que sobrevivió al apocalipsis bíblico."
+        },
+        {
+          "inicio": "18:59",
+          "fin": "19:58",
+          "duracion": 59,
+          "titulo": "Tesoros perdidos de Egipto",
+          "genero": "Serie / Ficción",
+          "descripcion": "La serie invita a adentrarse en el misterioso Egipto, a través del trabajo que realizan en la actualidad varios equipos internacionales de egiptólogos, repartidos en diferentes proyectos enclavados en uno los lugares con mayor interés para la arqueología. Los arqueólogos investigan el surgimiento de los primeros faraones de Egipto y cómo transformaron comunidades dispersas en un poderoso imperio. Las excavaciones revelan los orígenes del poder real, desde la unificación de las Dos Tierras hasta la construcción de los primeros monumentos de Egipto. A medida que se reconstruyen las pruebas, descubrimos cómo hicieron estos primeros gobernantes para dar forma a una civilización que perduraría durante milenios."
+        },
+        {
+          "inicio": "19:58",
+          "fin": "21:00",
+          "duracion": 62,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Entretenimientos",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. El Comando Antinarcóticos detiene a un joven y otra pasajera que viajan a México y portan falsos productos capilares que, en realidad, contienen cocaína líquida camuflada, y los agentes se preguntan si ambos fueron reclutados por la misma organización criminal. A su vez, una pasajera holandesa es detenida con un cargamento de cocaína, en un tenso procedimiento cuya dificultad se incrementa por la barrera del idioma. Mientras tanto, en Migraciones, un pasajero rumano que llega desde España, y dice venir a visitar a su novia colombiana, resulta sospechoso para las autoridades y podría ser enviado de regreso a Europa. Y otro caso atípico se presenta para los funcionarios, cuando a El Dorado llegan tres misteriosos pescadores colombianos."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "22:01",
+          "duracion": 61,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Deportivo",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. En este episodio, los agentes de la policía antinarcóticos del Aeropuerto Internacional El Dorado continúan su lucha para garantizar la seguridad del aeropuerto y frenar intentos de narcotráfico. En esta ocasión, detienen a un hombre que afirma haber sido engañado por una mujer a la que conoció a través de las redes sociales y que le pidió que transportara un maletín a España, sin sospechar que ocultaba un cargamento de cocaína. En el sector de Correos, interceptan el envío a África de una silla odontológica que resulta estar repleta de cocaína de alta pureza. Además, desbaratan otro intento de narcotráfico, cuando descubren que un envase de vino aparentemente normal tiene un ingenioso doble fondo con cocaína líquida. Y también, los funcionarios de migraciones deben impedir el viaje de un pasajero que tiene una orden de captura internacional por homicidio."
+        },
+        {
+          "inicio": "22:01",
+          "fin": "23:01",
+          "duracion": 60,
+          "titulo": "Traficantes",
+          "genero": "Entretenimientos",
+          "descripcion": "Millones de personas entran a Estados Unidos por los aeropuertos cada año, y entre ellas se esconde un flujo de contrabando con malas intenciones. Defendiendo nuestras fronteras están los hombres y mujeres vigilantes del Departamento de Seguridad Nacional (DHS), cuyas agencias conforman una defensa de tres niveles de los aeropuertos estadounidenses. El DHS no se detendrá ante nada para atrapar a un contrabandista. Los agentes de Operaciones Aéreas y Marítimas de Puerto Rico hunden una red de contrabando submarina en San Diego. La Oficina de Investigaciones de Seguridad Nacional clausura un túnel cavado por un cártel para pasar por debajo de la frontera, y los perros policía de la Oficina de Aduanas y Protección de Fronteras hallan drogas en un automóvil."
+        },
+        {
+          "inicio": "23:01",
+          "fin": "00:02",
+          "duracion": 61,
+          "titulo": "Bombardeo en Oklahoma: la revelación",
+          "genero": "Documental",
+          "descripcion": "Un documental con los acontecimientos que rodearon el atentado de Oklahoma City en 1995, rastreando sus raíces en el sentimiento antigubernamental y examinando su impacto duradero. El 19 de abril de 1995 comienza como un día cualquiera en Oklahoma City, hasta que una bomba explota fuera del edificio federal. Los ciudadanos se sumergen en el pánico mientras los socorristas corren contra el reloj para salvar a quienes quedaron atrapados. Por su parte, los medios buscan respuestas y el FBI comienza lo que será la mayor investigación de su historia."
         }
       ],
-      "jueves": [],
+      "jueves": [
+        {
+          "inicio": "00:02",
+          "fin": "01:02",
+          "duracion": 60,
+          "titulo": "Gordon Ramsay: sabores extremos",
+          "genero": "Entretenimientos",
+          "descripcion": "El chef Gordon Ramsay viaja a algunos de los lugares más increíbles y remotos de la Tierra en busca de inspiración culinaria, aventuras épicas y experiencias culturales que nunca olvidará. Gordon explora los impresionantes Cayos de Florida, donde los lugareños lo desafían a adoptar el estilo de vida de la República de Concha. En su camino, atravesará el mar, recibirá varios consejos y se acercará a las langostas, los cangrejos y los peces, mientras se prepara para conocer a Paul Menta, el audaz chef y destilador de ron."
+        },
+        {
+          "inicio": "01:02",
+          "fin": "02:02",
+          "duracion": 60,
+          "titulo": "Salvajemente famosos",
+          "genero": "Cine",
+          "descripcion": "El mundialmente famoso aventurero y experto en supervivencia Bear Grylls lleva a una celebridad a un fin de semana de aventura en la naturaleza. Los episodios son muy variados y van desde practicar paracaidismo en las montañas de Catskill hasta hacerle frente a los vientos y las lluvias torrenciales de Escocia. Y, como para asegurarse de que los famosos salgan de su área de confort, Grylls los invitó a pasar una noche al aire libre en un lugar rudimentario, sin ninguno de los lujos a los que seguramente están acostumbrados. Bear Grylls embarca al legendario actor de Hollywood Danny Trejo hasta el Parque Nacional Arches de Utah. Bajo tórridas temperaturas, Bear y Danny deberán atravesar empinadas rocas y superar peñascos inmensos para llegar al punto de extracción. Ni siquiera sus días en prisión podrán servirle a Danny como antecedente para enfrentarse al intenso calor y los traicioneros obstáculos de la propia Madre Naturaleza."
+        },
+        {
+          "inicio": "02:02",
+          "fin": "02:47",
+          "duracion": 45,
+          "titulo": "Mayday: catástrofes aéreas",
+          "genero": "Documental",
+          "descripcion": "Conoce las historias de personas que han sufrido accidentes aéreos, sus familiares y los investigadores de seguridad que estudian las causas de estos desastres. Entre ellas están un error del piloto, un incendio en pleno vuelo o falta de mantenimiento. Después de una actualización completa, tres pilotos de Airborne Express abordan un avión carguero para un vuelo de prueba que termina en desastre. Los restos revelan a los investigadores que el avión estaba intacto cuando chocó contra una ladera. Y, al reconstruir la escena, se descubre una serie catastrófica de fallas que condenó al avión antes de levantar vuelo."
+        },
+        {
+          "inicio": "02:47",
+          "fin": "03:34",
+          "duracion": 47,
+          "titulo": "Secreto en los océanos",
+          "genero": "Documental",
+          "descripcion": "Una serie documental que cuenta las historias que explican las maravillas naturales y las catástrofes provocadas por el hombre. Combinando los últimos datos científicos de sistemas de escaneo bajo el agua con recreaciones digitales de vanguardia, este segmento cruza el mundo, visitando los Mares de China, el Golfo de México, el Mediterráneo, el Nilo, la Cuenca del Pacífico, el Océano Índico, el Océano Atlántico y el Mar Báltico en su búsqueda de respuestas. El Cinturón de Fuego del Pacífico es un hervidero submarino de volcanes. Mega-terremotos y tsunamis gigantes amenazan las vidas de 500 millones de personas a lo largo de ese lugar. Al combinar imágenes digitales con tecnología de mapas oceánicos de vanguardia, drenamos el Océano Pacífico para revelar las fuerzas geológicas tras los desastres naturales más destructivos de la Tierra, y descubrimos las amenazas catastróficas que intimidan las costas de Seattle, Tokio y Nueva Zelanda."
+        },
+        {
+          "inicio": "03:34",
+          "fin": "04:18",
+          "duracion": 44,
+          "titulo": "Solo contra el mundo: Hazen Audel",
+          "genero": "Documental",
+          "descripcion": "Hazen Audel, un apasionado de la aventura y la naturaleza, recorre desde la implacable selva de Papúa Nueva Guinea hasta el intenso invierno del norte de Europa para demostrar cómo las antiguas técnicas de supervivencia pueden marcar la diferencia entre vivir o morir. En las estribaciones del Himalaya, Hazen Audel debe conducir un rebaño de yaks por una inhóspita región hasta la antigua ciudad amurallada de Lo Manthang. Al doble de la altitud máxima a la que había llegado jamás, Hazen debe completar solo este peligroso viaje. En esas altitudes con bajo contenido de oxígeno, incluso respirar puede ser difícil y el mal de montaña puede ser mortal. Es un mundo impredecible de extremos: tormentas de nieve, sol calcinante, vientos deshidratantes y temperaturas bajo cero. Muy poco crece en este árido desierto y pocas criaturas son capaces de sobrevivir, pero entre ellas hay depredadores formidables: osos pardos del Himalaya, leopardos de las nieves, lobos, mastines montaraces, chacales y, según cuenta la leyenda, incluso yetis."
+        },
+        {
+          "inicio": "04:18",
+          "fin": "05:02",
+          "duracion": 44,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Entretenimientos",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. Los oficiales sospechan de dos pasajeros provenientes de Latinoamérica y buscan revelar sus verdaderas intenciones, mientras la fachada de tres jóvenes que dicen ir de vacaciones es puesta en jaque por los agentes."
+        },
+        {
+          "inicio": "05:02",
+          "fin": "05:46",
+          "duracion": 44,
+          "titulo": "Alerta aeropuerto",
+          "genero": "Serie / Ficción",
+          "descripcion": "Los oficiales de aduanas, migración y los organismos responsables de hacer cumplir la ley tienen como prioridad resguardar la seguridad nacional de los aeropuertos deteniendo a los delincuentes que intentan traficar mercancías ilegales dentro y fuera del país y, al mismo tiempo, ayudar a pasajeros en problemas en el interior del aeropuerto. En este episodio la policia antidrogas logra burlar el envío de más de 35 kilos de cocaína con destino al continente africano, mientras los agentes aduaneros intentan descubrir qué hay detrás del extraño viaje de una mujer embarazada. Por su parte, los oficiales de migraciones intentan develar cuáles son las verdaderas intenciones de dos pasajeros africanos que intentan ingresar al país."
+        },
+        {
+          "inicio": "05:46",
+          "fin": "06:31",
+          "duracion": 45,
+          "titulo": "Traficantes",
+          "genero": "Entretenimientos",
+          "descripcion": "Millones de personas entran a Estados Unidos por los aeropuertos cada año, y entre ellas se esconde un flujo de contrabando con malas intenciones. Defendiendo nuestras fronteras están los hombres y mujeres vigilantes del Departamento de Seguridad Nacional (DHS), cuyas agencias conforman una defensa de tres niveles de los aeropuertos estadounidenses. El DHS no se detendrá ante nada para atrapar a un contrabandista. La Oficina de Investigaciones de Seguridad Nacional, junto con las Operaciones Aéreas y Marítimas de Miami, interceptan un velero procedente de Colombia con ladrillos de cocaína a bordo. Y en las instalaciones postales, el Equipo de Control de Contrabando de la CBP incauta kilos de marihuana escondidos dentro de una otomana. En el Aeropuerto Internacional de Washington-Dulles, que da servicio a Washington, D.C., un perro policía novato alerta sobre un pasajero que se dirige a Europa con maletas llenas de frascos de aceite de THC y elementos para el consumo de drogas."
+        },
+        {
+          "inicio": "06:31",
+          "fin": "07:00",
+          "duracion": 29,
+          "titulo": "Hacia lo desconocido",
+          "genero": "Cine",
+          "descripcion": "Un vistazo dentro de las mentes de los atletas de aventura de élite a través de historias transformadoras sobre el miedo, la pérdida personal y la madre naturaleza. Mientras filma en las montañas Grand Teton, Wyoming, el alpinista Jimmy Chin se ve atrapado en una avalancha colosal de la cual se supone que nadie debe salir con vida."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "08:00",
+          "duracion": 60,
+          "titulo": "Ciudades perdidas con Albert Lin",
+          "genero": "Documental",
+          "descripcion": "Con la combinación perfecta entre tecnología y ciencia, el aventurero Albert Lin explora sitios arqueológicos de una manera novedosa con imágenes sorprendentes para descubrir misterios del pasado. El explorador y científico Albert Lin viaja a Colombia, en América del Sur, para descubrir la verdad detrás de las leyendas de El Dorado."
+        }
+      ],
       "viernes": [],
       "sabado": [],
       "domingo": []
     },
     "history": {
-      "lunes": [
-        {
-          "inicio": "00:16",
-          "fin": "01:09",
-          "duracion": 53,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Un vendedor llega a la tienda con un par de muletas muy polémicas. Más tarde, Rick intenta quedarse con uno de los primeros libros sobre béisbol. Además, Corey y Chum prueban suerte en una máquina tragamonedas antigua."
-        },
-        {
-          "inicio": "01:09",
-          "fin": "01:35",
-          "duracion": 26,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Una katana japonesa del 1800, monedas mediterráneas, juegos de cartas antiguos y certificados de acciones de la compañía Playboy."
-        },
-        {
-          "inicio": "01:35",
-          "fin": "02:00",
-          "duracion": 25,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Un mago autómata, una biblia del 1500, una máquina de carreras de caballos y una colección de insignias de la Segunda Guerra Mundial."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:45",
-          "duracion": 45,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Documental",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Llega a la tienda una tarjeta de béisbol de Babe Ruth de 1923, calificada con un 10 perfecto. ¿Rick hará un jonrón? Más tarde, Corey tiene la chance de comprar una camiseta autografiada por el famoso Lou Gehrig y Rick busca quedarse con un anillo de la Serie Mundial de los Medias Rojas de Boston."
-        },
-        {
-          "inicio": "02:45",
-          "fin": "03:29",
-          "duracion": 44,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. La ciudad de Las Vegas se transforma en la protagonista absoluta del programa cuando Rick obtiene un icónico póster de una película protagonizada por el mismísimo Elvis Presley. Además, Chum intenta hacer un trato por el helicóptero y el tigre blanco de un famoso mago. ¿Podrá manejarlos?"
-        },
-        {
-          "inicio": "03:29",
-          "fin": "04:13",
-          "duracion": 44,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Documental",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. En esta edición patriótica de El Precio de la Historia, Rick, Corey y Chum exploran una de las colecciones más nacionalistas de la historia del programa: decenas de artículos icónicos que representan el espíritu de este país. ¿Cuál de los tres protagonistas representará mejor el 'Sueño Americano'?"
-        },
-        {
-          "inicio": "04:13",
-          "fin": "04:36",
-          "duracion": 23,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Llega a la tienda, un joven con una armadura del siglo XVII, de la guardia real británica. Luego, el guion original de Abbott y Costello. Más tarde, los chicos conocen una balanza que funciona únicamente con monedas."
-        },
-        {
-          "inicio": "04:36",
-          "fin": "06:00",
-          "duracion": 84,
-          "titulo": "El precio de la historia en la carretera",
-          "genero": "Documental",
-          "descripcion": "Rick Harrison, Corey Harrison y Austin 'Chumlee' Russell están en camino para visitar algunos de los lugares más emocionantes de Estados Unidos en busca de hallazgos históricos e impresionantes objetos coleccionables. Rick, Corey y Chum dejan Las Vegas para encontrarse con unos coleccionistas de todo el país. Su primera parada es en Denver, Colorado, donde Rick enloquece por un par de autos antiguos, mientras los chicos reclaman una mina de oro. Junto a un arsenal de expertos, esperan hacer caja desde el principio."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:47",
-          "duracion": 47,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Documental",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Corey se vuelve loco cuando se topa con una serie de motocicletas Indian raras y restauradas nunca comercializadas y con una increíble chopper Harley Davidson que alguna vez fue propiedad de Dennis Hopper. Ahora se pregunta si conseguirá un trato justo o si tendrá que poner el freno de mano."
-        },
-        {
-          "inicio": "06:47",
-          "fin": "07:34",
-          "duracion": 47,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Deportivo",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Los chicos se ponen sus trajes espaciales cuando llega un auto lleno de recuerdos autografiados de Star Trek. Corey y Chumlee se preguntan si llegarán a un trato a la velocidad de la luz. Más tarde, llega una réplica del Delorean de Volver al futuro. Además, Corey revela que nunca vio Star Wars y es obligado a verla."
-        },
-        {
-          "inicio": "07:34",
-          "fin": "08:00",
-          "duracion": 26,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Una primera edición de la autobiografía de P. T. Barnum aparece en la tienda, Rick intenta resolver el misterio de lo que podría ser un extremadamente raro Dodge Charger 1966 con un motor Hemi, y una espada de la era napoleónica cae en manos de Chumlee."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "09:00",
-          "duracion": 60,
-          "titulo": "Infomerciales",
-          "genero": "Entretenimientos",
-          "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "10:00",
-          "duracion": 60,
-          "titulo": "Infomerciales",
-          "genero": "Entretenimientos",
-          "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:23",
-          "duracion": 23,
-          "titulo": "La evidencia está entre nosotros",
-          "genero": "Entretenimientos",
-          "descripcion": "Un show que investiga misteriosos videos, fotografías y grabaciones de audio con tecnología de punta y el análisis de expertos para decretar si son reales o no. Desde bestias gigantes, hasta Ovnis, supuestos mutantes o sonidos apocalípticos, el periodista Tony Harris no dará nada por sentado. Tony y sus expertos examinan el video de un supuesto Ironman sobrevolando los cielos de la ciudad de Los Ángeles. Además, analizan si una mancha en el agua podría ser del legendario Kraken. ¿Es posible que los extraterrestres hayan establecido una base en el Polo Norte?"
-        },
-        {
-          "inicio": "10:23",
-          "fin": "10:49",
-          "duracion": 26,
-          "titulo": "La evidencia está entre nosotros",
-          "genero": "Entretenimientos",
-          "descripcion": "Un show que investiga misteriosos videos, fotografías y grabaciones de audio con tecnología de punta y el análisis de expertos para decretar si son reales o no. Desde bestias gigantes, hasta Ovnis, supuestos mutantes o sonidos apocalípticos, el periodista Tony Harris no dará nada por sentado. Tony y sus expertos analizan qué hay detrás de una criatura petrificada descubierta en Rusia que podría ser obra del mítico Baba Yaga. Más tarde, examinan si una serpiente de dos cabezas es producto de un experimento genético que salió mal y, para finalizar, determinan si el fuego podría tener una mente propia."
-        },
-        {
-          "inicio": "10:49",
-          "fin": "11:42",
-          "duracion": 53,
-          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
-          "genero": "Documental",
-          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Amelia Earhart despega en la etapa final de un vuelo destinado a romper un récord. Pero nunca llega a su siguiente parada: una pequeña isla en el Océano Pacífico. La búsqueda de esta afamada pilota dejó teorías opuestas y sospechas de encubrimiento. ¿Qué ocurrió realmente con la aviadora más famosa del mundo?"
-        },
-        {
-          "inicio": "11:42",
-          "fin": "12:37",
-          "duracion": 55,
-          "titulo": "Inexplicable",
-          "genero": "Documental",
-          "descripcion": "Los misterios más fascinantes, extraños e inexplicables del mundo. Una serie en la que científicos, historiadores y testigos de lo imposible tratan de arrojar un haz de luz sobre estos enigmas insondables. Ubicada en el extremo sur del planeta, la Antártida es mucho más que hielo. Aunque parece un territorio inhóspito, ha fascinado a exploradores durante siglos. Sus relatos hablan de fenómenos extraños y misterios sin resolver. ¿Qué secretos esperan a quienes se animen a explorar este continente?"
-        },
-        {
-          "inicio": "12:37",
-          "fin": "13:32",
-          "duracion": 55,
-          "titulo": "Misterios inexplorados con Danny Trejo",
-          "genero": "Documental",
-          "descripcion": "Danny Trejo revela la historia detrás de algunos de los hallazgos más sorprendentes del mundo, encontrados por accidente, casualidad o en circunstancias inesperadas. Desde tesoros escondidos y objetos sagrados hasta túneles subterráneos ocultos, animales sorprendentes y restos de criaturas prehistóricas, el planeta sigue guardando misterios que aún esperan ser descubiertos y esta nueva serie indaga en aquellos que han salido a la luz de las formas más insólitas. Cada episodio profundiza en el contexto, los protagonistas y la importancia histórica de estos descubrimientos, a medida que nos ofrece una nueva perspectiva sobre lo que creíamos conocer. Investigamos algunos de los tesoros más inesperados de la historia. Además, cómo un mosaico romano antiguo de un valor incalculable, quedó escondido en un departamento de Nueva York. O una de las piezas más valiosas de la cultura norteamericana, quedó escondida en un mercado de pulgas, a tan solo cuatro dólares. Nunca se sabe donde se puede descubrir el próximo hallazgo de un millón de dólares."
-        },
-        {
-          "inicio": "13:32",
-          "fin": "14:37",
-          "duracion": 65,
-          "titulo": "Destrucción decodificada",
-          "genero": "Noticiero",
-          "descripcion": "Un recorrido a través del tiempo para explorar eventos inolvidables y trascendentales que cambiaron la vida mediante una combinación de archivos cuidadosamente seleccionados, imágenes generadas por computadora de última generación y guiones informativos en este formato de divulgación científica. Además de explorar archivos espectaculares que ilustran el costo total que pueden tener estos desastres, profundizaremos en la ciencia detrás de cada evento, arrojando luz sobre los elementos más fascinantes y brindando una comprensión de cómo y por qué ocurren estos eventos. Un día en un parque de diversiones suele estar lleno de emoción y entretenimiento, pero en algunas ocaciones, termina en tragedia. Desde incendios en muelles, hasta fallos en las propias atracciones y montañas rusas. ¿Cómo es que una simple salida al parque, puede cambiar vidas para siempre?"
-        },
-        {
-          "inicio": "14:37",
-          "fin": "15:33",
-          "duracion": 56,
-          "titulo": "Proyecto imposible",
-          "genero": "Documental",
-          "descripcion": "Una serie que sigue una nueva generación de proyectos de ingeniería épica que se consideraban impensables hace solo unos años. Cada episodio presenta múltiples historias que ilustran proyectos hechos por el hombre que son cruciales para nuestro futuro. Las nuevas tecnologías permiten construir estructuras subterráneas que compiten con los grandes edificios de la superficie. Laboratorios dentro de minas abandonadas, redes ferroviarias 'silenciosas' y porciones de tierra que pueden evitar que las ciudades acaben bajo el agua."
-        },
-        {
-          "inicio": "15:33",
-          "fin": "16:28",
-          "duracion": 55,
-          "titulo": "Grandes máquinas de la historia con Dolph Lundgren",
-          "genero": "Documental",
-          "descripcion": "Dolph Lundgren conduce una serie que explora el impacto de las máquinas en la historia, personales. A través del espacio, el público podrá ser parte de un viaje a través de los engranajes, las entrañas y el ingenio. A través del contexto histórico y la perspectiva de expertos, la serie también explora los aviones furtivos, la tecnología de espionaje, los vehículos que batieron récords y las máquinas más grandes jamás construidas. Dolph Lundgren revela los dispositivos secretos que cambiaron el rumbo de guerras: cámaras ocultas en palomas de la CIA, radios de conducción ósea escondidas en pipas, la letal pistola del infarto y la máquina Enigma, protagonista de una de las mayores batallas de inteligencia de la historia."
-        },
-        {
-          "inicio": "16:28",
-          "fin": "17:24",
-          "duracion": 56,
-          "titulo": "Historias arriesgadas con Henry Winkler",
-          "genero": "Documental",
-          "descripcion": "Un viaje nostálgico a través del pasado de Estados Unidos para mostrar actividades y productos cotidianos impactantes (desde juguetes peligrosos hasta artículos domésticos inusuales) que alguna vez fueron normales pero que ahora son impensables en la sociedad moderna. Un nostálgico viaje a la infancia de antes, cuando los juguetes y parques eran más arriesgados. Desde kits de ciencia explosivos hasta resbaladillas acuáticas extremas, descubre los juegos que marcaron una época más aventurera."
-        },
-        {
-          "inicio": "17:24",
-          "fin": "18:19",
-          "duracion": 55,
-          "titulo": "Grandes misterios de la historia con laurence fishburne",
-          "genero": "Cine",
-          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Una serie de femicidios, siembra el terror en Boston. A la par, todas las víctimas presentan la misma macabra firma: un lazo atado alrededor del cuello. Pero décadas después, el misterio sigue abierto. ¿Quién fue realmente el estrangulador de Boston? Además, ¿Actuó solo o hubo más de un asesino?"
-        },
-        {
-          "inicio": "18:19",
-          "fin": "19:13",
-          "duracion": 54,
-          "titulo": "Misterios inexplorados con Danny Trejo",
-          "genero": "Documental",
-          "descripcion": "Danny Trejo revela la historia detrás de algunos de los hallazgos más sorprendentes del mundo, encontrados por accidente, casualidad o en circunstancias inesperadas. Desde tesoros escondidos y objetos sagrados hasta túneles subterráneos ocultos, animales sorprendentes y restos de criaturas prehistóricas, el planeta sigue guardando misterios que aún esperan ser descubiertos y esta nueva serie indaga en aquellos que han salido a la luz de las formas más insólitas. Cada episodio profundiza en el contexto, los protagonistas y la importancia histórica de estos descubrimientos, a medida que nos ofrece una nueva perspectiva sobre lo que creíamos conocer. No todos los descubrimientos traen buena fortuna. Un tesoro de oro capaz de destruir vidas, un naufragio considerado maldito y una caja fuerte vinculada a un célebre ladrón. Estas historias demuestran que algunos hallazgos esconden peligros tan grandes como las riquezas que prometen."
-        },
-        {
-          "inicio": "19:13",
-          "fin": "20:08",
-          "duracion": 55,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Documental",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Un misterioso hombre llega a la tienda con la supuesta arma usada para matar a Jesse James. Más tarde, un cliente dice tener la Biblia llevada por los pasajeros del Pony Express y otro ofrece un antiguo juego de herramientas de jugador profesional. ¿Rick estará dispuesto a hacer una oferta?"
-        },
-        {
-          "inicio": "20:08",
-          "fin": "21:03",
-          "duracion": 55,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Deportivo",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. La navidad está muy cerca y es hora de celebrarla al estilo Las Vegas. Los integrantes del local juegan un torneo de cartas con sus amigos. El premio es realmente gigante y nadie está dispuesto a perdérselo. ¿Hasta dónde llegaran Rick, Corey y Chum con tal de ganarlo?"
-        },
-        {
-          "inicio": "21:03",
-          "fin": "21:58",
-          "duracion": 55,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Documental",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. En esta edición patriótica de El Precio de la Historia, Rick, Corey y Chum exploran una de las colecciones más nacionalistas de la historia del programa: decenas de artículos icónicos que representan el espíritu de este país. ¿Cuál de los tres protagonistas representará mejor el 'Sueño Americano'?"
-        },
-        {
-          "inicio": "21:58",
-          "fin": "22:53",
-          "duracion": 55,
-          "titulo": "Lo mejor de El precio de la historia",
-          "genero": "Documental",
-          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Corey amenaza con abandonar el negocio de la casa de empeño a menos que su padre acceda a convertirlo en socio de la tienda, saltan las chispas en El Precio de la Historia. ¿Acaso será solo una pequeña riña familiar? ¿O la dinastía del programa estará en peligro?"
-        },
-        {
-          "inicio": "22:53",
-          "fin": "23:48",
-          "duracion": 55,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Rick, Chum y Corey intentan cerrar tratos por objetos únicos: desde la cámara que tomó las primeras imágenes de Elvis, hasta un fósil misterioso que podría ser un huevo de dinosaurio y un certificado de Standard Oil. Además, Corey busca tener suerte con entradas de la pelea Holyfield vs. Tyson."
-        },
-        {
-          "inicio": "23:48",
-          "fin": "00:41",
-          "duracion": 53,
-          "titulo": "El precio de la historia",
-          "genero": "Cine",
-          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Chum intenta quedarse con una botella de Baccarat de 1920. Más tarde, Rick examina una copia sellada del videojuego 'Spiderman and Venom: Maximum Carnage'. Además, Corey evalúa un kit de juego de azar del 1800 y visita el campo de tiro para evaluar un cañón utilizado durante el ataque a Pearl Harbor."
-        }
-      ],
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:41",
@@ -1399,312 +1294,280 @@
           "titulo": "Grandes misterios de la historia con Laurence Fishburne",
           "genero": "Cine",
           "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Oro, joyas y dos millones de dólares en barras de oro desaparecidos. Jesse James y su banda asaltaron trenes, diligencias y bancos, enterrando parte de sus robos. Solo una pequeña fracción del botín fue hallada. Si escondieron una fortuna mayor, ¿dónde podría estar hoy ese tesoro perdido?"
+        },
+        {
+          "inicio": "03:46",
+          "fin": "04:31",
+          "duracion": 45,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Documental",
+          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Un evento surrealista, sucede cerca de la base aérea de Rendlesham, en Inglaterra. El propio se convierte en una leyenda OVNI de caracter internacional. ¿Qué vieron realmente los testigos en el bosque. A más de cuarenta años del hecho, el misterio sobre qué eran las luces de Rendlesham, persiste. ¿Hay alguna respuesta?"
+        },
+        {
+          "inicio": "04:31",
+          "fin": "05:16",
+          "duracion": 45,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Documental",
+          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. La zarza ardiente, las diez plagas, la apertura del Mar Rojo. ¿Acaso se trató de milagros divinos o simplemente de fenómenos naturales? Una investigación que explora si las leyendas del Éxodo bíblico, tienen una base histórica real, o si son parábolas terrenales que mezclan fe con algunos hechos concretos."
+        },
+        {
+          "inicio": "05:16",
+          "fin": "06:00",
+          "duracion": 44,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Documental",
+          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. La ciudad perdida más famosa de la historia: Atlantis. Algunos creen que fue un mito, otros que existió y fue destruida miles de años atrás. ¿Existió realmente? De haber sido así, ¿donde estaría ubicada actualmente?"
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:47",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia",
+          "genero": "Documental",
+          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Llegan a la tienda una serie de libros increíbles: ¿Acaso el Libro de Mormón de 1842 convertirá a Rick en un creyente? ¿Tal vez prefiera esperar hasta el invierno, con una edición limitada y autografiada del libro de la serie Game of Thrones?"
+        },
+        {
+          "inicio": "06:47",
+          "fin": "07:34",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia",
+          "genero": "Documental",
+          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Cuando a Corey se le ocurre realizar la compra de diversos artículos de gran valor, pero sin consultarlo con su padre, el enojo de Rick genera una batalla entre ambos por demostrar quién es el verdadero jefe."
+        },
+        {
+          "inicio": "07:34",
+          "fin": "08:00",
+          "duracion": 26,
+          "titulo": "El precio de la historia",
+          "genero": "Cine",
+          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Una katana japonesa del 1800, monedas mediterráneas, juegos de cartas antiguos y certificados de acciones de la compañía Playboy."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "09:00",
+          "duracion": 60,
+          "titulo": "Infomerciales",
+          "genero": "Entretenimientos",
+          "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "10:00",
+          "duracion": 60,
+          "titulo": "Infomerciales",
+          "genero": "Entretenimientos",
+          "descripcion": "Observa todos los productos electrodomésticos que dominan el mercado actual y que más se adaptan a tus necesidades. Además, conoce cómo obtenerlos de la manera más rápida y sencilla posible."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:55",
+          "duracion": 55,
+          "titulo": "La evidencia está entre nosotros",
+          "genero": "Entretenimientos",
+          "descripcion": "Un show que investiga misteriosos videos, fotografías y grabaciones de audio con tecnología de punta y el análisis de expertos para decretar si son reales o no. Desde bestias gigantes, hasta Ovnis, supuestos mutantes o sonidos apocalípticos, el periodista Tony Harris no dará nada por sentado. ¿Por qué un avistamiento en Italia, ha desconcertado a los expertos en ovnis durante décadas? ¿Son reales las grabaciones las imágenes de un legendario monstruo lacustre canadiense? Tony y su equipo examinan las pruebas, para descubrir la verdad."
+        },
+        {
+          "inicio": "10:55",
+          "fin": "11:51",
+          "duracion": 56,
+          "titulo": "Grandes misterios de la historia con Laurence Fishburne",
+          "genero": "Cine",
+          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Oro, joyas y dos millones de dólares en barras de oro desaparecidos. Jesse James y su banda asaltaron trenes, diligencias y bancos, enterrando parte de sus robos. Solo una pequeña fracción del botín fue hallada. Si escondieron una fortuna mayor, ¿dónde podría estar hoy ese tesoro perdido?"
+        },
+        {
+          "inicio": "11:51",
+          "fin": "12:47",
+          "duracion": 56,
+          "titulo": "Inexplicable",
+          "genero": "Documental",
+          "descripcion": "Los misterios más fascinantes, extraños e inexplicables del mundo. Una serie en la que científicos, historiadores y testigos de lo imposible tratan de arrojar un haz de luz sobre estos enigmas insondables. Desde el inicio de la historia, asesinos han cambiado el destino del mundo con un solo ataque. Líderes caídos, guerras iniciadas y caos desatado marcan su huella. Ya sean solitarios o agentes de poder, surge la duda: ¿fueron actores secundarios o verdaderos arquitectos del rumbo de la humanidad?"
+        },
+        {
+          "inicio": "12:47",
+          "fin": "13:44",
+          "duracion": 57,
+          "titulo": "Misterios inexplorados con Danny Trejo",
+          "genero": "Documental",
+          "descripcion": "Danny Trejo revela la historia detrás de algunos de los hallazgos más sorprendentes del mundo, encontrados por accidente, casualidad o en circunstancias inesperadas. Desde tesoros escondidos y objetos sagrados hasta túneles subterráneos ocultos, animales sorprendentes y restos de criaturas prehistóricas, el planeta sigue guardando misterios que aún esperan ser descubiertos y esta nueva serie indaga en aquellos que han salido a la luz de las formas más insólitas. Cada episodio profundiza en el contexto, los protagonistas y la importancia histórica de estos descubrimientos, a medida que nos ofrece una nueva perspectiva sobre lo que creíamos conocer. Desde programas clandestinos de armas nucleares hasta un búnker secreto de la Guerra Fría, que yace escondido en las montañas, o incluso tecnología de la Segunda Guerra Mundial en el fondo del mar. Exploramos las personas y lugares sorprendentes, detrás de los descubrimientos de la información más secreta."
+        },
+        {
+          "inicio": "13:44",
+          "fin": "14:43",
+          "duracion": 59,
+          "titulo": "Ciudades ocultas",
+          "genero": "Documental",
+          "descripcion": "Las fachadas de las ciudades cambian constantemente: donde una vez estuvo un templo, podría estar hoy un centro comercial. Detrás de los muros, debajo de los techos, en túneles y calabozos hay secretos por revelarse. Durante su recorrido por Europa en busca de nuevas pistas que brinden luz sobre la historia de la humanidad, Don explora las enormes ciudades subterráneas ubicadas en las montañas de Turquía que podrían haber sido el hogar de la primera civilización de la Tierra. ¿Qué nuevos hallazgos hará?"
+        },
+        {
+          "inicio": "14:43",
+          "fin": "15:40",
+          "duracion": 57,
+          "titulo": "Grandes misterios de la historia con laurence fishburne",
+          "genero": "Documental",
+          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Durante más de quince años, el Chapo Guzmán construyó su intocable imperio del narcotráfico, mientras escapaba una y otra vez de las autoridades de México y Estados Unidos. ¿Cómo fue que la CIA logró finalmente capturar al hombre más buscado del mundo y poner fin a su prolongada fuga?"
+        },
+        {
+          "inicio": "15:40",
+          "fin": "16:36",
+          "duracion": 56,
+          "titulo": "Casos insólitos de la historia",
+          "genero": "Deportivo",
+          "descripcion": "El presentador Tony Harris lleva a los espectadores fotograma a fotograma a los acontecimientos más alucinantes jamás captados por la cámara. Desde accidentes hasta desastres naturales, fallas en deportes extremos y ataques de animales. La serie es una inmersión profunda en lo extremo, descubriendo la verdad detrás de lo sucedido. Con narrativas convincentes en primera persona de las personas que vivieron estos momentos trascendentales y análisis de expertos que identifican los errores de cálculo y juicios erróneos que los causaron. Un hombre estrella su avión en busca de fama. Luego, tres enormes serpientes caen del techo de la casa de una familia. Además, unos ciclistas huyen de un tren a toda velocidad. Más tarde, analizamos un caso ocurrido en 1971, en el cual un avión supersónico soviético se estrella en su debut, en la ciudad de París."
+        },
+        {
+          "inicio": "16:36",
+          "fin": "18:13",
+          "duracion": 97,
+          "titulo": "Alcatraz: escape y misterio",
+          "genero": "Entretenimientos",
+          "descripcion": "En 1962 John Anglin, Clarence Anglin, y Frank Morris salieron de la penitenciaría más segura de America, Alcatraz. Presuntamente murieron, pero sus cuerpos nunca fueron encontrados. Ahora, más de 50 años después, la familia de los hermanos Anglin presentan por primera vez con nuevas pruebas y secretos que podría abrir una grieta en este icónico caso cerrado. Seguiremos a la familia, a medida que trabajan junto a un representante de la ley jubilado que se ha obsesionado con este caso desde hace décadas. Juntos van a ir más allá de lo que nadie ha sido capaz de ir."
+        },
+        {
+          "inicio": "18:13",
+          "fin": "19:09",
+          "duracion": 56,
+          "titulo": "Increíble con Dan Aykroyd",
+          "genero": "Documental",
+          "descripcion": "Una serie que descubre los inventos, las personas y las cosas más misteriosas de la historia. De un oso sirio de 440 libras convertido en soldado a un hombre que sobrevivió a un disparo de una barra de hierro de 43 pulgadas en la cabeza. Una visita al médico suele bastar para curar a cualquier persona afectada; pero, ¿qué sucede cuando incluso los propios doctores quedan atónitos ante lo que ven? Desde una familia maldita con la piel azul, pasando por una niña alérgica al recurso más ilimitado del mundo, hasta una plaga que hace reír a la gente sin parar, hasta que ya no pueden reír más. Descubre algunas de las afecciones más singulares, enigmáticas e increíbles de la historia."
+        },
+        {
+          "inicio": "19:09",
+          "fin": "20:05",
+          "duracion": 56,
+          "titulo": "Grandes misterios de la historia con laurence fishburne",
+          "genero": "Documental",
+          "descripcion": "Una serie que investiga la historia detrás de los más famosos y grandes misterios que intrigaron al mundo, revelando información desconocida y desafiando todo lo que creíamos saber sobre ellos, desde la resistencia de la tripulación del Endurance, hasta los escapes de DB Cooper y John Wilkes Booth. Durante más de quince años, el Chapo Guzmán construyó su intocable imperio del narcotráfico, mientras escapaba una y otra vez de las autoridades de México y Estados Unidos. ¿Cómo fue que la CIA logró finalmente capturar al hombre más buscado del mundo y poner fin a su prolongada fuga?"
+        },
+        {
+          "inicio": "20:05",
+          "fin": "21:00",
+          "duracion": 55,
+          "titulo": "OVNIs: secretos de la tecnología alienígena",
+          "genero": "Entretenimientos",
+          "descripcion": "¿Acaso los grandes inventos del Siglo XX fueron fabricados gracias a tecnología extraterrestre? ¿Es posible que el gobierno estadounidense la haya estado usando en secreto durante décadas? Y de ser así... ¿cuáles podrían ser las consecuencias de poner este inmenso poder en manos humanas?"
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:56",
+          "duracion": 56,
+          "titulo": "Lo mejor de Inexplicable",
+          "genero": "Documental",
+          "descripcion": "Los misterios más fascinantes, extraños e inexplicables del mundo. Una serie en la que científicos, historiadores y testigos de lo imposible tratan de arrojar un haz de luz sobre estos enigmas insondables. Los misterios ocultos en el universo, han fascinado a la humanidad desde sus inicios. ¿Qué secretos esconde la Luna? ¿Qué pasaría si desapareciera? ¿Y qué esconden los cráteres y cicatrices sobre la superficie de Marte? Exploramos todo los misterios desconocidos más allá de la Tierra."
+        },
+        {
+          "inicio": "21:56",
+          "fin": "22:52",
+          "duracion": 56,
+          "titulo": "Inexplicable",
+          "genero": "Documental",
+          "descripcion": "Los misterios más fascinantes, extraños e inexplicables del mundo. Una serie en la que científicos, historiadores y testigos de lo imposible tratan de arrojar un haz de luz sobre estos enigmas insondables. Las culturas del mundo han producido leyendas inolvidables, que han inspirado a personas durante siglos. Intentaremos descubrir si las historias antiguas que consideramos ficticias, son en realidad fragmentos de un registro histórico más amplio."
+        },
+        {
+          "inicio": "22:52",
+          "fin": "23:47",
+          "duracion": 55,
+          "titulo": "Maravillas sagradas con Dennis Quaid",
+          "genero": "Documental",
+          "descripcion": "La extraordinaria historia, los misterios desconcertantes y los viajes legendarios detrás de algunas de las reliquias más sagradas del mundo, incluidos objetos de inmortalidad, riquezas sagradas y monumentos venerados. Uno de los mayores misterios de la vida: ¿qué sucede después de la muerte? Este show explora las posibilidades del más allá. Desde el cielo y el infierno hasta la reencarnación y la resurrección. Analizando pistas en religiones, mitos y experiencias humanas que apuntan a una vida más allá de la muerte."
+        },
+        {
+          "inicio": "23:47",
+          "fin": "00:43",
+          "duracion": 56,
+          "titulo": "Increíble con Dan Aykroyd",
+          "genero": "Documental",
+          "descripcion": "Una serie que descubre los inventos, las personas y las cosas más misteriosas de la historia. De un oso sirio de 440 libras convertido en soldado a un hombre que sobrevivió a un disparo de una barra de hierro de 43 pulgadas en la cabeza. Desde catapultas que lanzaban cadáveres hasta animales convertidos en armas y misiles guiados por palomas, estas creaciones llevaron la destrucción a niveles impensados. Luego, un recorrido por algunas de las armas más extrañas, letales y sorprendentes desarrolladas a lo largo de la historia."
         }
       ],
-      "jueves": [],
+      "jueves": [
+        {
+          "inicio": "00:43",
+          "fin": "01:36",
+          "duracion": 53,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. Giorgio Tsoukalos observa los artefactos más misteriosos de todo el mundo, artículos que según él, proporcionan una prueba innegable del contacto extraterrestre."
+        },
+        {
+          "inicio": "01:36",
+          "fin": "02:20",
+          "duracion": 44,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. El Centro para el Estudio de la Inteligencia Extraterrestre define un Encuentro Cercano del 5to Tipo como el contacto y comunicación entre seres humanos y extraterrestres. Pero nos preguntamos si acaso tales encuentros ya han tenido lugar dentro de los más altos niveles del gobierno de Estados Unidos."
+        },
+        {
+          "inicio": "02:20",
+          "fin": "03:04",
+          "duracion": 44,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. La diversa naturaleza salvaje de Alaska es conocida también por sus desapariciones misteriosas, casos de anomalías electromagnéticas e historias de criaturas extrañas. Pero además, suelen presenciarse muchos avistamientos de objetos voladores no identificados. ¿Acaso sus misterios se deben a la presencia de seres extraterrestres?"
+        },
+        {
+          "inicio": "03:04",
+          "fin": "03:48",
+          "duracion": 44,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. Desde los inicios de la aviación, los pilotos han experimentado eventos inexplicables. Desde aterradores encuentros a cuarenta mil pies de altura, hasta jumbos que desaparecen o pilotos que relatan que un OVNI tomó el control de su avión. ¿Acaso se trata de presencias extraterrestres en nuestro espacio aéreo?"
+        },
+        {
+          "inicio": "03:48",
+          "fin": "04:32",
+          "duracion": 44,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. En las islas mediterráneas de Malta existen enormes estructuras megalíticas de origen misterioso. Un vasto complejo subterráneo que contiene los restos de lo que algunos creen, son seres de otro mundo. ¿Cómo se relacionan con las leyendas locales de visitas alienígenas y seres híbridos gigantes?"
+        },
+        {
+          "inicio": "04:32",
+          "fin": "05:16",
+          "duracion": 44,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. A principios del siglo XX, Edgar Cayce, un profeta moderno de Kentucky, afirmaba recibir visiones tanto del pasado como del futuro mientras estaba en trance, curaba a los enfermos y alegaba tener encuentros con seres de otro mundo. Se investiga si acaso este hombre fue un recipiente utilizado por alienígenas para llevar a cabo su agenda."
+        },
+        {
+          "inicio": "05:16",
+          "fin": "06:00",
+          "duracion": 44,
+          "titulo": "Alienígenas ancestrales",
+          "genero": "Documental",
+          "descripcion": "Hace miles de años que están entre nosotros. Hay rastros por todas partes, y pruebas de que inteligencias superiores se han puesto en contacto con antiguas civilizaciones en cada rincón del planeta. Este documental explora setenta y cinco millones de años de pruebas contundentes sobre la posible vida de los extraterrestres en el planeta Tierra, desde la era de los dinosaurios, pasando por el antiguo Egipto hasta hoy en día, en los cielos azules del Oeste de Arizona de los Estados Unidos. En el siglo XXI, los OVNIs ya no son una ciencia marginal. Nuevas generaciones de cazadores de OVNIs, e incluso el gobierno estadounidense, utilizan tecnología de vanguardia para investigarlos. ¿Estamos más cerca que nunca de entender los extraños eventos que suceden en el cielo?"
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:47",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia",
+          "genero": "Documental",
+          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. Cuando a Corey se le ocurre realizar la compra de diversos artículos de gran valor, pero sin consultarlo con su padre, el enojo de Rick genera una batalla entre ambos por demostrar quién es el verdadero jefe."
+        },
+        {
+          "inicio": "06:47",
+          "fin": "07:34",
+          "duracion": 47,
+          "titulo": "Lo mejor de El precio de la historia",
+          "genero": "Documental",
+          "descripcion": "Te presentamos un especial que hace honor a la historia. Compilamos los más impactantes hallazgos que pertenecen a distintos hechos ocurridos en tiempos pasados, y que hoy sirven como vestigios. En este episodio se repasan algunos de los mejores negocios que ha logrado hacer el dúo dinámico compuesto por el Viejo y Chumlee en la historia del show. ¿Acaso tienen un plan armado de antemano para cuando quieren quedarse con un artículo? ¿Cuáles fueron sus mejores compras trabajando en equipo?"
+        },
+        {
+          "inicio": "07:34",
+          "fin": "08:00",
+          "duracion": 26,
+          "titulo": "El precio de la historia",
+          "genero": "Cine",
+          "descripcion": "Conoce una familia que maneja una tienda de empeños en Las Vegas, en esta serie en la que compartirán sus vidas y su pasión por los objetos extraños e históricos. Podrás ver la interacción del personal con los clientes, que aportan una variedad de artículos para vender o empeñar, lo que produce generalmente un regateo sobre el precio y una discusión acerca de sus antecedentes auténticos. Un mago autómata, una biblia del 1500, una máquina de carreras de caballos y una colección de insignias de la Segunda Guerra Mundial."
+        }
+      ],
       "viernes": [],
       "sabado": [],
       "domingo": []
     },
     "elgourmet": {
-      "lunes": [
-        {
-          "inicio": "00:00",
-          "fin": "00:30",
-          "duracion": 30,
-          "titulo": "Maestros del sushi",
-          "genero": "Entretenimientos",
-          "descripcion": "Iwao conoce a Edgar Kuda, quien le muestra que cualquier corte de pescado puede transformarse en sushi. Luego, descubre el chirashi sushi y prueba una salsa de soja."
-        },
-        {
-          "inicio": "00:30",
-          "fin": "01:00",
-          "duracion": 30,
-          "titulo": "Celebrar en casa con Julieta y Felicitas : Pollo a la naranja; Paté de hígados",
-          "genero": "Entretenimientos",
-          "descripcion": "Una receta de paté de hígados, de la mano de Julieta Oriolo y Felicitas Pizarro."
-        },
-        {
-          "inicio": "01:00",
-          "fin": "01:30",
-          "duracion": 30,
-          "titulo": "Los imperdibles. Buenos Aires",
-          "genero": "Entretenimientos",
-          "descripcion": "Un guiso de lentejas imperdible. También, unos macarons tan delicados como explosivos de sabor, y unos sándwiches de miga perfeccionados durante 50 años."
-        },
-        {
-          "inicio": "01:30",
-          "fin": "02:00",
-          "duracion": 30,
-          "titulo": "Los favoritos de Margarita Bernal en Cartagena : Restaurante Alma",
-          "genero": "Cine",
-          "descripcion": "La cocinera colombiana Margarita Bernal visita la histórica ciudad de Cartagena para mostrar sus sitios gastronómicos favoritos. Invita a visitar restaurantes exclusivos, cafeterías, bares típicos y a probar la cocina callejera."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "02:30",
-          "duracion": 30,
-          "titulo": "Dulces típicos navideños",
-          "genero": "Entretenimientos",
-          "descripcion": "Los dulces navideños españoles, como turrones y polvorones, son famosos en las mesas festivas de toda América Latina."
-        },
-        {
-          "inicio": "02:30",
-          "fin": "03:00",
-          "duracion": 30,
-          "titulo": "Productos artesanos: Argentina : Capelittis, donas, baklava",
-          "genero": "Entretenimientos",
-          "descripcion": "Desde el barrio de Belgrano, te presentamos los mejores capeletis y las típicas donas estadounidenses con diferentes rellenos. En el barrio de San Cristóbal se prepara el baklava, inigualable postre árabe."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "03:30",
-          "duracion": 30,
-          "titulo": "Estefi Express",
-          "genero": "Serie / Ficción",
-          "descripcion": "En este episodio Estefi prepara pasta con queso, bocaditos de pollo, pescado a la putanesca y budín de zanahoria."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "Guardianes de tradición Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "En esta ocasión, se visita Casa Sauer. Fundado en 1895 por Carlos Sauer en Colonia Yeruá, departamento Concordia, en la provincia de Entre Ríos, este viejo almacén de ramos generales ofrece comidas caseras danesas."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "04:30",
-          "duracion": 30,
-          "titulo": "Celebrar en casa con Julieta y Felicitas : Pollo a la naranja; Paté de hígados",
-          "genero": "Entretenimientos",
-          "descripcion": "Una receta de paté de hígados, de la mano de Julieta Oriolo y Felicitas Pizarro."
-        },
-        {
-          "inicio": "04:30",
-          "fin": "05:00",
-          "duracion": 30,
-          "titulo": "Los favoritos de Margarita Bernal en Cartagena : Restaurante Alma",
-          "genero": "Cine",
-          "descripcion": "La cocinera colombiana Margarita Bernal visita la histórica ciudad de Cartagena para mostrar sus sitios gastronómicos favoritos. Invita a visitar restaurantes exclusivos, cafeterías, bares típicos y a probar la cocina callejera."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "Los infalibles de Gross",
-          "genero": "Entretenimientos",
-          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "La panadería dulce de Juan Manuel : Kugelhopf; Vieneses de sésamo",
-          "genero": "Entretenimientos",
-          "descripcion": "En esta ocasión, se aprenden todos los secretos para hacer unos clásicos de la panadería dulce de Europa central: kugelhopf y vieneses de sésamo."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "10:00",
-          "duracion": 240,
-          "titulo": "Fiesta en casa. Al aire libre : Gazpacho de melón",
-          "genero": "Entretenimientos",
-          "descripcion": "Carmen López del Hierro elabora dos recetas: gazpacho de melón cantaloup con brochetas de frutas y queso, y tournedó de ternera con salsa de boletus y Oporto, acompañado de patatas fondant."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "Productos artesanos: Argentina : Capelittis, donas, baklava",
-          "genero": "Entretenimientos",
-          "descripcion": "Desde el barrio de Belgrano, te presentamos los mejores capeletis y las típicas donas estadounidenses con diferentes rellenos. En el barrio de San Cristóbal se prepara el baklava, inigualable postre árabe."
-        },
-        {
-          "inicio": "10:30",
-          "fin": "11:00",
-          "duracion": 30,
-          "titulo": "Guardianes de tradición Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "En esta ocasión, se visita Casa Sauer. Fundado en 1895 por Carlos Sauer en Colonia Yeruá, departamento Concordia, en la provincia de Entre Ríos, este viejo almacén de ramos generales ofrece comidas caseras danesas."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "11:30",
-          "duracion": 30,
-          "titulo": "Los infalibles de Gross",
-          "genero": "Entretenimientos",
-          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
-        },
-        {
-          "inicio": "11:30",
-          "fin": "12:00",
-          "duracion": 30,
-          "titulo": "Dulces típicos navideños",
-          "genero": "Entretenimientos",
-          "descripcion": "Los dulces navideños españoles, como turrones y polvorones, son famosos en las mesas festivas de toda América Latina."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "13:00",
-          "duracion": 60,
-          "titulo": "Rico y saludable con Jamie",
-          "genero": "Entretenimientos",
-          "descripcion": "Jamie prepara un rico atún sellado con arroz integral y salsa kimchi agridulce. También un estofado de pollo y champiñones. Para un antojo dulce nos trae un postre saludable con fresas. Por último, risotto de calabaza con crema de castañas."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "13:30",
-          "duracion": 30,
-          "titulo": "La panadería dulce de Juan Manuel : Kugelhopf; Vieneses de sésamo",
-          "genero": "Entretenimientos",
-          "descripcion": "En esta ocasión, se aprenden todos los secretos para hacer unos clásicos de la panadería dulce de Europa central: kugelhopf y vieneses de sésamo."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "Estefi Express",
-          "genero": "Entretenimientos",
-          "descripcion": "Con ingredientes simples e ideas express, Estefi Colombo trae recetas deliciosas para realizar en muy poco tiempo: Fritatta de hongos y kale y pastel de lentejas. También prepara sandwich de albóndigas y pepas súper fáciles."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "Los favoritos de los Petersen en Mendoza : Superuco",
-          "genero": "Entretenimientos",
-          "descripcion": "Una visita, en el Valle de Uco, a la bodega de la familia Michelini. Además, los mejores sitios de brunch y pizza, y una recorrida por el Mercado Central."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "15:00",
-          "duracion": 30,
-          "titulo": "Dulces con historia",
-          "genero": "Documental",
-          "descripcion": "Un viaje a la confitería Zuricalday en Bilbao, donde elaboran el bollo de mantequilla, y en Muñoz se prueban los besitos de amantes."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "15:30",
-          "duracion": 30,
-          "titulo": "Hermana Verónica : Canjiquinha argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "En un recorrido por sabores de distintas culturas, la hermana Verónica comparte una canjiquinha versionada al estilo argentino, luego prepara un sabroso bulgogi coreano y cierra con una tradicional humita."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "16:00",
-          "duracion": 30,
-          "titulo": "Dulces típicos navideños",
-          "genero": "Entretenimientos",
-          "descripcion": "Los dulces navideños españoles, como turrones y polvorones, son famosos en las mesas festivas de toda América Latina."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:30",
-          "duracion": 30,
-          "titulo": "Las tartas de Ximena : Tarta de potes",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "16:30",
-          "fin": "17:30",
-          "duracion": 60,
-          "titulo": "Rico y saludable con Jamie",
-          "genero": "Entretenimientos",
-          "descripcion": "Jamie prepara un rico atún sellado con arroz integral y salsa kimchi agridulce. También un estofado de pollo y champiñones. Para un antojo dulce nos trae un postre saludable con fresas. Por último, risotto de calabaza con crema de castañas."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "18:00",
-          "duracion": 30,
-          "titulo": "Los favoritos de los Petersen en Mendoza : Superuco",
-          "genero": "Entretenimientos",
-          "descripcion": "Una visita, en el Valle de Uco, a la bodega de la familia Michelini. Además, los mejores sitios de brunch y pizza, y una recorrida por el Mercado Central."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "18:30",
-          "duracion": 30,
-          "titulo": "Dulces con historia",
-          "genero": "Documental",
-          "descripcion": "Un viaje a la confitería Zuricalday en Bilbao, donde elaboran el bollo de mantequilla, y en Muñoz se prueban los besitos de amantes."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "19:00",
-          "duracion": 30,
-          "titulo": "Estefi Express",
-          "genero": "Entretenimientos",
-          "descripcion": "Con ingredientes simples e ideas express, Estefi Colombo trae recetas deliciosas para realizar en muy poco tiempo: Fritatta de hongos y kale y pastel de lentejas. También prepara sandwich de albóndigas y pepas súper fáciles."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
-          "duracion": 60,
-          "titulo": "Me voy a comer el mundo : Guatemala",
-          "genero": "Documental",
-          "descripcion": "Verónica visita Ciudad de Guatemala y descubre la gastronomía guatemalteca en la capital. Luego, descubre un plato tradicional guatemalteco en un lugar inesperado, ¡un volcán! Además, prueba tradicionales delicias en la ciudad de Antigua Guatemala."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "20:30",
-          "duracion": 30,
-          "titulo": "Los favoritos de Margarita Bernal en Cartagena : Restaurante Alma",
-          "genero": "Cine",
-          "descripcion": "La cocinera colombiana Margarita Bernal visita la histórica ciudad de Cartagena para mostrar sus sitios gastronómicos favoritos. Invita a visitar restaurantes exclusivos, cafeterías, bares típicos y a probar la cocina callejera."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "21:00",
-          "duracion": 30,
-          "titulo": "Celebrar en casa con Julieta y Felicitas : Pescadilla al escabeche; Arroz negro",
-          "genero": "Documental",
-          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen dos estilos distintos para cocinar, pero algo en común: a ambas les encanta recibir amigos y celebrar en casa. En cada capítulo ambas proponen menús originales y riquísimos para no cocinar siempre lo mismo."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:30",
-          "duracion": 30,
-          "titulo": "Los favoritos de los Petersen en Mendoza : Superuco",
-          "genero": "Entretenimientos",
-          "descripcion": "Una visita, en el Valle de Uco, a la bodega de la familia Michelini. Además, los mejores sitios de brunch y pizza, y una recorrida por el Mercado Central."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "22:30",
-          "duracion": 60,
-          "titulo": "Rico y saludable con Jamie",
-          "genero": "Entretenimientos",
-          "descripcion": "Jamie prepara un rico atún sellado con arroz integral y salsa kimchi agridulce. También un estofado de pollo y champiñones. Para un antojo dulce nos trae un postre saludable con fresas. Por último, risotto de calabaza con crema de castañas."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "23:00",
-          "duracion": 30,
-          "titulo": "Las tartas de Ximena : Tarta de potes",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "23:00",
-          "fin": "23:30",
-          "duracion": 30,
-          "titulo": "Guardianes de tradición Argentina",
-          "genero": "Entretenimientos",
-          "descripcion": "En esta ocasión, se visita Casa Sauer. Fundado en 1895 por Carlos Sauer en Colonia Yeruá, departamento Concordia, en la provincia de Entre Ríos, este viejo almacén de ramos generales ofrece comidas caseras danesas."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:00",
-          "duracion": 30,
-          "titulo": "Asado gaucho",
-          "genero": "Entretenimientos",
-          "descripcion": "Ezequiel Persico abre las puertas de su estancia para mostrarle a Tupac el trabajo diario de los gauchos y la preparación del ganado para remate. La jornada culmina con un costillar, picada y unos buñuelos caseros."
-        }
-      ],
+      "lunes": [],
       "martes": [
         {
           "inicio": "00:00",
@@ -2083,9 +1946,354 @@
           "titulo": "Estefi Express",
           "genero": "Entretenimientos",
           "descripcion": "Estefi prepara: revuelto de gramajo, trenza de brócoli, panceta y queso, galletas de avena y chocolate y un exquisito pollo a la naranja con fideos de arroz."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:00",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición Argentina",
+          "genero": "Cine",
+          "descripcion": "En esta ocasión, se visita Casa Villafañez, donde ofrecen comida casera, con platos típicos de la región elaborados por la familia. Su cocinera prepara cazuela de cabrito, humita y la mazamorra, el postre que se ofrece sin cargo para sus clientes."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "04:30",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Pollo a la florentina; Crumble de peras y arándanos",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen dos estilos distintos para cocinar, pero algo en común: a ambas les encanta recibir amigos y celebrar en casa. En cada capítulo ambas proponen menús originales y riquísimos para no cocinar siempre lo mismo."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "05:00",
+          "duracion": 30,
+          "titulo": "Los favoritos de Alex Ruiz en Oaxaca",
+          "genero": "Documental",
+          "descripcion": "Descubren los favoritos de Alex. El Mercado de Tlacolula ofrece Cocina de Humo y el Chef Alex Ruiz muestra cómo se prepara un taco placero. Luego se visita Oaxacalifornia. Además, El Jinete, El Lechoncito de oro y Origen."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross",
+          "genero": "Entretenimientos",
+          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "La panadería dulce de Juan Manuel : Pan de chocolate multicolor; Palitos de naranja",
+          "genero": "Entretenimientos",
+          "descripcion": "Porque no hay panadería sin levadura y no hay dulce sin azúcar, en esta ocasión Juan Manuel Herrera enseña a preparar un divertido y original pan de chocolate multicolor junto a unos sabrosos palitos de naranja."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "10:00",
+          "duracion": 240,
+          "titulo": "Fiesta en casa. Al aire libre : Fideos con almejas",
+          "genero": "Entretenimientos",
+          "descripcion": "Carmen López del Hierro elabora fideos con almejas y mini hamburguesas de ternera my way con bastones de yuca frita."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:30",
+          "duracion": 30,
+          "titulo": "Productos artesanos: Argentina : Cannoli, garrapiñadas de semillas",
+          "genero": "Entretenimientos",
+          "descripcion": "Un vistazo a la preparación de cannoli, un reconocido postre italiano, y garrapiñadas, una mezcla de semillas irresistible."
+        },
+        {
+          "inicio": "10:30",
+          "fin": "11:00",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición Argentina",
+          "genero": "Cine",
+          "descripcion": "En esta ocasión, se visita Casa Villafañez, donde ofrecen comida casera, con platos típicos de la región elaborados por la familia. Su cocinera prepara cazuela de cabrito, humita y la mazamorra, el postre que se ofrece sin cargo para sus clientes."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross",
+          "genero": "Entretenimientos",
+          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
+        },
+        {
+          "inicio": "11:30",
+          "fin": "12:00",
+          "duracion": 30,
+          "titulo": "La Navidad con... : Juan Manuel Herrera",
+          "genero": "Entretenimientos",
+          "descripcion": "Porque no hay Navidad sin pan dulce, ni pan dulce sin Navidad. En esta ocasión, el maestro panadero Juan Manuel Herrera enseña de manera sencilla cómo preparar un sabroso stollen y un infalible pan dulce."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:00",
+          "duracion": 60,
+          "titulo": "De barbacoa con Jamie Oliver",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "La panadería dulce de Juan Manuel : Pan de chocolate multicolor; Palitos de naranja",
+          "genero": "Entretenimientos",
+          "descripcion": "Porque no hay panadería sin levadura y no hay dulce sin azúcar, en esta ocasión Juan Manuel Herrera enseña a preparar un divertido y original pan de chocolate multicolor junto a unos sabrosos palitos de naranja."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi sorprende con una sopa fría de palta y pepino, bifecitos de cerdo con papines y tarta de atún. También prepara pastelitos de manzana para preparar en pocos minutos."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "14:30",
+          "duracion": 30,
+          "titulo": "Los Petersen en el litoral : Pesca del río Paraná",
+          "genero": "Cine",
+          "descripcion": "Los Petersen se adentran en el río Paraná para aprender todos los secretos de la pesca artesanal del dorado y disfrutar una fritanga de pescado a orillas del río. Luego, de la mano de un cocinero local, preparan chupín de pescado de río."
+        },
+        {
+          "inicio": "14:30",
+          "fin": "15:00",
+          "duracion": 30,
+          "titulo": "Dulces con historia",
+          "genero": "Documental",
+          "descripcion": "En el último capítulo de Dulces con historia, una visita a la confitería Micheto en Zaragoza para descubrir los bizcochos de Calatayud. Luego, a conocer la pastelería Otaegui en San Sebastián, donde elaboran la pantxineta."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "15:30",
+          "duracion": 30,
+          "titulo": "Hermana Verónica : Canelones de panqueques",
+          "genero": "Entretenimientos",
+          "descripcion": "La Hermana Verónica prepara unos deliciosos canelones rellenos de pollo y espinaca, y luego comparte un tradicional strudel de manzana, una receta que le enseñó la Hermana Úrsula."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "16:00",
+          "duracion": 30,
+          "titulo": "La Navidad con... : Estefanía Colombo",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi Colombo presenta recetas para sorprender a todos los comensales con opciones dulces e irresistibles: pastel de nuez, torta galesa, tronco de chocolate y turrón duro."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "16:30",
+          "duracion": 30,
+          "titulo": "Las tartas de Ximena : Tarta de hongos",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:30",
+          "duracion": 60,
+          "titulo": "De barbacoa con Jamie Oliver",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "17:30",
+          "fin": "18:00",
+          "duracion": 30,
+          "titulo": "Los Petersen en el litoral : Pesca del río Paraná",
+          "genero": "Cine",
+          "descripcion": "Los Petersen se adentran en el río Paraná para aprender todos los secretos de la pesca artesanal del dorado y disfrutar una fritanga de pescado a orillas del río. Luego, de la mano de un cocinero local, preparan chupín de pescado de río."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "18:30",
+          "duracion": 30,
+          "titulo": "Dulces con historia",
+          "genero": "Documental",
+          "descripcion": "En el último capítulo de Dulces con historia, una visita a la confitería Micheto en Zaragoza para descubrir los bizcochos de Calatayud. Luego, a conocer la pastelería Otaegui en San Sebastián, donde elaboran la pantxineta."
+        },
+        {
+          "inicio": "18:30",
+          "fin": "19:00",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi sorprende con una sopa fría de palta y pepino, bifecitos de cerdo con papines y tarta de atún. También prepara pastelitos de manzana para preparar en pocos minutos."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:00",
+          "duracion": 60,
+          "titulo": "Me voy a comer el mundo",
+          "genero": "Documental",
+          "descripcion": "Se conoce a fondo la cocina de veintidós grandes ciudades de todo el mundo, en las que la periodista visitará sus mercados y restaurantes en su afán por investigar las costumbres de cada destino."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "20:30",
+          "duracion": 30,
+          "titulo": "Los favoritos de Alex Ruiz en Oaxaca",
+          "genero": "Documental",
+          "descripcion": "Descubren los favoritos de Alex. El Mercado de Tlacolula ofrece Cocina de Humo y el Chef Alex Ruiz muestra cómo se prepara un taco placero. Luego se visita Oaxacalifornia. Además, El Jinete, El Lechoncito de oro y Origen."
+        },
+        {
+          "inicio": "20:30",
+          "fin": "21:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Picaña asada y repollitos; Crostata",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen algo en común: a ambas les encanta recibir amigos y celebrar en casa. Feli prende la parrilla para cocinar una picaña asada y repollitos crocantes y Julieta sorprende con una costrata."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:30",
+          "duracion": 30,
+          "titulo": "Los Petersen en el litoral : Pesca del río Paraná",
+          "genero": "Cine",
+          "descripcion": "Los Petersen se adentran en el río Paraná para aprender todos los secretos de la pesca artesanal del dorado y disfrutar una fritanga de pescado a orillas del río. Luego, de la mano de un cocinero local, preparan chupín de pescado de río."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:30",
+          "duracion": 60,
+          "titulo": "De barbacoa con Jamie Oliver",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "22:30",
+          "fin": "23:00",
+          "duracion": 30,
+          "titulo": "Las tartas de Ximena : Tarta de hongos",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "Guardianes de tradición Argentina",
+          "genero": "Cine",
+          "descripcion": "En esta ocasión, se visita Casa Villafañez, donde ofrecen comida casera, con platos típicos de la región elaborados por la familia. Su cocinera prepara cazuela de cabrito, humita y la mazamorra, el postre que se ofrece sin cargo para sus clientes."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "00:00",
+          "duracion": 30,
+          "titulo": "Asado gaucho",
+          "genero": "Entretenimientos",
+          "descripcion": ""
         }
       ],
-      "jueves": [],
+      "jueves": [
+        {
+          "inicio": "00:00",
+          "fin": "00:30",
+          "duracion": 30,
+          "titulo": "Maestros de la pasta",
+          "genero": "Entretenimientos",
+          "descripcion": "Julieta conoce a un auténtico artesano de la pasta y, luego, los secretos del mejor raviol. De regreso a Italia, visita en Calabria a otra nonna con una receta imperdible, y finaliza con una de las pastas más vistosas: los culurgiones."
+        },
+        {
+          "inicio": "00:30",
+          "fin": "01:00",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Picaña asada y repollitos; Crostata",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen algo en común: a ambas les encanta recibir amigos y celebrar en casa. Feli prende la parrilla para cocinar una picaña asada y repollitos crocantes y Julieta sorprende con una costrata."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "Los imperdibles. Buenos Aires",
+          "genero": "Entretenimientos",
+          "descripcion": "Se presentan tres delicias imperdibles: un cremoso helado de mascarpone, oriundo de la ciudad de Quilmes; un sabroso puchero, y una calabaza que, con la suma de algunos ingredientes, se transforma en una exquisitez."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Los favoritos saludables de Mauro Massimino : Tehani",
+          "genero": "Entretenimientos",
+          "descripcion": "Mauro te invita a conocer a Tehani. El almuerzo será en Mudrá, un restaurante de platillos a base de plantas, y para la merienda, ¿qué mejor que las mejores medialunas en Cruasán? El último favorito es un lugar de comida rápida, Avocado Republic."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "02:30",
+          "duracion": 30,
+          "titulo": "La Navidad con el Gourmet : Los infaltables de las fiestas",
+          "genero": "Entretenimientos",
+          "descripcion": "Mauricio selecciona esas recetas que son infaltables en las celebraciones de cada año: el pan dulce de Juan Manuel Herrera, la rosca de reyes de Irvin Quiróz y el budín navideño de pecán de Osvaldo Gross."
+        },
+        {
+          "inicio": "02:30",
+          "fin": "03:00",
+          "duracion": 30,
+          "titulo": "Productos artesanos: México : Merengues mexicanos y barbacoa de hoyo",
+          "genero": "Entretenimientos",
+          "descripcion": "En este capítulo conoceremos a un barbacoyero que realiza todo el proceso de la barbacoa en un ritual inigualable. También, un merenguero nos contará el proceso de elaboración de sus delicados y sabrosos merengues."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "03:30",
+          "duracion": 30,
+          "titulo": "Estefi Express",
+          "genero": "Entretenimientos",
+          "descripcion": "Estefi sorprende con una sopa fría de palta y pepino, bifecitos de cerdo con papines y tarta de atún. También prepara pastelitos de manzana para preparar en pocos minutos."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:00",
+          "duracion": 30,
+          "titulo": "Los fogones tradicionales Argentina : Hernández; Concepción del Uruguay",
+          "genero": "Entretenimientos",
+          "descripcion": "Silvina comparte la receta del pirok, una preparación alemana que se consume usualmente en la región, y los kreppel, un dulce para acompañar las mateadas. Además, Beto Giménez enseña a preparar el tradicional asado con cuero."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "04:30",
+          "duracion": 30,
+          "titulo": "Celebrar en casa con Julieta y Felicitas : Picaña asada y repollitos; Crostata",
+          "genero": "Documental",
+          "descripcion": "Julieta Oriolo y Felicitas Pizarro tienen algo en común: a ambas les encanta recibir amigos y celebrar en casa. Feli prende la parrilla para cocinar una picaña asada y repollitos crocantes y Julieta sorprende con una costrata."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "05:00",
+          "duracion": 30,
+          "titulo": "Los favoritos saludables de Mauro Massimino : Tehani",
+          "genero": "Entretenimientos",
+          "descripcion": "Mauro te invita a conocer a Tehani. El almuerzo será en Mudrá, un restaurante de platillos a base de plantas, y para la merienda, ¿qué mejor que las mejores medialunas en Cruasán? El último favorito es un lugar de comida rápida, Avocado Republic."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:30",
+          "duracion": 30,
+          "titulo": "Los infalibles de Gross",
+          "genero": "Entretenimientos",
+          "descripcion": "El éxito en la pastelería depende de la receta. Qué mejor que contar con una selección de los platos infalibles del maestro Osvaldo Gross para poner manos a la obra."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "Maestros del alfajor : Otras tapas",
+          "genero": "Serie / Ficción",
+          "descripcion": "En este episodio, Juan Manuel Herrera decide ahondar en el mundo de las masas de la golosina: sabores clásicos, reversiones e incluso tapas con harinas alternativas. Un mundo con infinitas variables, pero con su dulzura característica."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "10:00",
+          "duracion": 240,
+          "titulo": "Fiesta en casa. Al aire libre : Chupitos de panna cotta de parmesano",
+          "genero": "Entretenimientos",
+          "descripcion": "Carmen López del Hierro elabora tres recetas deliciosas: chupitos de panna cotta de parmesano con mermelada de tomate, cerdo con frutas secas y panzanella toscana."
+        }
+      ],
       "viernes": [],
       "sabado": [],
       "domingo": []
