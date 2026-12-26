@@ -1,214 +1,62 @@
 {
   "categoria": "internacionales",
-  "actualizado": "2026-12-25 13:14 ART",
+  "actualizado": "2026-12-26 12:31 ART",
   "programacion": {
     "tve": {
-      "lunes": [],
+      "lunes": [
+        {
+          "inicio": "00:35",
+          "fin": "01:33",
+          "duracion": 58,
+          "titulo": "Cachitos de hierro y cromo",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio en modo de lista de reproducción que rescata cerca de 100 canciones o villancicos que forman parte de la memoria histórica televisiva."
+        },
+        {
+          "inicio": "01:33",
+          "fin": "02:45",
+          "duracion": 72,
+          "titulo": "Cachitos de hierro y cromo",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio en modo de lista de reproducción que rescata cerca de 100 canciones o villancicos que forman parte de la memoria histórica televisiva."
+        },
+        {
+          "inicio": "02:45",
+          "fin": "03:30",
+          "duracion": 45,
+          "titulo": "Metrópolis",
+          "genero": "Cine",
+          "descripcion": "Programa sobre cultura y arte contemporáneo que se centra en el videoarte, el cine experimental, los cortometrajes, los documentales de creación, la videodanza, los clips y la creación publicitaria."
+        },
+        {
+          "inicio": "03:30",
+          "fin": "04:30",
+          "duracion": 60,
+          "titulo": "Telediario Matinal",
+          "genero": "Noticiero",
+          "descripcion": "Rápido y exhaustivo repaso de todas las noticias de interés general, tanto nacionales como internacionales y deportivas, la información de la bolsa y sorteos."
+        },
+        {
+          "inicio": "04:30",
+          "fin": "06:35",
+          "duracion": 125,
+          "titulo": "La hora de la 1",
+          "genero": "Deportivo",
+          "descripcion": "Programa con información sobre temas variados ligados a la actualidad, desde política hasta sociedad."
+        },
+        {
+          "inicio": "06:35",
+          "fin": "10:20",
+          "duracion": 225,
+          "titulo": "Mañaneros 360",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa de actualidad que tiene el afán de contar temas de interés para el ciudadano, desde la actualidad política a la crónica social."
+        }
+      ],
       "martes": [],
       "miercoles": [],
       "jueves": [],
-      "viernes": [
-        {
-          "inicio": "00:35",
-          "fin": "01:40",
-          "duracion": 65,
-          "titulo": "Noche de cuentos",
-          "genero": "Entretenimientos",
-          "descripcion": "Camilo, uno de los artistas latinos más escuchados en todo el mundo, se sumerge en una evocadora velada llena de sensibilidad, amor, recuerdos y algunos de los hits más escuchados de su trayectoria musical."
-        },
-        {
-          "inicio": "01:40",
-          "fin": "04:00",
-          "duracion": 140,
-          "titulo": "Viaje al centro de la tele",
-          "genero": "Entretenimientos",
-          "descripcion": "Las caras más frescas y sorprendentes de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "08:00",
-          "duracion": 240,
-          "titulo": "Noticias 24h",
-          "genero": "Noticiero",
-          "descripcion": "Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "08:04",
-          "duracion": 15,
-          "titulo": "Esto es España",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido por la geografía española desde una perspectiva joven y moderna, con el foco puesto en la sostenibilidad, la diversidad y la oferta natural, cultural y social de la España del siglo XXI."
-        },
-        {
-          "inicio": "08:04",
-          "fin": "08:09",
-          "duracion": 15,
-          "titulo": "Esto es España",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido por la geografía española desde una perspectiva joven y moderna, con el foco puesto en la sostenibilidad, la diversidad y la oferta natural, cultural y social de la España del siglo XXI."
-        },
-        {
-          "inicio": "08:09",
-          "fin": "08:10",
-          "duracion": 15,
-          "titulo": "Esto es España",
-          "genero": "Entretenimientos",
-          "descripcion": "Un recorrido por la geografía española desde una perspectiva joven y moderna, con el foco puesto en la sostenibilidad, la diversidad y la oferta natural, cultural y social de la España del siglo XXI."
-        },
-        {
-          "inicio": "08:10",
-          "fin": "09:00",
-          "duracion": 50,
-          "titulo": "Ingeniería romana : Las ciudades I",
-          "genero": "Documental",
-          "descripcion": "Documental que explica cómo Roma sirvió de modelo para el resto de ciudades del Imperio y cómo se fundaba una ciudad: la decisión de la ubicación, los rituales, el marcado de su perímetro, la parcelación o el reparto entre los colonos."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:55",
-          "duracion": 55,
-          "titulo": "Ingeniería romana : Las ciudades II",
-          "genero": "Entretenimientos",
-          "descripcion": "Las ciudades romanas eran vivos ejemplos de prosperidad. Una mirada a gran parte del territorio que abarcaba el Imperio romano con diversos y variados ejemplos de ciudades, así como una explicación de cómo fue el proceso de romanización."
-        },
-        {
-          "inicio": "09:55",
-          "fin": "10:55",
-          "duracion": 60,
-          "titulo": "Ingeniería romana : Carreteras",
-          "genero": "Cine",
-          "descripcion": "Roma poseía un elevado grado de ingeniería para la extracción de los metales y otros minerales y hacía un enorme uso de ellos. Roma puso en marcha la explotación de los recursos mineros en unas magnitudes y dimensiones colosales."
-        },
-        {
-          "inicio": "10:55",
-          "fin": "11:45",
-          "duracion": 50,
-          "titulo": "Telediario 1ª edición",
-          "genero": "Noticiero",
-          "descripcion": "Espacio de información audiovisual que hace un repaso diario a la actualidad general de España y el mundo."
-        },
-        {
-          "inicio": "11:45",
-          "fin": "11:50",
-          "duracion": 15,
-          "titulo": "Deportes",
-          "genero": "Noticiero",
-          "descripcion": "Lo mejor de las noticias en deportes nacionales e internacionales, fútbol, ciclismo, automovilismo, tenis, y mucho más."
-        },
-        {
-          "inicio": "11:50",
-          "fin": "12:35",
-          "duracion": 45,
-          "titulo": "De tapas por España",
-          "genero": "Documental",
-          "descripcion": "Se marida la historia, el arte y la gastronomía. Un recorrido de norte a sur y de este a oeste para disfrutar de las tapas típicas de cada lugar, con pequeños bocados y grandes platos que demuestran el gran legado gastronómico español."
-        },
-        {
-          "inicio": "12:35",
-          "fin": "13:20",
-          "duracion": 45,
-          "titulo": "De tapas por España",
-          "genero": "Documental",
-          "descripcion": "Se marida la historia, el arte y la gastronomía. Un recorrido de norte a sur y de este a oeste para disfrutar de las tapas típicas de cada lugar, con pequeños bocados y grandes platos que demuestran el gran legado gastronómico español."
-        },
-        {
-          "inicio": "13:20",
-          "fin": "14:20",
-          "duracion": 60,
-          "titulo": "El cazador",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuatro concursantes anónimos unen sus conocimientos para ganar al cazador, un auténtico profesional de los concursos televisivos."
-        },
-        {
-          "inicio": "14:20",
-          "fin": "15:20",
-          "duracion": 60,
-          "titulo": "El cazador",
-          "genero": "Entretenimientos",
-          "descripcion": "Cuatro concursantes anónimos unen sus conocimientos para ganar al cazador, un auténtico profesional de los concursos televisivos."
-        },
-        {
-          "inicio": "15:20",
-          "fin": "16:05",
-          "duracion": 45,
-          "titulo": "Saber y ganar",
-          "genero": "Entretenimientos",
-          "descripcion": "Concursos que ponen a prueba los conocimientos y agilidad mental a través de un auténtico bombardeo de preguntas de ámbito general."
-        },
-        {
-          "inicio": "16:05",
-          "fin": "16:55",
-          "duracion": 50,
-          "titulo": "Viaje al centro de la tele",
-          "genero": "Entretenimientos",
-          "descripcion": "Las caras más frescas y sorprendentes de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas."
-        },
-        {
-          "inicio": "16:55",
-          "fin": "17:45",
-          "duracion": 50,
-          "titulo": "Telediario 2a. edición",
-          "genero": "Noticiero",
-          "descripcion": "Telediario con la información más importante de España y del mundo, al momento."
-        },
-        {
-          "inicio": "17:45",
-          "fin": "17:50",
-          "duracion": 15,
-          "titulo": "Deportes",
-          "genero": "Noticiero",
-          "descripcion": "Lo mejor de las noticias en deportes nacionales e internacionales, fútbol, ciclismo, automovilismo, tenis, y mucho más."
-        },
-        {
-          "inicio": "17:50",
-          "fin": "19:30",
-          "duracion": 100,
-          "titulo": "Reyes contra Santa",
-          "genero": "Entretenimientos",
-          "descripcion": "Los Reyes Magos, cansados de que Santa les quite cada vez más protagonismo, deciden enfrentarse a él, sin saber que esa guerra despertará a un enemigo común mucho más peligroso, el Krampus, que llevaba siglos inactivo."
-        },
-        {
-          "inicio": "19:30",
-          "fin": "20:50",
-          "duracion": 80,
-          "titulo": "La pequeña Suiza",
-          "genero": "Documental",
-          "descripcion": "Las aventuras de los habitantes de un pueblo imaginario castellano ubicado en el centro del País Vasco llamado Tellería que desea, tras 700 años de historia, pasar a ser parte del territorio vasco."
-        },
-        {
-          "inicio": "20:50",
-          "fin": "22:00",
-          "duracion": 70,
-          "titulo": "Telepasión",
-          "genero": "Cine",
-          "descripcion": "Programa musical que reúne los rostros famosos y populares de Televisión Española. La temática de esta edición será el cine clásico."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "22:30",
-          "duracion": 30,
-          "titulo": "TD Internacional",
-          "genero": "Noticiero",
-          "descripcion": "Espacio donde se presentan las noticias nacionales e internacionales."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "23:20",
-          "duracion": 50,
-          "titulo": "Cifras y letras",
-          "genero": "Entretenimientos",
-          "descripcion": "Concurso cuyas pruebas deben superarse jugando con cifras y letras, donde en cada entrega, los concursantes luchan por llevarse el gran premio acumulado."
-        },
-        {
-          "inicio": "23:20",
-          "fin": "01:10",
-          "duracion": 110,
-          "titulo": "Explota explota",
-          "genero": "Entretenimientos",
-          "descripcion": "Una joven cambia Roma por Madrid con la esperanza de abrirse camino hacia el estrellato de la televisión."
-        }
-      ],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "01:10",
@@ -467,128 +315,248 @@
           "titulo": "Noticias 24h",
           "genero": "Noticiero",
           "descripcion": "Noticias de los servicios informativos que está dedicado íntegramente a ofrecer información de actualidad y es el más antiguo de los canales de este tipo en España."
+        },
+        {
+          "inicio": "07:30",
+          "fin": "07:45",
+          "duracion": 15,
+          "titulo": "Shalom",
+          "genero": "Entretenimientos",
+          "descripcion": "Una reflexión sobre el pensamiento y la identidad judía, las celebraciones y las actividades relacionadas con la religión, lo que contribuye a una mayor difusión de las diferentes culturas."
+        },
+        {
+          "inicio": "07:45",
+          "fin": "08:00",
+          "duracion": 15,
+          "titulo": "Medina en TVE",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio dedicado a la reflexión religiosa de culto islámico."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:15",
+          "duracion": 15,
+          "titulo": "Buenas noticias TV",
+          "genero": "Noticiero",
+          "descripcion": "Programa que se propone compartir el mensaje de las Buenas Noticias que Jesucristo anunció, pero de forma actual y relevante, utilizando el lenguaje audiovisual, a través de las vidas de cristianos que experimentan la presencia y el poder de Dios."
+        },
+        {
+          "inicio": "08:15",
+          "fin": "08:45",
+          "duracion": 30,
+          "titulo": "Últimas preguntas",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa que narra temas relacionados con la fe, en forma de diálogo y desde la perspectiva del humanismo cristiano. Siempre teniendo en cuenta la dimensión social del hombre y de la perspectiva misionera de la Iglesia Católica."
+        },
+        {
+          "inicio": "08:45",
+          "fin": "08:50",
+          "duracion": 15,
+          "titulo": "Testimonio",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio católico en el que una persona da testimonio público de su fe, con el fin de promover la fe cristiana en la fuerza que genera la comunicación social de ese testimonio."
+        },
+        {
+          "inicio": "08:50",
+          "fin": "09:20",
+          "duracion": 30,
+          "titulo": "Pueblo de Dios",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa de reportajes sobre los que tienen fe y demuestran que otro mundo es posible. Se comparten experiencias e iniciativas de personas comprometidas en acciones de solidaridad."
+        },
+        {
+          "inicio": "09:20",
+          "fin": "10:20",
+          "duracion": 60,
+          "titulo": "Imprescindibles",
+          "genero": "Entretenimientos",
+          "descripcion": "Conociendo las distintas personalidades a través de varios testimonios."
+        },
+        {
+          "inicio": "10:20",
+          "fin": "10:55",
+          "duracion": 35,
+          "titulo": "Conversatorios en Casa de América",
+          "genero": "Entretenimientos",
+          "descripcion": "Un programa de entrevistas a reconocidos personajes en una conversación tranquila para ahondar en la riqueza, la diversidad y la cultura de las sociedades latinoamericanas."
+        },
+        {
+          "inicio": "10:55",
+          "fin": "11:45",
+          "duracion": 50,
+          "titulo": "Telediario 1ª edición",
+          "genero": "Noticiero",
+          "descripcion": "Espacio de información audiovisual que hace un repaso diario a la actualidad general de España y el mundo."
+        },
+        {
+          "inicio": "11:45",
+          "fin": "11:50",
+          "duracion": 15,
+          "titulo": "Deportes",
+          "genero": "Noticiero",
+          "descripcion": "Lo mejor de las noticias en deportes nacionales e internacionales, fútbol, ciclismo, automovilismo, tenis, y mucho más."
+        },
+        {
+          "inicio": "11:50",
+          "fin": "12:20",
+          "duracion": 30,
+          "titulo": "De seda y hierro",
+          "genero": "Documental",
+          "descripcion": "Programa que cuenta la vida cotidiana de personas con discapacidad y dependencia, con emocionantes historias narradas en primera persona."
+        },
+        {
+          "inicio": "12:20",
+          "fin": "12:50",
+          "duracion": 30,
+          "titulo": "RTVE Responde",
+          "genero": "Entretenimientos",
+          "descripcion": "El primer sábado de cada mes, la Defensora responde a las quejas y preguntas de los ciudadanos que tienen sobre el canal y otros medios."
+        },
+        {
+          "inicio": "12:50",
+          "fin": "13:50",
+          "duracion": 60,
+          "titulo": "Baserri Gourmet",
+          "genero": "Cine",
+          "descripcion": "El cocinero Julius Bienert realiza un viaje gastronómico y sentimental a través del País Vasco para dar a conocer la historia y el patrimonio arquitectónico y paisajístico de antiguos caseríos que han sido reconvertidos en restaurantes."
+        },
+        {
+          "inicio": "13:50",
+          "fin": "14:15",
+          "duracion": 25,
+          "titulo": "Flash moda",
+          "genero": "Entretenimientos",
+          "descripcion": "Una revista informativa sobre el mundo de la moda presentado por Nieves Álvarez."
+        },
+        {
+          "inicio": "14:15",
+          "fin": "16:10",
+          "duracion": 115,
+          "titulo": "D corazón",
+          "genero": "Entretenimientos",
+          "descripcion": "Un repaso a toda la actualidad social de España."
+        },
+        {
+          "inicio": "16:10",
+          "fin": "16:55",
+          "duracion": 45,
+          "titulo": "Saber y ganar - Fin de semana",
+          "genero": "Entretenimientos",
+          "descripcion": "Concursos que ponen a prueba los conocimientos y agilidad mental a través de un auténtico bombardeo de preguntas de ámbito general."
+        },
+        {
+          "inicio": "16:55",
+          "fin": "17:50",
+          "duracion": 55,
+          "titulo": "Telediario 2a. edición",
+          "genero": "Noticiero",
+          "descripcion": "Telediario con la información más importante de España y del mundo, al momento."
+        },
+        {
+          "inicio": "17:50",
+          "fin": "17:55",
+          "duracion": 15,
+          "titulo": "Deportes",
+          "genero": "Noticiero",
+          "descripcion": "Lo mejor de las noticias en deportes nacionales e internacionales, fútbol, ciclismo, automovilismo, tenis, y mucho más."
+        },
+        {
+          "inicio": "17:55",
+          "fin": "18:00",
+          "duracion": 15,
+          "titulo": "Cine de barrio : ¡Se armó el Belén!",
+          "genero": "Cine",
+          "descripcion": "Emisión de la película con la presencia de dos de sus intérpretes: Juan Margallo y Luis Marín. El programa despide el año con la cantante Pasión Vega."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "19:50",
+          "duracion": 110,
+          "titulo": "Cine de barrio : ¡Se armó el Belén!",
+          "genero": "Cine",
+          "descripcion": "Emisión de la película con la presencia de dos de sus intérpretes: Juan Margallo y Luis Marín. El programa despide el año con la cantante Pasión Vega."
+        },
+        {
+          "inicio": "19:50",
+          "fin": "20:25",
+          "duracion": 35,
+          "titulo": "Viaje al centro de la tele",
+          "genero": "Entretenimientos",
+          "descripcion": "Las caras más frescas y sorprendentes de algunas de las mejores imágenes que Televisión Española ha mostrado en las últimas décadas."
+        },
+        {
+          "inicio": "20:25",
+          "fin": "21:35",
+          "duracion": 70,
+          "titulo": "Cosas nuestras",
+          "genero": "Documental",
+          "descripcion": "Actualidad, sucesos, clima, curiosidades, naturaleza y juegos con un tono familiar."
+        },
+        {
+          "inicio": "21:35",
+          "fin": "22:00",
+          "duracion": 25,
+          "titulo": "Aquí la Tierra",
+          "genero": "Entretenimientos",
+          "descripcion": "Una mirada sobre cómo la salud, la arquitectura, la conducta, incluso el arte o la economía, pueden estar condicionados por la meteorología."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "22:30",
+          "duracion": 30,
+          "titulo": "TD Internacional",
+          "genero": "Noticiero",
+          "descripcion": "Espacio donde se presentan las noticias nacionales e internacionales."
+        },
+        {
+          "inicio": "22:30",
+          "fin": "22:35",
+          "duracion": 15,
+          "titulo": "La suerte en tus manos",
+          "genero": "Entretenimientos",
+          "descripcion": "Se hace un análisis de los juegos de loterías y apuestas del Estado, y se retransmite el sorteo de Bonoloto y de Euromillones del viernes."
+        },
+        {
+          "inicio": "22:35",
+          "fin": "23:35",
+          "duracion": 60,
+          "titulo": "Imprescindibles",
+          "genero": "Entretenimientos",
+          "descripcion": "Conociendo las distintas personalidades a través de varios testimonios."
+        },
+        {
+          "inicio": "23:35",
+          "fin": "00:35",
+          "duracion": 60,
+          "titulo": "Cachitos de hierro y cromo",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio en modo de lista de reproducción que rescata cerca de 100 canciones o villancicos que forman parte de la memoria histórica televisiva."
         }
       ]
     },
     "antena3": {
-      "lunes": [],
+      "lunes": [
+        {
+          "inicio": "02:00",
+          "fin": "04:00",
+          "duracion": 120,
+          "titulo": "Noticias",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias de actualidad del acontecer español e internacional."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "09:00",
+          "duracion": 300,
+          "titulo": "Espejo público",
+          "genero": "Noticiero",
+          "descripcion": "Reportajes sobre temas variados, noticias de interés público, las mejores entrevistas políticas, investigaciones especiales de toda índole que analiza las problemáticas de forma profunda y desde un punto de vista objetivo."
+        }
+      ],
       "martes": [],
       "miercoles": [],
       "jueves": [],
-      "viernes": [
-        {
-          "inicio": "01:00",
-          "fin": "03:00",
-          "duracion": 120,
-          "titulo": "Será anunciado",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación que se anunciará."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "09:00",
-          "duracion": 360,
-          "titulo": "Aquí no hay quien viva : Especial de Navidad",
-          "genero": "Entretenimientos",
-          "descripcion": "Neox propone una divertida entrada de año."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "11:00",
-          "duracion": 120,
-          "titulo": "Zapeando",
-          "genero": "Entretenimientos",
-          "descripcion": "Se abordan temas de interés en las redes sociales, comentarios, divertidos montajes, y por supuesto, videos de zapping."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "11:45",
-          "duracion": 45,
-          "titulo": "Noticias",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias de actualidad del acontecer español e internacional."
-        },
-        {
-          "inicio": "11:45",
-          "fin": "14:45",
-          "duracion": 180,
-          "titulo": "Equipo de investigación",
-          "genero": "Entretenimientos",
-          "descripcion": "Un equipo de periodistas, encabezados por Gloria Serra, conducen reportajes sobre diversos temas de interés social."
-        },
-        {
-          "inicio": "14:45",
-          "fin": "15:45",
-          "duracion": 60,
-          "titulo": "Tu Tiempo con Roberto Brasero",
-          "genero": "Entretenimientos",
-          "descripcion": "Una nueva manera de ver la información meteorológica. Previsiones del tiempo de una forma sencilla y amena."
-        },
-        {
-          "inicio": "15:45",
-          "fin": "16:45",
-          "duracion": 60,
-          "titulo": "Cocina abierta de Karlos Arguiñano",
-          "genero": "Infantil",
-          "descripcion": "Karlos Arguiñano ofrece diversión e innovación para que comer cada día no sea una tarea monótona. Los niños son los que dan más guerra a la hora de comer, por eso Arguiñano no se olvidará de ellos y propondrá platos divertidos para sus paladares."
-        },
-        {
-          "inicio": "16:45",
-          "fin": "17:00",
-          "duracion": 15,
-          "titulo": "Pasapalabra",
-          "genero": "Entretenimientos",
-          "descripcion": "El mítico concurso regresa, renovado de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "17:45",
-          "duracion": 45,
-          "titulo": "Noticias",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias de actualidad del acontecer español e internacional."
-        },
-        {
-          "inicio": "17:45",
-          "fin": "20:30",
-          "duracion": 165,
-          "titulo": "Aquí no hay quien viva : Especial de Navidad",
-          "genero": "Entretenimientos",
-          "descripcion": "Neox propone una divertida entrada de año."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "21:30",
-          "duracion": 60,
-          "titulo": "La ruleta de la suerte",
-          "genero": "Entretenimientos",
-          "descripcion": "Los concursantes deben adivinar oraciones llenando los vacíos con letras adivinadas que ellos enuncian, el que adivine una letra perteneciente a la frase gana un premio monetario y el premio se incrementa si adivina la frase completa."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "22:30",
-          "duracion": 60,
-          "titulo": "Pasapalabra",
-          "genero": "Entretenimientos",
-          "descripcion": "El mítico concurso regresa, renovado de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "23:30",
-          "duracion": 60,
-          "titulo": "El Hormiguero",
-          "genero": "Entretenimientos",
-          "descripcion": "Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "02:00",
-          "duracion": 150,
-          "titulo": "Lo mejor de La Voz",
-          "genero": "Entretenimientos",
-          "descripcion": "Especial que recopila los momentos más épicos y divertidos del programa \"La Voz\"."
-        }
-      ],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "02:00",
@@ -759,15 +727,131 @@
           "titulo": "Aquí no hay quien viva : Especial de Navidad",
           "genero": "Entretenimientos",
           "descripcion": "Neox propone una divertida entrada de año."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "09:00",
+          "duracion": 180,
+          "titulo": "Aquí no hay quien viva : Especial de Navidad",
+          "genero": "Entretenimientos",
+          "descripcion": "Neox propone una divertida entrada de año."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "11:00",
+          "duracion": 120,
+          "titulo": "Cocina abierta",
+          "genero": "Infantil",
+          "descripcion": "Karlos Arguiñano ofrece diversión e innovación para que comer cada día no sea una tarea monótona. Los niños son los que dan más guerra a la hora de comer, por eso Arguiñano no se olvidará de ellos y propondrá platos divertidos para sus paladares."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:45",
+          "duracion": 45,
+          "titulo": "Noticias",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias de actualidad del acontecer español e internacional."
+        },
+        {
+          "inicio": "11:45",
+          "fin": "12:00",
+          "duracion": 15,
+          "titulo": "Centímetros cúbicos",
+          "genero": "Entretenimientos",
+          "descripcion": "Expertos en motor traen entrevistas, reportajes de seguridad vial, las nuevas tecnologías y pruebas a fondo con autos excepcionales."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "13:00",
+          "duracion": 60,
+          "titulo": "El Hormiguero",
+          "genero": "Entretenimientos",
+          "descripcion": "Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "14:00",
+          "duracion": 60,
+          "titulo": "Frontón",
+          "genero": "Deportivo",
+          "descripcion": "Los comienzos modestos de cinco peloteros dispuestos a conservar el deporte."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "15:00",
+          "duracion": 60,
+          "titulo": "Equipo de investigación",
+          "genero": "Entretenimientos",
+          "descripcion": "Un equipo de periodistas, encabezados por Gloria Serra, conducen reportajes sobre diversos temas de interés social."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "16:00",
+          "duracion": 60,
+          "titulo": "El club de la comedia",
+          "genero": "Cine",
+          "descripcion": "Un espacio de sketches, monólogos y confesiones cargadas de humor."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "17:00",
+          "duracion": 60,
+          "titulo": "Hoteles con encanto",
+          "genero": "Entretenimientos",
+          "descripcion": "Un programa que muestra las particularidades que diferencian a un hotel de otro."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "17:45",
+          "duracion": 45,
+          "titulo": "Noticias",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias de actualidad del acontecer español e internacional."
+        },
+        {
+          "inicio": "17:45",
+          "fin": "19:00",
+          "duracion": 75,
+          "titulo": "Los protegidos: El regreso",
+          "genero": "Entretenimientos",
+          "descripcion": "Han pasado ocho años desde que la familia Castillo Rey tuvo un final feliz. Sin embargo, el paso del tiempo, el destino y un suceso desconocido los han ido separando. Ahora, una grave amenaza se cierne sobre ellos."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:30",
+          "duracion": 90,
+          "titulo": "Sueños de libertad",
+          "genero": "Documental",
+          "descripcion": "Begoña Montes es una mujer que vive atrapada en un matrimonio tóxico y busca la ansiada libertad en la España de 1958. Amor, rivalidad, familia, amistad, duelos de clases y, una historia optimista y esperanzadora."
+        },
+        {
+          "inicio": "20:30",
+          "fin": "22:30",
+          "duracion": 120,
+          "titulo": "Pasapalabra",
+          "genero": "Entretenimientos",
+          "descripcion": "El mítico concurso regresa, renovado de la mano de Roberto Leal. Uno de los puntos fuertes del concurso son los invitados, que ayudan a los concursantes a conseguir el mayor número de segundos posible para la prueba final."
+        },
+        {
+          "inicio": "22:30",
+          "fin": "23:30",
+          "duracion": 60,
+          "titulo": "El Hormiguero",
+          "genero": "Entretenimientos",
+          "descripcion": "Se presentan contenidos que giran en torno al humor, las entrevistas y los experimentos de divulgación científica."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "02:00",
+          "duracion": 150,
+          "titulo": "Atraco a las 3... y media",
+          "genero": "Entretenimientos",
+          "descripcion": "Los empleados de una sucursal bancaria madrileña descubren que la empresa pretende despedirlos y como respuesta todos planean un robo perfecto."
         }
       ]
     },
     "galicia_tv": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [
+      "lunes": [
         {
           "inicio": "00:00",
           "fin": "01:00",
@@ -775,22 +859,6 @@
           "titulo": "Libro de familia",
           "genero": "Documental",
           "descripcion": "A historia de tres familias galegas de distinta procedencia social que viven en Santalla, una vila rural galega dos años 60."
-        },
-        {
-          "inicio": "00:07",
-          "fin": "00:33",
-          "duracion": 26,
-          "titulo": "Libro de familia",
-          "genero": "Documental",
-          "descripcion": "Narra la historia de tres familias gallegas de distinta procedencia social, ubicadas en Santalla, una villa rural de la década de los sesenta. Los Cabanas son trabajadores de toda la vida y también propietarios de una tienda de ultramarinos; los Lamela son descendientes de terratenientes, encabezados por don Román Lamela; la tercera es los Freire, una familia indiana que llega a Santalla proveniente de Venezuela. En Santalla hay un supuesto santo que realiza milagros a cambio de favores."
-        },
-        {
-          "inicio": "00:33",
-          "fin": "01:17",
-          "duracion": 44,
-          "titulo": "Libro de familia",
-          "genero": "Noticiero",
-          "descripcion": "Narra la historia de tres familias gallegas de distinta procedencia social, ubicadas en Santalla, una villa rural de la década de los sesenta. Los Cabanas son trabajadores de toda la vida y también propietarios de una tienda de ultramarinos; los Lamela son descendientes de terratenientes, encabezados por don Román Lamela; la tercera es los Freire, una familia indiana que llega a Santalla proveniente de Venezuela. La noticia de la posible construcción de viviendas económicas en Santalla entusiasma a muchos vecinos."
         },
         {
           "inicio": "01:00",
@@ -801,318 +869,50 @@
           "descripcion": "A historia de tres familias galegas de distinta procedencia social que viven en Santalla, una vila rural galega dos años 60."
         },
         {
-          "inicio": "01:17",
-          "fin": "02:26",
-          "duracion": 69,
-          "titulo": "Libro de familia",
-          "genero": "Documental",
-          "descripcion": "Narra la historia de tres familias gallegas de distinta procedencia social, ubicadas en Santalla, una villa rural de la década de los sesenta. Los Cabanas son trabajadores de toda la vida y también propietarios de una tienda de ultramarinos; los Lamela son descendientes de terratenientes, encabezados por don Román Lamela; la tercera es los Freire, una familia indiana que llega a Santalla proveniente de Venezuela. Elías y Carmiña juegan a convertirse en defensores de los pobres y oprimidos en las montañas de Santalla."
-        },
-        {
           "inicio": "01:56",
-          "fin": "05:00",
-          "duracion": 184,
+          "fin": "02:00",
+          "duracion": 15,
           "titulo": "Información estado do mar mañá",
           "genero": "Deportivo",
           "descripcion": "Microespacio que ofrece la información meteorológica marítima. \"Estado do mar\" está dedicado fundamentalmente a la gente de mar y a los aficionados de los deportes náuticos."
         },
         {
-          "inicio": "02:26",
-          "fin": "05:00",
-          "duracion": 154,
-          "titulo": "Información estado do mar mañá",
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "Galicia por diante",
+          "genero": "Noticiero",
+          "descripcion": "Faladoiro informativo presentado por Celia Rúa e Luís Ojea dende o estudio multimedia da Radio Galega."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "04:00",
+          "duracion": 60,
+          "titulo": "Galicia por diante",
           "genero": "Entretenimientos",
-          "descripcion": "No hay información disponible."
+          "descripcion": "Espacio que aborda temas que competen a la actualidad."
         },
         {
-          "inicio": "05:00",
-          "fin": "05:15",
-          "duracion": 15,
-          "titulo": "Hora galega",
-          "genero": "Documental",
-          "descripcion": "Conozca las historias cotidianas de los gallegos."
-        },
-        {
-          "inicio": "05:15",
-          "fin": "06:00",
-          "duracion": 45,
-          "titulo": "A voltas co prato",
-          "genero": "Entretenimientos",
-          "descripcion": "Fran Cañotas conduce un programa en el que dos chefs trabajan a contrarreloj para ofrecer un plato que conquiste el paladar del comensal del día."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "09:00",
-          "duracion": 210,
-          "titulo": "Cos pes na terra",
-          "genero": "Entretenimientos",
-          "descripcion": "Programa dedicado a profesionales que apuestan por una vida lejos de la ciudad, trabajando en el campo con proyectos que abarcan diversos ámbitos."
-        },
-        {
-          "inicio": "06:00",
+          "inicio": "04:00",
           "fin": "06:30",
-          "duracion": 30,
+          "duracion": 150,
           "titulo": "Bos días",
           "genero": "Noticiero",
           "descripcion": "Todas las noticias del día donde se incorporan conexiones en vivo cuando los eventos lo requieren. Almudena R. de Urzáiz es el impulsor de la noticia. La información deportiva es proporcionada por Terio Carrera."
         },
         {
           "inicio": "06:30",
-          "fin": "10:00",
-          "duracion": 210,
-          "titulo": "Cos pés na terra",
-          "genero": "Documental",
-          "descripcion": "En este programa seguimos historias humanas, con un esfuerzo emocionante y mucha tenacidad, con humor y simpatía, que nos proporcionan una elección inequívoca de utilizar la tierra como un medio para desarrollar trabajo."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:25",
-          "duracion": 25,
-          "titulo": "Galicia Noticias Mañá",
-          "genero": "Noticiero",
-          "descripcion": "Raúl Quián presenta este espacio que Televisión de Galicia dedica a la información de proximidad, prestando especial atención a la actualidad de la comunidad autónoma gallega."
-        },
-        {
-          "inicio": "09:25",
-          "fin": "10:05",
-          "duracion": 40,
-          "titulo": "Telexornal mediodía",
-          "genero": "Entretenimientos",
-          "descripcion": "Presenta Marta Darriba ao mediodía, Pablo Muñoz no serán e David Valverde na fin de semana."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "Galicia noticias",
-          "genero": "Noticiero",
-          "descripcion": "Edición informativa en la que podrás mantenerte al tanto del acontecer local, nacional e internacional, resaltando los principales acontecimientos que causan furor en la actualidad en materia política, económica y social."
-        },
-        {
-          "inicio": "10:05",
-          "fin": "10:27",
-          "duracion": 22,
-          "titulo": "En xogo",
-          "genero": "Entretenimientos",
-          "descripcion": "Información deportiva, a cargo de Carlos Macía ao mediodía, Lorena Pose pola noite, e Irene Lourido durante a fin de semana. Óscar Benito ponse á fronte dos sábados e domingos, mentres que Gustavo Varela presenta o resumo da xornada do domingo."
-        },
-        {
-          "inicio": "10:27",
-          "fin": "13:00",
-          "duracion": 153,
-          "titulo": "O tempo",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio de Televisión de Galicia dedicado a la información meteorológica de la mano de Xesús Peleteiro, Ana Celia Vázquez, Diego Viaño y Noelia Rodríguez."
-        },
-        {
-          "inicio": "10:30",
-          "fin": "11:15",
-          "duracion": 45,
-          "titulo": "Telexornal",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias e información de Galicia."
-        },
-        {
-          "inicio": "11:15",
-          "fin": "11:30",
-          "duracion": 15,
-          "titulo": "En xogo",
-          "genero": "Deportivo",
-          "descripcion": "Carlos Macía y Jessica Figueroa presentan el resumen de toda la jornada de Liga de Primera División, con especial atención a Celta y Deportivo, y sin perder de vista los equipos de Segunda B y de la Tercera División gallega."
-        },
-        {
-          "inicio": "11:30",
-          "fin": "11:40",
-          "duracion": 15,
-          "titulo": "O tempo",
-          "genero": "Entretenimientos",
-          "descripcion": "Mantente actualizado con los principales informes que reseñan las condiciones climáticas de diferentes regiones de España, para que puedas saber si te espera un día soleado, nublado o lluvioso."
-        },
-        {
-          "inicio": "11:40",
-          "fin": "13:10",
-          "duracion": 90,
-          "titulo": "En compañía de loli - Especiais parellas",
-          "genero": "Entretenimientos",
-          "descripcion": "No hay información disponible."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:30",
-          "duracion": 90,
-          "titulo": "Hora galega",
-          "genero": "Documental",
-          "descripcion": "Espazo no que a actualidade e a frescura acompañan o espectador con temas próximos que nos descobren que o noso país é único. As súas xentes, os barrios, a veciñanza, a cultura popular, a gastronomía, as tradicións, os produtos do país... xúntanse en \"Hora galega\"."
-        },
-        {
-          "inicio": "13:10",
-          "fin": "15:30",
-          "duracion": 140,
-          "titulo": "Nadal challenge",
-          "genero": "Entretenimientos",
-          "descripcion": "Un concurso que busca las mejores casas iluminadas."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "15:15",
-          "duracion": 45,
-          "titulo": "O campo é noso",
-          "genero": "Documental",
-          "descripcion": "Novo programa dedicado ao sector primario galego, que amosará as historias e o traballo das persoas que viven do campo e do mar. O formato aposta pola proximidade, o humor e a autenticidade para achegarlles aos espectadores unha visión diferente do rural galego."
-        },
-        {
-          "inicio": "15:15",
-          "fin": "16:00",
-          "duracion": 45,
-          "titulo": "A voltas co prato",
-          "genero": "Entretenimientos",
-          "descripcion": "Cada día, dous cociñeiros traballan contra o reloxo para ofertar un prato que conquiste o padal do convidado ou convidada do día. Fran Cañotas arbitra esta competición na que non falta o humor."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "17:00",
-          "duracion": 90,
-          "titulo": "O campo é noso",
-          "genero": "Documental",
-          "descripcion": "Un espacio que muestra la vida cotidiana, el trabajo, las rutinas y las historias de jóvenes, ganaderos y agricultores que viven y trabajan en el medio rural gallego."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:30",
-          "duracion": 30,
-          "titulo": "Telexornal serán",
-          "genero": "Entretenimientos",
-          "descripcion": "Presenta Marta Darriba ao mediodía, Pablo Muñoz no serán e David Valverde na fin de semana."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "16:36",
-          "duracion": 15,
-          "titulo": "En xogo",
-          "genero": "Entretenimientos",
-          "descripcion": "Información deportiva, a cargo de Carlos Macía ao mediodía, Lorena Pose pola noite, e Irene Lourido durante a fin de semana. Óscar Benito ponse á fronte dos sábados e domingos, mentres que Gustavo Varela presenta o resumo da xornada do domingo."
-        },
-        {
-          "inicio": "16:36",
-          "fin": "16:44",
-          "duracion": 15,
-          "titulo": "O tempo",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio de Televisión de Galicia dedicado a la información meteorológica de la mano de Xesús Peleteiro, Ana Celia Vázquez, Diego Viaño y Noelia Rodríguez."
-        },
-        {
-          "inicio": "16:44",
-          "fin": "19:29",
-          "duracion": 165,
-          "titulo": "Luar",
-          "genero": "Entretenimientos",
-          "descripcion": "Musical presentado por Xosé Ramón Gayoso e Laura Boado. Ofrece humor, concursos e as actuacións máis destacadas da música galega e nacional."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "17:30",
-          "duracion": 30,
-          "titulo": "Telexornal",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias e información de Galicia."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "17:36",
-          "duracion": 15,
-          "titulo": "En xogo",
-          "genero": "Deportivo",
-          "descripcion": "Carlos Macía y Jessica Figueroa presentan el resumen de toda la jornada de Liga de Primera División, con especial atención a Celta y Deportivo, y sin perder de vista los equipos de Segunda B y de la Tercera División gallega."
-        },
-        {
-          "inicio": "17:36",
-          "fin": "17:39",
-          "duracion": 15,
-          "titulo": "O tempo",
-          "genero": "Entretenimientos",
-          "descripcion": "Mantente actualizado con los principales informes que reseñan las condiciones climáticas de diferentes regiones de España, para que puedas saber si te espera un día soleado, nublado o lluvioso."
-        },
-        {
-          "inicio": "17:39",
-          "fin": "20:00",
-          "duracion": 141,
-          "titulo": "Luar",
-          "genero": "Entretenimientos",
-          "descripcion": "Se trata de un programa que mezcla la música con el humor, y que tiene como principal objetivo promover lo más novedoso dentro de ambos rubros, a través de distintas secciones y concursos."
-        },
-        {
-          "inicio": "19:29",
-          "fin": "20:19",
-          "duracion": 50,
-          "titulo": "A vida é vella",
-          "genero": "Entretenimientos",
-          "descripcion": "A vida é vella"
-        },
-        {
-          "inicio": "20:00",
-          "fin": "20:25",
-          "duracion": 25,
-          "titulo": "Cos pés na terra",
-          "genero": "Documental",
-          "descripcion": "En este programa seguimos historias humanas, con un esfuerzo emocionante y mucha tenacidad, con humor y simpatía, que nos proporcionan una elección inequívoca de utilizar la tierra como un medio para desarrollar trabajo."
-        },
-        {
-          "inicio": "20:19",
-          "fin": "20:49",
-          "duracion": 30,
-          "titulo": "Ribeiras de salitre",
-          "genero": "Documental",
-          "descripcion": "Programa conducido por Xosé Henrique Rivadulla Corcón en el que se pone de relieve la rica cultura marítima gallega a través de historias contadas por los propios profesionales del sector."
-        },
-        {
-          "inicio": "20:25",
-          "fin": "21:15",
-          "duracion": 50,
-          "titulo": "Telexornal",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias e información de Galicia."
-        },
-        {
-          "inicio": "20:49",
-          "fin": "23:00",
-          "duracion": 131,
-          "titulo": "Ribeiras de salitre",
-          "genero": "Documental",
-          "descripcion": "Programa conducido por Xosé Henrique Rivadulla Corcón en el que se pone de relieve la rica cultura marítima gallega a través de historias contadas por los propios profesionales del sector."
-        },
-        {
-          "inicio": "21:15",
-          "fin": "22:02",
-          "duracion": 47,
-          "titulo": "En xogo",
-          "genero": "Deportivo",
-          "descripcion": "Carlos Macía y Jessica Figueroa presentan el resumen de toda la jornada de Liga de Primera División, con especial atención a Celta y Deportivo, y sin perder de vista los equipos de Segunda B y de la Tercera División gallega."
-        },
-        {
-          "inicio": "22:02",
-          "fin": "22:11",
-          "duracion": 15,
-          "titulo": "O tempo",
-          "genero": "Entretenimientos",
-          "descripcion": "Mantente actualizado con los principales informes que reseñan las condiciones climáticas de diferentes regiones de España, para que puedas saber si te espera un día soleado, nublado o lluvioso."
-        },
-        {
-          "inicio": "22:11",
-          "fin": "00:56",
-          "duracion": 165,
-          "titulo": "Luar",
-          "genero": "Entretenimientos",
-          "descripcion": "Se trata de un programa que mezcla la música con el humor, y que tiene como principal objetivo promover lo más novedoso dentro de ambos rubros, a través de distintas secciones y concursos."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "00:00",
+          "fin": "07:30",
           "duracion": 60,
-          "titulo": "Libro de familia",
+          "titulo": "Cos pés na terra",
           "genero": "Documental",
-          "descripcion": "A historia de tres familias galegas de distinta procedencia social que viven en Santalla, una vila rural galega dos años 60."
+          "descripcion": "En este programa seguimos historias humanas, con un esfuerzo emocionante y mucha tenacidad, con humor y simpatía, que nos proporcionan una elección inequívoca de utilizar la tierra como un medio para desarrollar trabajo."
         }
       ],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "00:00",
@@ -1523,6 +1323,318 @@
           "titulo": "Santa Misa",
           "genero": "Entretenimientos",
           "descripcion": "Santa Misa"
+        },
+        {
+          "inicio": "05:15",
+          "fin": "05:35",
+          "duracion": 20,
+          "titulo": "Vivir o mar",
+          "genero": "Noticiero",
+          "descripcion": "Este espacio, con vocación didáctica, se especializa en el desarrollo de reportes informativos sobre las actividades marítimas y de pesca en Galicia, un sector de gran importancia socio-económica en nuestro país."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:10",
+          "duracion": 40,
+          "titulo": "Bos días fin de semana",
+          "genero": "Noticiero",
+          "descripcion": "Espacio de fin de semana realizado por los servicios informativos de Televisión de Galicia que hace un repaso de la actualidad."
+        },
+        {
+          "inicio": "05:35",
+          "fin": "05:50",
+          "duracion": 15,
+          "titulo": "Nacer de novo",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio dedicado a la iglesia evangélica, que presenta Xaime Fernández Garrido, que incluye entrevistas y reportajes. Tiene como objetivo conectar y ayudar a su público a nivel social, de relaciones o económico, y lo hacen de manera ininterrumpida desde hace ya 30 años. A través del Nuevo Testamento, 'Nacer de novo' busca la ayuda social por medio de la emisión televisiva."
+        },
+        {
+          "inicio": "05:50",
+          "fin": "06:00",
+          "duracion": 15,
+          "titulo": "Polo camiño da fe",
+          "genero": "Entretenimientos",
+          "descripcion": "Edición que presenta interesantes temas actuales relacionados con la fe, los sacramentos, la misa, el evangelio, la meditación, los encuentros espirituales y algunos consejos útiles para los creyentes."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:30",
+          "duracion": 30,
+          "titulo": "Santa misa",
+          "genero": "Entretenimientos",
+          "descripcion": "La misa dominical transmitida desde distintas iglesias católicas de nuestro país."
+        },
+        {
+          "inicio": "06:10",
+          "fin": "07:00",
+          "duracion": 50,
+          "titulo": "O campo é noso fin de semana",
+          "genero": "Entretenimientos",
+          "descripcion": "Edición de fin de semana do agroreality que segue o día a día de agricultores e gandeiros."
+        },
+        {
+          "inicio": "06:30",
+          "fin": "07:00",
+          "duracion": 30,
+          "titulo": "Bos días - Fin de semana",
+          "genero": "Noticiero",
+          "descripcion": "Espacio de fin de semana realizado por los servicios informativos de Televisión de Galicia que hace un repaso de la actualidad con la conducción de Chus Tanoira."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:50",
+          "duracion": 50,
+          "titulo": "O campo é noso - Fin de semana",
+          "genero": "Documental",
+          "descripcion": "Un espacio que muestra la vida cotidiana, el trabajo, las rutinas y las historias de jóvenes, ganaderos y agricultores que viven y trabajan en el medio rural gallego."
+        },
+        {
+          "inicio": "07:50",
+          "fin": "08:40",
+          "duracion": 50,
+          "titulo": "Cos pés na terra",
+          "genero": "Documental",
+          "descripcion": "En este programa seguimos historias humanas, con un esfuerzo emocionante y mucha tenacidad, con humor y simpatía, que nos proporcionan una elección inequívoca de utilizar la tierra como un medio para desarrollar trabajo."
+        },
+        {
+          "inicio": "08:40",
+          "fin": "10:00",
+          "duracion": 80,
+          "titulo": "Octavio e outros animaliños",
+          "genero": "Documental",
+          "descripcion": "El programa abre las puertas del centro de trabajo y la vida cotidiana de Octavio Villazala para explorar el vínculo entre humanos y diversas especies. A través de historias reales, revela que los animales son mucho más que simples mascotas."
+        },
+        {
+          "inicio": "08:55",
+          "fin": "09:10",
+          "duracion": 15,
+          "titulo": "Atmosfericos",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa diario sobre meteoroloxía presentado por Sevi Martínez que aborda temas de actualidad como el clima, el medioambiente, el cambio climático..."
+        },
+        {
+          "inicio": "09:10",
+          "fin": "09:25",
+          "duracion": 15,
+          "titulo": "Galicia Noticias Mañá Fin de semana",
+          "genero": "Noticiero",
+          "descripcion": "Chus Tanoira presenta este espacio que Televisión de Galicia dedica los findes de semana a la información de proximidad, prestando especial atención a la actualidad de la comunidad autónoma gallega."
+        },
+        {
+          "inicio": "09:25",
+          "fin": "10:10",
+          "duracion": 45,
+          "titulo": "Telexornal mediodía fin de semana",
+          "genero": "Noticiero",
+          "descripcion": "Eedición de los fines de semana de los informativos del canal autonómico gallego. En \"Telexornal\", Antía Araújo y David Valverde ofrecen las noticias más recientes del ámbito tanto nacional como internacional."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:10",
+          "duracion": 15,
+          "titulo": "Atmosfericos",
+          "genero": "Entretenimientos",
+          "descripcion": "Programa diario sobre meteorología."
+        },
+        {
+          "inicio": "10:10",
+          "fin": "10:25",
+          "duracion": 15,
+          "titulo": "Galicia Noticias - Fin de semana",
+          "genero": "Noticiero",
+          "descripcion": "Edición informativa en la que podrás mantenerte al tanto del acontecer local, nacional e internacional, resaltando los principales acontecimientos que causan furor en la actualidad en materia política, económica y social."
+        },
+        {
+          "inicio": "10:25",
+          "fin": "11:21",
+          "duracion": 56,
+          "titulo": "Telexornal",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias e información de Galicia."
+        },
+        {
+          "inicio": "10:50",
+          "fin": "11:00",
+          "duracion": 15,
+          "titulo": "O tempo",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio de Televisión de Galicia dedicado a la información meteorológica de la mano de Xesús Peleteiro, Ana Celia Vázquez, Diego Viaño y Noelia Rodríguez."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "15:15",
+          "duracion": 255,
+          "titulo": "Tarde Piaches",
+          "genero": "Documental",
+          "descripcion": "Presentado por Silvia Jato e Isabel Blanco, este magazine de fin de semana ten como obxectivo poñer en valor o territorio a través das súas historias e, sobre todo, da súa xente."
+        },
+        {
+          "inicio": "11:21",
+          "fin": "11:34",
+          "duracion": 15,
+          "titulo": "En xogo",
+          "genero": "Deportivo",
+          "descripcion": "Carlos Macía y Jessica Figueroa presentan el resumen de toda la jornada de Liga de Primera División, con especial atención a Celta y Deportivo, y sin perder de vista los equipos de Segunda B y de la Tercera División gallega."
+        },
+        {
+          "inicio": "11:34",
+          "fin": "11:35",
+          "duracion": 15,
+          "titulo": "O tempo",
+          "genero": "Entretenimientos",
+          "descripcion": "Mantente actualizado con los principales informes que reseñan las condiciones climáticas de diferentes regiones de España, para que puedas saber si te espera un día soleado, nublado o lluvioso."
+        },
+        {
+          "inicio": "11:35",
+          "fin": "12:30",
+          "duracion": 55,
+          "titulo": "Santa misa",
+          "genero": "Entretenimientos",
+          "descripcion": "La misa dominical transmitida desde distintas iglesias católicas de nuestro país."
+        },
+        {
+          "inicio": "12:30",
+          "fin": "12:45",
+          "duracion": 15,
+          "titulo": "Nacer de novo",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio dedicado a la iglesia evangélica, que presenta Xaime Fernández Garrido, que incluye entrevistas y reportajes. Tiene como objetivo conectar y ayudar a su público a nivel social, de relaciones o económico, y lo hacen de manera ininterrumpida desde hace ya 30 años. A través del Nuevo Testamento, 'Nacer de novo' busca la ayuda social por medio de la emisión televisiva."
+        },
+        {
+          "inicio": "12:45",
+          "fin": "17:00",
+          "duracion": 255,
+          "titulo": "Polo camiño da fe",
+          "genero": "Entretenimientos",
+          "descripcion": "Edición que presenta interesantes temas actuales relacionados con la fe, los sacramentos, la misa, el evangelio, la meditación, los encuentros espirituales y algunos consejos útiles para los creyentes."
+        },
+        {
+          "inicio": "15:15",
+          "fin": "16:00",
+          "duracion": 45,
+          "titulo": "Atrápame se podes",
+          "genero": "Entretenimientos",
+          "descripcion": "Concurso de preguntas e respostas que convida o espectador a xogar desde casa e dá aos concursantes a oportunidade de gañaren importantes premios. Presentado por Rodrigo Vázquez."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "16:30",
+          "duracion": 30,
+          "titulo": "Telexornal serán fin de semana",
+          "genero": "Noticiero",
+          "descripcion": "Edición de fin de semana de los informativos diarios de TVG presentada por Antía Araújo y David Valverde."
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:00",
+          "duracion": 30,
+          "titulo": "En xogo",
+          "genero": "Entretenimientos",
+          "descripcion": "Información deportiva, a cargo de Carlos Macía ao mediodía, Lorena Pose pola noite, e Irene Lourido durante a fin de semana. Óscar Benito ponse á fronte dos sábados e domingos, mentres que Gustavo Varela presenta o resumo da xornada do domingo."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "17:50",
+          "duracion": 50,
+          "titulo": "Telexornal",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias e información de Galicia."
+        },
+        {
+          "inicio": "17:50",
+          "fin": "18:20",
+          "duracion": 30,
+          "titulo": "Tarde piaches",
+          "genero": "Entretenimientos",
+          "descripcion": "Silvia Jato e Isabel Blanco presentan esta nueva propuesta de humor y divulgación."
+        },
+        {
+          "inicio": "18:20",
+          "fin": "18:26",
+          "duracion": 15,
+          "titulo": "O tempo",
+          "genero": "Entretenimientos",
+          "descripcion": "Mantente actualizado con los principales informes que reseñan las condiciones climáticas de diferentes regiones de España, para que puedas saber si te espera un día soleado, nublado o lluvioso."
+        },
+        {
+          "inicio": "18:26",
+          "fin": "21:30",
+          "duracion": 184,
+          "titulo": "En xogo",
+          "genero": "Deportivo",
+          "descripcion": "Carlos Macía y Jessica Figueroa presentan el resumen de toda la jornada de Liga de Primera División, con especial atención a Celta y Deportivo, y sin perder de vista los equipos de Segunda B y de la Tercera División gallega."
+        },
+        {
+          "inicio": "18:49",
+          "fin": "19:41",
+          "duracion": 52,
+          "titulo": "A vida do mercado",
+          "genero": "Documental",
+          "descripcion": "Os mercados e prazas de abastos, das cidades e vilas galegas son o espazo físico onde se desenvolven os 13 capítulos que conforman a serie documental 'A Vida do Mercado'. A finalidade é coñecer a vida que latexa no seu interior."
+        },
+        {
+          "inicio": "19:41",
+          "fin": "22:00",
+          "duracion": 139,
+          "titulo": "Somos ben curiosos",
+          "genero": "Entretenimientos",
+          "descripcion": "Somos ben curiosos"
+        },
+        {
+          "inicio": "21:30",
+          "fin": "21:50",
+          "duracion": 20,
+          "titulo": "Telexornal",
+          "genero": "Noticiero",
+          "descripcion": "Todas las noticias e información de Galicia."
+        },
+        {
+          "inicio": "21:50",
+          "fin": "22:20",
+          "duracion": 30,
+          "titulo": "En xogo",
+          "genero": "Deportivo",
+          "descripcion": "Carlos Macía y Jessica Figueroa presentan el resumen de toda la jornada de Liga de Primera División, con especial atención a Celta y Deportivo, y sin perder de vista los equipos de Segunda B y de la Tercera División gallega."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "23:00",
+          "duracion": 60,
+          "titulo": "Libro de familia",
+          "genero": "Documental",
+          "descripcion": "A historia de tres familias galegas de distinta procedencia social que viven en Santalla, una vila rural galega dos años 60."
+        },
+        {
+          "inicio": "22:20",
+          "fin": "22:27",
+          "duracion": 15,
+          "titulo": "O tempo",
+          "genero": "Entretenimientos",
+          "descripcion": "Mantente actualizado con los principales informes que reseñan las condiciones climáticas de diferentes regiones de España, para que puedas saber si te espera un día soleado, nublado o lluvioso."
+        },
+        {
+          "inicio": "22:27",
+          "fin": "23:17",
+          "duracion": 50,
+          "titulo": "Clinica miranda",
+          "genero": "Entretenimientos",
+          "descripcion": "No hay información disponible."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "00:00",
+          "duracion": 60,
+          "titulo": "Libro de familia",
+          "genero": "Documental",
+          "descripcion": "A historia de tres familias galegas de distinta procedencia social que viven en Santalla, una vila rural galega dos años 60."
+        },
+        {
+          "inicio": "23:17",
+          "fin": "03:00",
+          "duracion": 223,
+          "titulo": "Latitude galega",
+          "genero": "Entretenimientos",
+          "descripcion": "Conozca diferentes ciudades del mundo a través de los gallegos que viven allí."
         }
       ]
     },
@@ -1531,12 +1643,13 @@
       "martes": [],
       "miercoles": [],
       "jueves": [],
-      "viernes": [
+      "viernes": [],
+      "sabado": [
         {
-          "inicio": "00:00",
+          "inicio": "00:45",
           "fin": "03:00",
-          "duracion": 180,
-          "titulo": "Lato A: La storia della più grande casa discografica - 2º parte",
+          "duracion": 135,
+          "titulo": "Di padre in figlio. Vita da tifosi",
           "genero": "Entretenimientos",
           "descripcion": ""
         },
@@ -1550,59 +1663,35 @@
         },
         {
           "inicio": "03:15",
-          "fin": "04:00",
-          "duracion": 45,
-          "titulo": "Unomattina News",
-          "genero": "Noticiero",
-          "descripcion": "Un espacio informativo con todos los detalles de las novedades nacionales e internacionales. Conoce todos los acontecimientos de relevancia de la jornada para comenzar el día informado."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "04:30",
-          "duracion": 30,
-          "titulo": "TG1",
+          "fin": "06:30",
+          "duracion": 195,
+          "titulo": "UnoMattina in famiglia",
           "genero": "Entretenimientos",
-          "descripcion": "Ponte al día con los últimos acontecimientos, en este resumen donde te brindaran la información más relevante del momento y podrás mantenerte informado de los hechos más recientes."
+          "descripcion": "Este segmento es una fusión entre el famoso programa de la mañana \"Fin de semana en familia\", que se emitió desde 1989 hasta 2010 en Rai 2 y el contenedor Unomattina emitido desde 1986 Rai 1 por la mañana."
         },
         {
-          "inicio": "04:30",
-          "fin": "05:15",
-          "duracion": 45,
-          "titulo": "Unomattina",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio matutino de variedades, con un estilo ágil y entretenido que ofrece información y aborda los más variados tópicos de interés, que van desde temas de actualidad hasta costumbres y tradiciones."
+          "inicio": "06:30",
+          "fin": "07:30",
+          "duracion": 60,
+          "titulo": "Buongiorno Benessere",
+          "genero": "Serie / Ficción",
+          "descripcion": "Un espacio dedicado a los que aman vivir bien, con una serie de consejos útiles de la mano de profesionales de la medicina, quienes proponen estilos de vida para estar saludables y alcanzar el mayor bienestar físico."
         },
         {
-          "inicio": "05:15",
-          "fin": "05:30",
-          "duracion": 15,
-          "titulo": "Documentario",
-          "genero": "Documental",
-          "descripcion": "Presentamos una serie de documentales de naturaleza histórica, social y cultural que suponen gran interés para la sociedad."
-        },
-        {
-          "inicio": "05:30",
-          "fin": "05:45",
-          "duracion": 15,
-          "titulo": "Aspettando cristianità",
-          "genero": "Cine",
-          "descripcion": "Programa dirigido a los italianos residentes en el extranjero que aborda temas que van desde la cultura hasta la experiencia de las tradiciones y devociones populares, desde el cine hasta el arte, desde grandes figuras hasta biografías."
-        },
-        {
-          "inicio": "05:45",
+          "inicio": "07:30",
           "fin": "08:30",
-          "duracion": 165,
-          "titulo": "Cristianità + Benedizione Urbi et orbi",
+          "duracion": 60,
+          "titulo": "Cristianità",
           "genero": "Entretenimientos",
-          "descripcion": ""
+          "descripcion": "La hermana Myriam Castelli comenta sobre el mensaje que el Papa pronuncia a los fieles reunidos en la Plaza de San Pedro."
         },
         {
           "inicio": "08:30",
           "fin": "09:00",
           "duracion": 30,
-          "titulo": "Quante Storie",
+          "titulo": "Vista Terra",
           "genero": "Documental",
-          "descripcion": "Un espacio dedicado a indagar y relatar historias que abarcan diversas temáticas de gran interés general."
+          "descripcion": "Federico Quaranta y Diletta Acanfora emprenden un viaje para descubrir el alma más auténtica de cada región italiana, entrelazando historia, memoria e identidad, entrelazando tradición y modernidad."
         },
         {
           "inicio": "09:00",
@@ -1622,51 +1711,67 @@
         },
         {
           "inicio": "09:45",
-          "fin": "10:00",
-          "duracion": 15,
-          "titulo": "Rubrica TG2",
+          "fin": "10:15",
+          "duracion": 30,
+          "titulo": "TG2 Weekend",
           "genero": "Entretenimientos",
-          "descripcion": ""
+          "descripcion": "Un espacio dinámico que abarca toda la actualidad sobre la música del momento, la cultura y la industria del entretenimiento. Se trasmite desde enero de 2019 con una duración de 30 minutos por programa y es conducido por Francesca Nocerino."
         },
         {
-          "inicio": "10:00",
-          "fin": "11:30",
-          "duracion": 90,
-          "titulo": "Di padre in figlio. Vita da tifosi",
+          "inicio": "10:15",
+          "fin": "11:00",
+          "duracion": 45,
+          "titulo": "O anche no",
           "genero": "Entretenimientos",
-          "descripcion": ""
+          "descripcion": "Un espacio que propone abordar la discapacidad de una forma diferente, a través de los protagonistas que cuentan sus expectativas, dificultades y logros."
         },
         {
-          "inicio": "11:30",
-          "fin": "12:30",
+          "inicio": "11:00",
+          "fin": "12:00",
           "duracion": 60,
-          "titulo": "Paparazzi!",
-          "genero": "Entretenimientos",
-          "descripcion": "El programa habla de Italia a telespectadores de todo el mundo y da la bienvenida a los telespectadores de habla inglesa que deseen ponerse al día sobre Italia cada día."
+          "titulo": "Buongiorno Benessere",
+          "genero": "Serie / Ficción",
+          "descripcion": "Un espacio dedicado a los que aman vivir bien, con una serie de consejos útiles de la mano de profesionales de la medicina, quienes proponen estilos de vida para estar saludables y alcanzar el mayor bienestar físico."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "12:30",
+          "duracion": 30,
+          "titulo": "Mare di tesori",
+          "genero": "Documental",
+          "descripcion": "Documentales que exploran la riqueza arqueológica e histórica oculta bajo las aguas del mar Mediterráneo."
         },
         {
           "inicio": "12:30",
-          "fin": "12:45",
+          "fin": "13:00",
+          "duracion": 30,
+          "titulo": "Vista Terra",
+          "genero": "Documental",
+          "descripcion": "Federico Quaranta y Diletta Acanfora emprenden un viaje para descubrir el alma más auténtica de cada región italiana, entrelazando historia, memoria e identidad, entrelazando tradición y modernidad."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:15",
           "duracion": 15,
           "titulo": "TG1",
           "genero": "Entretenimientos",
           "descripcion": "Ponte al día con los últimos acontecimientos, en este resumen donde te brindaran la información más relevante del momento y podrás mantenerte informado de los hechos más recientes."
         },
         {
-          "inicio": "12:45",
+          "inicio": "13:15",
           "fin": "14:45",
-          "duracion": 120,
-          "titulo": "Lo Zecchino d'Oro - La Festa del Natale",
+          "duracion": 90,
+          "titulo": "Adiós, mono",
           "genero": "Entretenimientos",
-          "descripcion": "Dos eventos especiales en Rai 1 para celebrar la tarde de Nochebuena y la mañana de Navidad en nombre de la música del Zecchino d'Oro."
+          "descripcion": "Un hombre encuentra lo que parece ser el cadáver de King Kong mientras camina por la playa cerca de Nueva York. También encuentra al hijo huérfano, y lo lleva a un amigo que vive en la ciudad y deciden criarlo."
         },
         {
           "inicio": "14:45",
           "fin": "16:00",
           "duracion": 75,
-          "titulo": "L'Eredità",
+          "titulo": "L'Eredità - Weekend",
           "genero": "Entretenimientos",
-          "descripcion": "Sintoniza éste juego donde seis participantes compiten en varios retos o desafíos, que les permitirá avanzar hacia la meta final o salir de la competencia, ofreciendo entretenimiento, diversión y sorpresas."
+          "descripcion": "Un grupo de concursantes participan en seis pruebas eliminatorias distintas hasta llegar a la ronda final, llamada Guillotina. En esta, el finalista debe adivinar una palabra utilizando cinco pistas, todo en un minuto."
         },
         {
           "inicio": "16:00",
@@ -1678,43 +1783,51 @@
         },
         {
           "inicio": "16:30",
-          "fin": "17:15",
-          "duracion": 45,
-          "titulo": "Concerto di Natale da Assisi",
+          "fin": "17:00",
+          "duracion": 30,
+          "titulo": "On the Road",
           "genero": "Entretenimientos",
-          "descripcion": "Piezas musicales extraídas del repertorio sinfónico italiano más famoso y tradicional para el clásico evento navideño."
+          "descripcion": ""
         },
         {
-          "inicio": "17:15",
+          "inicio": "17:00",
+          "fin": "17:30",
+          "duracion": 30,
+          "titulo": "Gen z",
+          "genero": "Documental",
+          "descripcion": "Narra las historias de jóvenes de la Generación Z que, gracias a la tecnología, han logrado destacar y alcanzar metas importantes."
+        },
+        {
+          "inicio": "17:30",
           "fin": "18:00",
-          "duracion": 45,
-          "titulo": "Dibujos animados",
-          "genero": "Infantil",
-          "descripcion": "Exclusivamente para los más chicos del hogar, llega este programa donde la diversión está asegurada. Los mejores dibujos y series animadas."
+          "duracion": 30,
+          "titulo": "Spin",
+          "genero": "Entretenimientos",
+          "descripcion": ""
         },
         {
           "inicio": "18:00",
-          "fin": "19:15",
-          "duracion": 75,
+          "fin": "19:30",
+          "duracion": 90,
           "titulo": "Kilimangiaro - Speciale Natale",
           "genero": "Entretenimientos",
           "descripcion": ""
         },
         {
-          "inicio": "19:15",
-          "fin": "20:00",
-          "duracion": 45,
-          "titulo": "In cammino",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio que lleva al espectador por caminos y senderos que conducen al Mont-Saint Michel, Santiago de Compostela, la Via Francigena con Roma y la Via di Francesco con Asís."
+          "inicio": "19:30",
+          "fin": "20:30",
+          "duracion": 60,
+          "titulo": "Bar Centrale",
+          "genero": "Documental",
+          "descripcion": "Embarcate en un viaje para conocer a la gente común que vive en las ciudades de las provincias italianas. Sumérgete en historias y narrativas que hablan de nuestra época, sus contradicciones, maravillas, curiosidades y mucho más."
         },
         {
-          "inicio": "20:00",
+          "inicio": "20:30",
           "fin": "21:00",
-          "duracion": 60,
-          "titulo": "Affari tuoi",
-          "genero": "Entretenimientos",
-          "descripcion": "Este segmento de juegos consiste en un número de maletines que representan diversas cantidades de dinero. Sin saber a qué cantidad corresponde cada maletín, el concursante escoge uno, el cual se supone contiene el premio máximo."
+          "duracion": 30,
+          "titulo": "TrendItaly 2025",
+          "genero": "Documental",
+          "descripcion": "Dirigido a todos los fanáticos de Italia y su cultura, quienes podrán comprender los matices de la historia del país. Mediante la utilización de material de archivo de Rai, el público conocerá el valor turístico de las regiones de Italia."
         },
         {
           "inicio": "21:00",
@@ -1726,30 +1839,21 @@
         },
         {
           "inicio": "21:30",
-          "fin": "22:00",
-          "duracion": 30,
-          "titulo": "Un posto al sole",
+          "fin": "23:30",
+          "duracion": 120,
+          "titulo": "Il 48º Festival del Circo di Montecarlo",
           "genero": "Entretenimientos",
-          "descripcion": "Amor, amistad y traición en el Golfo de Nápoles."
+          "descripcion": ""
         },
         {
-          "inicio": "22:00",
-          "fin": "23:15",
-          "duracion": 75,
-          "titulo": "Meraviglie - Stelle d'Europa",
-          "genero": "Documental",
-          "descripcion": "Alberto Angela explora lugares declarados Patrimonio de la Humanidad por la UNESCO en Europa. El presentador busca los tesoros más emblemáticos de cada país, al tiempo que traza los hilos de una historia compartida y una identidad común."
-        },
-        {
-          "inicio": "23:15",
-          "fin": "23:15",
+          "inicio": "23:30",
+          "fin": "23:30",
           "duracion": 360,
-          "titulo": "Los cachorros y el código de Marco Polo",
+          "titulo": "Centenario della Fondazione ICE",
           "genero": "Entretenimientos",
-          "descripcion": "Los Cachorros de distintas partes del mundo unen sus fuerzas cuando reciben la amenaza de la Bruja Malvada Cuervo de drenar los canales de Venecia. Para detenerla, los amigos emprenden un viaje en busca del Código de Marco Polo."
+          "descripcion": ""
         }
       ],
-      "sabado": [],
       "domingo": []
     },
     "tv5monde": {
@@ -1762,404 +1866,132 @@
       "domingo": []
     },
     "dw_es": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [
+      "lunes": [
         {
           "inicio": "00:00",
           "fin": "00:30",
           "duracion": 30,
-          "titulo": "DW noticias",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
+          "titulo": "Eco Latinoamérica",
+          "genero": "Documental",
+          "descripcion": "Una serie de reportajes que presentan conceptos innovadores y proyectos que tienen como objetivo proteger el medio ambiente y actuar contra el cambio climático en la región. El programa ofrece perspectivas sobre temas como la defensa de la biodiversidad, las energías alternativas, la economía circular y la gestión de los recursos naturales en América Latina y el Caribe, entre otros. La autosuficiencia alimentaria a través de la acuaponía, el compostaje con huertas orgánicas o la adaptación al entorno son pequeñas iniciativas locales con impacto global en la sostenibilidad medioambiental y la conservación. Es un regreso a métodos existentes para preservar el entorno y evitar la distribución de larga distancia: técnicas antiguas, para nuevos tiempos climáticos."
         },
         {
           "inicio": "00:30",
-          "fin": "01:15",
-          "duracion": 45,
-          "titulo": "La fiebre de los diamantes - Parte 1",
-          "genero": "Documental",
-          "descripcion": "Los diamantes son considerados símbolos de amor, poder y eternidad. Pero, no son más que carbono comprimido. Una genial estrategia de mercadeo convirtió esta piedra preciosa en un objeto de deseo. ¿Quién creó las historias que los convirtieron en objetos tan codiciados y quién se beneficia de ello?"
+          "fin": "01:00",
+          "duracion": 30,
+          "titulo": "¡Aquí estoy!",
+          "genero": "Cine",
+          "descripcion": "Espacio en el que Pía Castro conversará con hispanohablantes que construyen puentes entre Europa y Latinoamérica. Un equipo saldrá a las calles a filmar a estas personas en los lugares que más les gustan y hacer de ello encuentros inolvidables. Historias de migración, de integración y de éxito, de arte, política o folklore, pero, sobre todo, vivencias personales. ¿Cómo fue su llegada? ¿Qué los llevó al éxito? ¿Qué extrañan de su país?"
         },
         {
-          "inicio": "01:15",
+          "inicio": "01:00",
           "fin": "01:30",
-          "duracion": 15,
-          "titulo": "El reportero",
+          "duracion": 30,
+          "titulo": "Global Es",
           "genero": "Entretenimientos",
-          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos. Meses después de la riada, los sobrevivientes en duelo luchan contra la destrucción y la falta de ayuda. La reconstrucción apenas avanza."
+          "descripcion": "Vivimos en un mundo interconectado y existen problemáticas como el cambio climático y la pérdida de biodiversidad que nos afectan a nivel global. Este ciclo plantea soluciones y nuevas perspectivas sobre estos temas a partir de la tecnología, con el objetivo de enfrentar una sociedad que cambia a toda velocidad. Tres mujeres de Pakistán aprenden a estudiar glaciares. En Turquía, hundimientos repentinos amenazan pueblos enteros. Letonia lucha por proteger sus pantanos. Y en Mali, un fotógrafo combate la basura con sus imágenes."
         },
         {
           "inicio": "01:30",
           "fin": "02:00",
           "duracion": 30,
-          "titulo": "DW noticias",
+          "titulo": "¿Cómo te afecta?",
           "genero": "Noticiero",
-          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
+          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. Los jóvenes tienen cada vez menos espacios para convivir más allá del hogar y del estudio o el trabajo. El alto costo del ocio, la inseguridad y las redes sociales están cambiando las interacciones sociales."
         },
         {
           "inicio": "02:00",
-          "fin": "02:30",
-          "duracion": 30,
-          "titulo": "Enlaces",
+          "fin": "02:15",
+          "duracion": 15,
+          "titulo": "El reportero",
           "genero": "Entretenimientos",
-          "descripcion": "Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política. Un espacio entretenido con los videos más descabellados de la web, rankings con atrevidas clasificaciones y gráficas informativas que presentan el mundo desde una nueva perspectiva. Mapas para construir ciudades más seguras, drones para rescates, alternativas al plástico de usar y tirar, moda que transforma el cuerpo en una interfaz interactiva. Jóvenes latinas inspiran con invenciones para mejorar el mundo."
+          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos."
         },
         {
-          "inicio": "02:30",
+          "inicio": "02:15",
           "fin": "03:00",
-          "duracion": 30,
-          "titulo": "Fuerza latina",
+          "duracion": 45,
+          "titulo": "La fiebre de los diamantes - Parte 2",
           "genero": "Documental",
-          "descripcion": "Las periodistas Natalia Orozco y Yoani Sánchez conversan cada semana con mujeres extraordinarias de América Latina, quienes nos acercan sus fascinantes historias y nos muestran el entorno en el que viven y trabajan. Son mujeres que, con tenacidad y perseverancia, se proponen cambiar la sociedad y alzan su voz para reclamar derechos y denunciar injusticias. En Guatemala miles de personas llegan a la vejez sin acceso a jubilación, atención médica ni una vivienda digna. María Isabel Grajeda fundó Abuelitos Heladeros tras de conocer la precariedad de los vendedores ambulantes."
+          "descripcion": "Los diamantes son considerados símbolos de amor, poder y eternidad. Pero, no son más que carbono comprimido. Una genial estrategia de mercadeo convirtió esta piedra preciosa en un objeto de deseo. ¿Quién creó las historias que los convirtieron en objetos tan codiciados y quién se beneficia de ello?"
         },
         {
           "inicio": "03:00",
           "fin": "03:30",
-          "duracion": 30,
-          "titulo": "DW noticias",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
-        },
-        {
-          "inicio": "03:30",
-          "fin": "04:00",
-          "duracion": 30,
-          "titulo": "RPM",
-          "genero": "Entretenimientos",
-          "descripcion": "Mundo del auto y de la movilidad. Pruebas mecánicas y tecnologías respetuosas con el clima, ideas sorprendentes y visiones futuristas. RPM lo mantiene a la vanguardia a altas revoluciones. De los clásicos convertibles británicos a los autos eléctricos para Europa: cómo la adquisición por parte de SAIC y la cooperación intercultural reinventaron la histórica empresa de autos deportivos MG."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "04:30",
-          "duracion": 30,
-          "titulo": "Eco Latinoamérica",
-          "genero": "Documental",
-          "descripcion": "Una serie de reportajes que presentan conceptos innovadores y proyectos que tienen como objetivo proteger el medio ambiente y actuar contra el cambio climático en la región. El programa ofrece perspectivas sobre temas como la defensa de la biodiversidad, las energías alternativas, la economía circular y la gestión de los recursos naturales en América Latina y el Caribe, entre otros. La autosuficiencia alimentaria a través de la acuaponía, el compostaje con huertas orgánicas o la adaptación al entorno son pequeñas iniciativas locales con impacto global en la sostenibilidad medioambiental y la conservación. Es un regreso a métodos existentes para preservar el entorno y evitar la distribución de larga distancia: técnicas antiguas, para nuevos tiempos climáticos."
-        },
-        {
-          "inicio": "04:30",
-          "fin": "05:00",
-          "duracion": 30,
-          "titulo": "¿Cómo te afecta?",
-          "genero": "Noticiero",
-          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. ¿Golpearse la cara con un martillo o someterse a una cirugía para ganar estatura? Analizamos el looksmaxxing, una tendencia viral que promete maximizar la apariencia, pero que también puede afectar la salud."
-        },
-        {
-          "inicio": "05:00",
-          "fin": "05:30",
-          "duracion": 30,
-          "titulo": "¡Aquí estoy!",
-          "genero": "Cine",
-          "descripcion": "Espacio en el que Pía Castro conversará con hispanohablantes que construyen puentes entre Europa y Latinoamérica. Un equipo saldrá a las calles a filmar a estas personas en los lugares que más les gustan y hacer de ello encuentros inolvidables. Historias de migración, de integración y de éxito, de arte, política o folklore, pero, sobre todo, vivencias personales. ¿Cómo fue su llegada? ¿Qué los llevó al éxito? ¿Qué extrañan de su país?"
-        },
-        {
-          "inicio": "05:30",
-          "fin": "06:00",
-          "duracion": 30,
-          "titulo": "Enlaces",
-          "genero": "Entretenimientos",
-          "descripcion": "Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política. Un espacio entretenido con los videos más descabellados de la web, rankings con atrevidas clasificaciones y gráficas informativas que presentan el mundo desde una nueva perspectiva. Mapas para construir ciudades más seguras, drones para rescates, alternativas al plástico de usar y tirar, moda que transforma el cuerpo en una interfaz interactiva. Jóvenes latinas inspiran con invenciones para mejorar el mundo."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "06:30",
-          "duracion": 30,
-          "titulo": "Global Es",
-          "genero": "Entretenimientos",
-          "descripcion": "Vivimos en un mundo interconectado y existen problemáticas como el cambio climático y la pérdida de biodiversidad que nos afectan a nivel global. Este ciclo plantea soluciones y nuevas perspectivas sobre estos temas a partir de la tecnología, con el objetivo de enfrentar una sociedad que cambia a toda velocidad. Tres mujeres de Pakistán aprenden a estudiar glaciares. En Turquía, hundimientos repentinos amenazan pueblos enteros. Letonia lucha por proteger sus pantanos. Y en Mali, un fotógrafo combate la basura con sus imágenes."
-        },
-        {
-          "inicio": "06:30",
-          "fin": "07:00",
-          "duracion": 30,
-          "titulo": "Fuerza latina",
-          "genero": "Documental",
-          "descripcion": "Las periodistas Natalia Orozco y Yoani Sánchez conversan cada semana con mujeres extraordinarias de América Latina, quienes nos acercan sus fascinantes historias y nos muestran el entorno en el que viven y trabajan. Son mujeres que, con tenacidad y perseverancia, se proponen cambiar la sociedad y alzan su voz para reclamar derechos y denunciar injusticias. En Guatemala miles de personas llegan a la vejez sin acceso a jubilación, atención médica ni una vivienda digna. María Isabel Grajeda fundó Abuelitos Heladeros tras de conocer la precariedad de los vendedores ambulantes."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "07:30",
-          "duracion": 30,
-          "titulo": "Hecho en Alemania",
-          "genero": "Entretenimientos",
-          "descripcion": "Cómo trabajamos, cuánto ganamos, cómo vivimos: la economía cambia rápidamente. Este programa analiza las oportunidades y riesgos de la digitalización. Nuestros reporteros acompañan a jóvenes que crean nuevos entornos laborales. Abordamos temas polémicos como la ética frente a la rentabilidad o el negocio en torno a la reproducción asistida. Economía multimedia, sorprendente, emocional. Asistentes de IA, precios personalizados, comercio inteligente y la producción sostenible de alimentos: seis reportajes exploran cómo la innovación está transformando nuestra de comprar, gastar y relacionarnos."
-        },
-        {
-          "inicio": "07:30",
-          "fin": "08:00",
-          "duracion": 30,
-          "titulo": "Eco Latinoamérica",
-          "genero": "Documental",
-          "descripcion": "Una serie de reportajes que presentan conceptos innovadores y proyectos que tienen como objetivo proteger el medio ambiente y actuar contra el cambio climático en la región. El programa ofrece perspectivas sobre temas como la defensa de la biodiversidad, las energías alternativas, la economía circular y la gestión de los recursos naturales en América Latina y el Caribe, entre otros. La autosuficiencia alimentaria a través de la acuaponía, el compostaje con huertas orgánicas o la adaptación al entorno son pequeñas iniciativas locales con impacto global en la sostenibilidad medioambiental y la conservación. Es un regreso a métodos existentes para preservar el entorno y evitar la distribución de larga distancia: técnicas antiguas, para nuevos tiempos climáticos."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "08:30",
-          "duracion": 30,
-          "titulo": "Enfoque Europa",
-          "genero": "Documental",
-          "descripcion": "Magazine dedicado a informar acerca de la diversidad de los pueblos, sus culturas y paisajes, haciendo hincapié en la convivencia y los conflictos. También presenta historias directas de la vida de las personas: desde el herrero polaco al piloto finlandés, desde el hombre británico de negocios a los activistas de los derechos de las mujeres turcas, desde los ocupantes ilegales españoles al italiano mafioso. Una alcaldesa Alemana trata de evitar la desaparición de un pueblo español y por qué un café de Viena contrata a personas ya jubiladas."
-        },
-        {
-          "inicio": "08:30",
-          "fin": "09:00",
-          "duracion": 30,
-          "titulo": "Euromaxx",
-          "genero": "Infantil",
-          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. Feria navideña de Rothenburg ob der Tauber, cuentos infantiles crueles y los secretos de un bollo típico en Berlín."
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:30",
-          "duracion": 30,
-          "titulo": "¡Aquí estoy!",
-          "genero": "Cine",
-          "descripcion": "Espacio en el que Pía Castro conversará con hispanohablantes que construyen puentes entre Europa y Latinoamérica. Un equipo saldrá a las calles a filmar a estas personas en los lugares que más les gustan y hacer de ello encuentros inolvidables. Historias de migración, de integración y de éxito, de arte, política o folklore, pero, sobre todo, vivencias personales. ¿Cómo fue su llegada? ¿Qué los llevó al éxito? ¿Qué extrañan de su país?"
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "Global Es",
-          "genero": "Entretenimientos",
-          "descripcion": "Vivimos en un mundo interconectado y existen problemáticas como el cambio climático y la pérdida de biodiversidad que nos afectan a nivel global. Este ciclo plantea soluciones y nuevas perspectivas sobre estos temas a partir de la tecnología, con el objetivo de enfrentar una sociedad que cambia a toda velocidad. Tres mujeres de Pakistán aprenden a estudiar glaciares. En Turquía, hundimientos repentinos amenazan pueblos enteros. Letonia lucha por proteger sus pantanos. Y en Mali, un fotógrafo combate la basura con sus imágenes."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "Coros con gancho",
-          "genero": "Entretenimientos",
-          "descripcion": "El canto coral ayuda a combatir la soledad, puede ser muy exigente y es toda una escuela para la vida. Ahí se aprende a encontrar la propia voz sin hacer sombra a los demás. Porque para saber armonizar, hay que saber escuchar."
-        },
-        {
-          "inicio": "10:30",
-          "fin": "11:00",
-          "duracion": 30,
-          "titulo": "Enfoque Europa",
-          "genero": "Documental",
-          "descripcion": "Magazine dedicado a informar acerca de la diversidad de los pueblos, sus culturas y paisajes, haciendo hincapié en la convivencia y los conflictos. También presenta historias directas de la vida de las personas: desde el herrero polaco al piloto finlandés, desde el hombre británico de negocios a los activistas de los derechos de las mujeres turcas, desde los ocupantes ilegales españoles al italiano mafioso. Una alcaldesa Alemana trata de evitar la desaparición de un pueblo español y por qué un café de Viena contrata a personas ya jubiladas."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "11:30",
-          "duracion": 30,
-          "titulo": "Fuerza latina",
-          "genero": "Documental",
-          "descripcion": "Las periodistas Natalia Orozco y Yoani Sánchez conversan cada semana con mujeres extraordinarias de América Latina, quienes nos acercan sus fascinantes historias y nos muestran el entorno en el que viven y trabajan. Son mujeres que, con tenacidad y perseverancia, se proponen cambiar la sociedad y alzan su voz para reclamar derechos y denunciar injusticias. En Guatemala miles de personas llegan a la vejez sin acceso a jubilación, atención médica ni una vivienda digna. María Isabel Grajeda fundó Abuelitos Heladeros tras de conocer la precariedad de los vendedores ambulantes."
-        },
-        {
-          "inicio": "11:30",
-          "fin": "12:00",
-          "duracion": 30,
-          "titulo": "Hecho en Alemania",
-          "genero": "Entretenimientos",
-          "descripcion": "Cómo trabajamos, cuánto ganamos, cómo vivimos: la economía cambia rápidamente. Este programa analiza las oportunidades y riesgos de la digitalización. Nuestros reporteros acompañan a jóvenes que crean nuevos entornos laborales. Abordamos temas polémicos como la ética frente a la rentabilidad o el negocio en torno a la reproducción asistida. Economía multimedia, sorprendente, emocional. Asistentes de IA, precios personalizados, comercio inteligente y la producción sostenible de alimentos: seis reportajes exploran cómo la innovación está transformando nuestra de comprar, gastar y relacionarnos."
-        },
-        {
-          "inicio": "12:00",
-          "fin": "12:15",
-          "duracion": 15,
-          "titulo": "El reportero",
-          "genero": "Entretenimientos",
-          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos. Meses después de la riada, los sobrevivientes en duelo luchan contra la destrucción y la falta de ayuda. La reconstrucción apenas avanza."
-        },
-        {
-          "inicio": "12:15",
-          "fin": "12:30",
-          "duracion": 15,
-          "titulo": "DW analiza",
-          "genero": "Noticiero",
-          "descripcion": "Ponemos en contexto la actualidad internacional y analizamos el contexto de los hechos. Hablamos con especialistas para conocer todos los ángulos de la noticia y presentamos todo con un lenguaje diferente que acerca temas complejos también al público más joven. El nuevo primer ministro de Israel, el exgeneral Gadi Eisenkot, ha prometido acabar con la polarización en el seno de la sociedad israelí, al mismo tiempo que trata de recomponer la imagen internacional del país."
-        },
-        {
-          "inicio": "12:30",
-          "fin": "13:00",
           "duracion": 30,
           "titulo": "En forma",
           "genero": "Entretenimientos",
           "descripcion": "Espacio que abarca todos los aspectos de la salud, para que conozcas las últimas novedades en tratamientos médicos, medicina alternativa, bienestar y ejercicio, así como los más recientes descubrimientos en nutrición y belleza. Discutiremos a fondo estos temas de la mano de expertos en distintas ramas y responderemos a tus preguntas, con la finalidad de darte las herramientas y los consejos necesarios para vivir sanamente."
         },
         {
-          "inicio": "13:00",
-          "fin": "13:30",
-          "duracion": 30,
-          "titulo": "Enfoque Europa",
-          "genero": "Documental",
-          "descripcion": "Magazine dedicado a informar acerca de la diversidad de los pueblos, sus culturas y paisajes, haciendo hincapié en la convivencia y los conflictos. También presenta historias directas de la vida de las personas: desde el herrero polaco al piloto finlandés, desde el hombre británico de negocios a los activistas de los derechos de las mujeres turcas, desde los ocupantes ilegales españoles al italiano mafioso. Una alcaldesa Alemana trata de evitar la desaparición de un pueblo español y por qué un café de Viena contrata a personas ya jubiladas."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "Enlaces",
-          "genero": "Entretenimientos",
-          "descripcion": "Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política. Un espacio entretenido con los videos más descabellados de la web, rankings con atrevidas clasificaciones y gráficas informativas que presentan el mundo desde una nueva perspectiva. Mapas para construir ciudades más seguras, drones para rescates, alternativas al plástico de usar y tirar, moda que transforma el cuerpo en una interfaz interactiva. Jóvenes latinas inspiran con invenciones para mejorar el mundo."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "¿Cómo te afecta?",
-          "genero": "Noticiero",
-          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. ¿Golpearse la cara con un martillo o someterse a una cirugía para ganar estatura? Analizamos el looksmaxxing, una tendencia viral que promete maximizar la apariencia, pero que también puede afectar la salud."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "15:00",
-          "duracion": 30,
-          "titulo": "RPM",
-          "genero": "Entretenimientos",
-          "descripcion": "Mundo del auto y de la movilidad. Pruebas mecánicas y tecnologías respetuosas con el clima, ideas sorprendentes y visiones futuristas. RPM lo mantiene a la vanguardia a altas revoluciones. De los clásicos convertibles británicos a los autos eléctricos para Europa: cómo la adquisición por parte de SAIC y la cooperación intercultural reinventaron la histórica empresa de autos deportivos MG."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "15:30",
-          "duracion": 30,
-          "titulo": "Euromaxx",
-          "genero": "Infantil",
-          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. Feria navideña de Rothenburg ob der Tauber, cuentos infantiles crueles y los secretos de un bollo típico en Berlín."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "16:00",
-          "duracion": 30,
-          "titulo": "Eco Latinoamérica",
-          "genero": "Documental",
-          "descripcion": "Una serie de reportajes que presentan conceptos innovadores y proyectos que tienen como objetivo proteger el medio ambiente y actuar contra el cambio climático en la región. El programa ofrece perspectivas sobre temas como la defensa de la biodiversidad, las energías alternativas, la economía circular y la gestión de los recursos naturales en América Latina y el Caribe, entre otros. La autosuficiencia alimentaria a través de la acuaponía, el compostaje con huertas orgánicas o la adaptación al entorno son pequeñas iniciativas locales con impacto global en la sostenibilidad medioambiental y la conservación. Es un regreso a métodos existentes para preservar el entorno y evitar la distribución de larga distancia: técnicas antiguas, para nuevos tiempos climáticos."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:30",
-          "duracion": 30,
-          "titulo": "¡Escápate!",
-          "genero": "Entretenimientos",
-          "descripcion": "En cada emisión te presentarán una ciudad o región alemana que vale la pena visitar. Los presentadores escalan, bucean, caminan y también degustan las especialidades culinarias en cada lugar visitado. Además, podrás conocer sitios turísticos de otros países como Terranova, Ecuador o la tundra finlandesa. En cada entrega se presentará un video grabado por un espectador en su destino favorito, y en el espacio 'Europeando' descubrirás los lugares más exquisitos del viejo continente. Descubrimos Europa en tren, revelamos los secretos de la mousse de chocolate y sobrevolamos los fiordos noruegos. Además averiguamos por qué el turismo ha llevado a Gran Canaria al límite."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "18:00",
-          "duracion": 90,
-          "titulo": "Cómo sobrevivir a un éxito musical",
-          "genero": "Entretenimientos",
-          "descripcion": "A lo largo de ocho décadas de música, siete artistas (como Lou Bega, Thelma Houston y Nathan Evans) revelan qué ocurre cuando una sola canción los lleva a la fama mundial y cómo logran sobrevivir tras ese éxito."
-        },
-        {
-          "inicio": "18:00",
-          "fin": "18:30",
-          "duracion": 30,
-          "titulo": "Fuerza latina",
-          "genero": "Documental",
-          "descripcion": "Las periodistas Natalia Orozco y Yoani Sánchez conversan cada semana con mujeres extraordinarias de América Latina, quienes nos acercan sus fascinantes historias y nos muestran el entorno en el que viven y trabajan. Son mujeres que, con tenacidad y perseverancia, se proponen cambiar la sociedad y alzan su voz para reclamar derechos y denunciar injusticias. En Guatemala miles de personas llegan a la vejez sin acceso a jubilación, atención médica ni una vivienda digna. María Isabel Grajeda fundó Abuelitos Heladeros tras de conocer la precariedad de los vendedores ambulantes."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "18:45",
-          "duracion": 15,
-          "titulo": "Todo deporte",
-          "genero": "Deportivo",
-          "descripcion": "Un espacio que presenta la cara más emocionante del deporte, entrevistas a estrellas y reportajes de todo el mundo. Cada semana, el magazine aborda una aventura deportiva y muestra cómo transforma las vidas de las personas. El velocista paralímpico keniano Jairus Ong'eta desafía el estigma y la discapacidad visual para clasificarse para el Campeonato Mundial de Paraatletismo, convirtiéndose en un referente para los atletas con albinismo."
-        },
-        {
-          "inicio": "18:45",
-          "fin": "19:30",
-          "duracion": 45,
-          "titulo": "La fiebre de los diamantes - Parte 2",
-          "genero": "Documental",
-          "descripcion": "Los diamantes son considerados símbolos de amor, poder y eternidad. Pero, no son más que carbono comprimido. Una genial estrategia de mercadeo convirtió esta piedra preciosa en un objeto de deseo. ¿Quién creó las historias que los convirtieron en objetos tan codiciados y quién se beneficia de ello?"
-        },
-        {
-          "inicio": "19:30",
-          "fin": "20:00",
-          "duracion": 30,
-          "titulo": "¿Cómo te afecta?",
-          "genero": "Noticiero",
-          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. Los jóvenes tienen cada vez menos espacios para convivir más allá del hogar y del estudio o el trabajo. El alto costo del ocio, la inseguridad y las redes sociales están cambiando las interacciones sociales."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "20:15",
-          "duracion": 15,
-          "titulo": "DW noticias",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
-        },
-        {
-          "inicio": "20:15",
-          "fin": "20:30",
-          "duracion": 15,
-          "titulo": "DW Geopolítica",
-          "genero": "Entretenimientos",
-          "descripcion": "Espacio que analiza diferentes problemáticas de la geopolítica actual. El anfitrión de la COP31 es un país de tránsito de gas y petróleo. Y ahora invierte en infraestructura y energías renovables para transformarse en un centro energético independiente. ¿Funcionará su plan?"
-        },
-        {
-          "inicio": "20:30",
-          "fin": "21:00",
-          "duracion": 30,
-          "titulo": "Euromaxx",
-          "genero": "Documental",
-          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. La tradición del chucrut en Alemania, vivir en Lisboa siendo joven, prendas de ropa innovativas hechas con hongos."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:15",
-          "duracion": 15,
-          "titulo": "DW noticias",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
-        },
-        {
-          "inicio": "21:15",
-          "fin": "21:30",
-          "duracion": 15,
-          "titulo": "El reportero",
-          "genero": "Entretenimientos",
-          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos. Meses después de la riada, los sobrevivientes en duelo luchan contra la destrucción y la falta de ayuda. La reconstrucción apenas avanza."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "22:00",
+          "inicio": "03:30",
+          "fin": "04:00",
           "duracion": 30,
           "titulo": "Rumbo a Escocia - Un cambio de vida radical",
           "genero": "Documental",
           "descripcion": "Una producción que sigue la historia de Lars, un ex agente de policía que estuvo a punto de morir durante un operativo de seguridad y toma la decisión de un cambio radical en su vida: dejar Alemania y mudarse a una remota isla escocesa en el Atlántico."
         },
         {
-          "inicio": "22:00",
-          "fin": "22:15",
-          "duracion": 15,
-          "titulo": "DW noticias",
-          "genero": "Noticiero",
-          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
-        },
-        {
-          "inicio": "22:15",
-          "fin": "23:00",
-          "duracion": 45,
-          "titulo": "La fiebre de los diamantes - Parte 2",
-          "genero": "Documental",
-          "descripcion": "Los diamantes son considerados símbolos de amor, poder y eternidad. Pero, no son más que carbono comprimido. Una genial estrategia de mercadeo convirtió esta piedra preciosa en un objeto de deseo. ¿Quién creó las historias que los convirtieron en objetos tan codiciados y quién se beneficia de ello?"
-        },
-        {
-          "inicio": "23:00",
-          "fin": "23:30",
+          "inicio": "04:00",
+          "fin": "04:30",
           "duracion": 30,
           "titulo": "Fuerza latina",
           "genero": "Documental",
           "descripcion": "Las periodistas Natalia Orozco y Yoani Sánchez conversan cada semana con mujeres extraordinarias de América Latina, quienes nos acercan sus fascinantes historias y nos muestran el entorno en el que viven y trabajan. Son mujeres que, con tenacidad y perseverancia, se proponen cambiar la sociedad y alzan su voz para reclamar derechos y denunciar injusticias. En Guatemala miles de personas llegan a la vejez sin acceso a jubilación, atención médica ni una vivienda digna. María Isabel Grajeda fundó Abuelitos Heladeros tras de conocer la precariedad de los vendedores ambulantes."
         },
         {
-          "inicio": "23:30",
-          "fin": "00:00",
+          "inicio": "04:30",
+          "fin": "05:00",
           "duracion": 30,
-          "titulo": "¿Cómo te afecta?",
-          "genero": "Noticiero",
-          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. Los jóvenes tienen cada vez menos espacios para convivir más allá del hogar y del estudio o el trabajo. El alto costo del ocio, la inseguridad y las redes sociales están cambiando las interacciones sociales."
+          "titulo": "Euromaxx",
+          "genero": "Documental",
+          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. La tradición del chucrut en Alemania, vivir en Lisboa siendo joven, prendas de ropa innovativas hechas con hongos."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:15",
+          "duracion": 15,
+          "titulo": "El reportero",
+          "genero": "Entretenimientos",
+          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos."
+        },
+        {
+          "inicio": "05:15",
+          "fin": "05:30",
+          "duracion": 15,
+          "titulo": "DW Geopolítica",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio que analiza diferentes problemáticas de la geopolítica actual. Los misiles antiaéreos fabricados en Estados Unidos son los más eficientes del mundo. Pero las guerras de Ucrania e Irán han reducido los arsenales de los 'Patriot', también en el mismo Estados Unidos."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "Enfoque Europa",
+          "genero": "Documental",
+          "descripcion": "Magazine dedicado a informar acerca de la diversidad de los pueblos, sus culturas y paisajes, haciendo hincapié en la convivencia y los conflictos. También presenta historias directas de la vida de las personas: desde el herrero polaco al piloto finlandés, desde el hombre británico de negocios a los activistas de los derechos de las mujeres turcas, desde los ocupantes ilegales españoles al italiano mafioso. Una alcaldesa Alemana trata de evitar la desaparición de un pueblo español y por qué un café de Viena contrata a personas ya jubiladas."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:45",
+          "duracion": 45,
+          "titulo": "¿Una iglesia sin racismo?",
+          "genero": "Entretenimientos",
+          "descripcion": "Las personas de color sufren racismo y discriminación en la iglesia. ¿Qué han experimentado y cómo pueden cambiarlo? ¿Es posible la igualdad?"
+        },
+        {
+          "inicio": "06:45",
+          "fin": "07:15",
+          "duracion": 30,
+          "titulo": "Enlaces",
+          "genero": "Entretenimientos",
+          "descripcion": "Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política. Un espacio entretenido con los videos más descabellados de la web, rankings con atrevidas clasificaciones y gráficas informativas que presentan el mundo desde una nueva perspectiva. Mapas para construir ciudades más seguras, drones para rescates, alternativas al plástico de usar y tirar, moda que transforma el cuerpo en una interfaz interactiva. Jóvenes latinas inspiran con invenciones para mejorar el mundo."
         }
       ],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "00:00",
@@ -2650,6 +2482,326 @@
           "titulo": "En forma",
           "genero": "Entretenimientos",
           "descripcion": "Espacio que abarca todos los aspectos de la salud, para que conozcas las últimas novedades en tratamientos médicos, medicina alternativa, bienestar y ejercicio, así como los más recientes descubrimientos en nutrición y belleza. Discutiremos a fondo estos temas de la mano de expertos en distintas ramas y responderemos a tus preguntas, con la finalidad de darte las herramientas y los consejos necesarios para vivir sanamente."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "Euromaxx",
+          "genero": "Documental",
+          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. La tradición del chucrut en Alemania, vivir en Lisboa siendo joven, prendas de ropa innovativas hechas con hongos."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:15",
+          "duracion": 15,
+          "titulo": "Todo deporte",
+          "genero": "Deportivo",
+          "descripcion": "Un espacio que presenta la cara más emocionante del deporte, entrevistas a estrellas y reportajes de todo el mundo. Cada semana, el magazine aborda una aventura deportiva y muestra cómo transforma las vidas de las personas. Shota y Lomisi huyeron de la guerra en Ucrania y comenzaron una nueva vida en Berlín. Estos gemelos boxeadores sueñan ahora con ganar el oro olímpico para Alemania. Pero antes necesitan conseguir el pasaporte alemán."
+        },
+        {
+          "inicio": "06:15",
+          "fin": "06:30",
+          "duracion": 15,
+          "titulo": "El reportero",
+          "genero": "Entretenimientos",
+          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos."
+        },
+        {
+          "inicio": "06:30",
+          "fin": "07:00",
+          "duracion": 30,
+          "titulo": "¡Escápate!",
+          "genero": "Entretenimientos",
+          "descripcion": "En cada emisión te presentarán una ciudad o región alemana que vale la pena visitar. Los presentadores escalan, bucean, caminan y también degustan las especialidades culinarias en cada lugar visitado. Además, podrás conocer sitios turísticos de otros países como Terranova, Ecuador o la tundra finlandesa. En cada entrega se presentará un video grabado por un espectador en su destino favorito, y en el espacio 'Europeando' descubrirás los lugares más exquisitos del viejo continente. Descubrimos Europa en tren, revelamos los secretos de la mousse de chocolate y sobrevolamos los fiordos noruegos. Además averiguamos por qué el turismo ha llevado a Gran Canaria al límite."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:15",
+          "duracion": 15,
+          "titulo": "DW analiza",
+          "genero": "Noticiero",
+          "descripcion": "Ponemos en contexto la actualidad internacional y analizamos el contexto de los hechos. Hablamos con especialistas para conocer todos los ángulos de la noticia y presentamos todo con un lenguaje diferente que acerca temas complejos también al público más joven. En Argentina, la mayoría reconoce que en la dictadura se cometieron secuestros, torturas, asesinatos y desapariciones. Sin embargo, algunos relativizan esos crímenes. Entre ellos, el propio presidente Javier Milei."
+        },
+        {
+          "inicio": "07:15",
+          "fin": "08:00",
+          "duracion": 45,
+          "titulo": "Las dulces tradiciones de Dresde",
+          "genero": "Entretenimientos",
+          "descripcion": "Dresde cautiva desde hace siglos con su arte repostero. Entre oficios artesanales, recetas antiguas y obras de arte, este reportaje explica por qué lo dulce sigue siendo central en su cultura gastronómica."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:30",
+          "duracion": 30,
+          "titulo": "En forma",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio que abarca todos los aspectos de la salud, para que conozcas las últimas novedades en tratamientos médicos, medicina alternativa, bienestar y ejercicio, así como los más recientes descubrimientos en nutrición y belleza. Discutiremos a fondo estos temas de la mano de expertos en distintas ramas y responderemos a tus preguntas, con la finalidad de darte las herramientas y los consejos necesarios para vivir sanamente."
+        },
+        {
+          "inicio": "08:30",
+          "fin": "09:00",
+          "duracion": 30,
+          "titulo": "¿Cómo te afecta?",
+          "genero": "Noticiero",
+          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. Los jóvenes tienen cada vez menos espacios para convivir más allá del hogar y del estudio o el trabajo. El alto costo del ocio, la inseguridad y las redes sociales están cambiando las interacciones sociales."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "Visión futuro",
+          "genero": "Documental",
+          "descripcion": "Es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Exploramos el mundo de las imágenes virtuales: artistas que trabajan con inteligencia artificial, investigadores que obtienen nuevas perspectivas y criminólogos que se meten en la piel de los delincuentes. Hallazgo espectacular bajo tierra. Mensajes cifrados del Paleolítico. Vestigios de un barco cargado de misterios y por qué no notamos la rotación de la Tierra. Historias fascinantes sobre enigmas y saber científico."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "Enlaces",
+          "genero": "Entretenimientos",
+          "descripcion": "Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política. Un espacio entretenido con los videos más descabellados de la web, rankings con atrevidas clasificaciones y gráficas informativas que presentan el mundo desde una nueva perspectiva. Mapas para construir ciudades más seguras, drones para rescates, alternativas al plástico de usar y tirar, moda que transforma el cuerpo en una interfaz interactiva. Jóvenes latinas inspiran con invenciones para mejorar el mundo."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:15",
+          "duracion": 15,
+          "titulo": "DW Geopolítica",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio que analiza diferentes problemáticas de la geopolítica actual. Los misiles antiaéreos fabricados en Estados Unidos son los más eficientes del mundo. Pero las guerras de Ucrania e Irán han reducido los arsenales de los 'Patriot', también en el mismo Estados Unidos."
+        },
+        {
+          "inicio": "10:15",
+          "fin": "11:00",
+          "duracion": 45,
+          "titulo": "La fiebre de los diamantes - Parte 2",
+          "genero": "Documental",
+          "descripcion": "Los diamantes son considerados símbolos de amor, poder y eternidad. Pero, no son más que carbono comprimido. Una genial estrategia de mercadeo convirtió esta piedra preciosa en un objeto de deseo. ¿Quién creó las historias que los convirtieron en objetos tan codiciados y quién se beneficia de ello?"
+        },
+        {
+          "inicio": "11:00",
+          "fin": "12:00",
+          "duracion": 60,
+          "titulo": "Cuando cae la noche en París",
+          "genero": "Entretenimientos",
+          "descripcion": "La corresponsal Anne Arend recorre París desde el atardecer hasta el amanecer, revelando los contrastes de la ciudad: desde artistas del Moulin Rouge y trabajadores nocturnos hasta voluntarios que asisten a personas sin hogar."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "12:30",
+          "duracion": 30,
+          "titulo": "Enfoque Europa",
+          "genero": "Documental",
+          "descripcion": "Magazine dedicado a informar acerca de la diversidad de los pueblos, sus culturas y paisajes, haciendo hincapié en la convivencia y los conflictos. También presenta historias directas de la vida de las personas: desde el herrero polaco al piloto finlandés, desde el hombre británico de negocios a los activistas de los derechos de las mujeres turcas, desde los ocupantes ilegales españoles al italiano mafioso. Una alcaldesa Alemana trata de evitar la desaparición de un pueblo español y por qué un café de Viena contrata a personas ya jubiladas."
+        },
+        {
+          "inicio": "12:30",
+          "fin": "13:00",
+          "duracion": 30,
+          "titulo": "Fuerza latina",
+          "genero": "Documental",
+          "descripcion": "Las periodistas Natalia Orozco y Yoani Sánchez conversan cada semana con mujeres extraordinarias de América Latina, quienes nos acercan sus fascinantes historias y nos muestran el entorno en el que viven y trabajan. Son mujeres que, con tenacidad y perseverancia, se proponen cambiar la sociedad y alzan su voz para reclamar derechos y denunciar injusticias. En Guatemala miles de personas llegan a la vejez sin acceso a jubilación, atención médica ni una vivienda digna. María Isabel Grajeda fundó Abuelitos Heladeros tras de conocer la precariedad de los vendedores ambulantes."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "¿Cómo te afecta?",
+          "genero": "Noticiero",
+          "descripcion": "Ernesto Andrés Fuenmayor y Tamara Rivera Castro serán los YouTubers que analicen y pongan en contexto temas y noticias de actualidad con voces de jóvenes afectados por estos problemas, pero también de expertos que ayuden a pensar en soluciones ofreciendo, de este modo, un periodismo constructivo. Los jóvenes tienen cada vez menos espacios para convivir más allá del hogar y del estudio o el trabajo. El alto costo del ocio, la inseguridad y las redes sociales están cambiando las interacciones sociales."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "Euromaxx",
+          "genero": "Documental",
+          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. La tradición del chucrut en Alemania, vivir en Lisboa siendo joven, prendas de ropa innovativas hechas con hongos."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "14:15",
+          "duracion": 15,
+          "titulo": "DW analiza",
+          "genero": "Noticiero",
+          "descripcion": "Ponemos en contexto la actualidad internacional y analizamos el contexto de los hechos. Hablamos con especialistas para conocer todos los ángulos de la noticia y presentamos todo con un lenguaje diferente que acerca temas complejos también al público más joven. En Argentina, la mayoría reconoce que en la dictadura se cometieron secuestros, torturas, asesinatos y desapariciones. Sin embargo, algunos relativizan esos crímenes. Entre ellos, el propio presidente Javier Milei."
+        },
+        {
+          "inicio": "14:15",
+          "fin": "15:00",
+          "duracion": 45,
+          "titulo": "¿Una iglesia sin racismo?",
+          "genero": "Entretenimientos",
+          "descripcion": "Las personas de color sufren racismo y discriminación en la iglesia. ¿Qué han experimentado y cómo pueden cambiarlo? ¿Es posible la igualdad?"
+        },
+        {
+          "inicio": "15:00",
+          "fin": "15:30",
+          "duracion": 30,
+          "titulo": "Hecho en Alemania",
+          "genero": "Entretenimientos",
+          "descripcion": "Cómo trabajamos, cuánto ganamos, cómo vivimos: la economía cambia rápidamente. Este programa analiza las oportunidades y riesgos de la digitalización. Nuestros reporteros acompañan a jóvenes que crean nuevos entornos laborales. Abordamos temas polémicos como la ética frente a la rentabilidad o el negocio en torno a la reproducción asistida. Economía multimedia, sorprendente, emocional. Asistentes de IA, precios personalizados, comercio inteligente y la producción sostenible de alimentos: seis reportajes exploran cómo la innovación está transformando nuestra de comprar, gastar y relacionarnos."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "16:00",
+          "duracion": 30,
+          "titulo": "Enlaces",
+          "genero": "Entretenimientos",
+          "descripcion": "Riguroso y entretenido a la vez, presenta temas relevantes del mundo digital con un profundo enfoque periodístico: los desafíos de las redes sociales, la seguridad en Internet o la red como plataforma de agitación política. Un espacio entretenido con los videos más descabellados de la web, rankings con atrevidas clasificaciones y gráficas informativas que presentan el mundo desde una nueva perspectiva. Mapas para construir ciudades más seguras, drones para rescates, alternativas al plástico de usar y tirar, moda que transforma el cuerpo en una interfaz interactiva. Jóvenes latinas inspiran con invenciones para mejorar el mundo."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "16:30",
+          "duracion": 30,
+          "titulo": "Rumbo a Escocia - Un cambio de vida radical",
+          "genero": "Documental",
+          "descripcion": "Una producción que sigue la historia de Lars, un ex agente de policía que estuvo a punto de morir durante un operativo de seguridad y toma la decisión de un cambio radical en su vida: dejar Alemania y mudarse a una remota isla escocesa en el Atlántico."
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:00",
+          "duracion": 30,
+          "titulo": "Eco Latinoamérica",
+          "genero": "Documental",
+          "descripcion": "Una serie de reportajes que presentan conceptos innovadores y proyectos que tienen como objetivo proteger el medio ambiente y actuar contra el cambio climático en la región. El programa ofrece perspectivas sobre temas como la defensa de la biodiversidad, las energías alternativas, la economía circular y la gestión de los recursos naturales en América Latina y el Caribe, entre otros. La autosuficiencia alimentaria a través de la acuaponía, el compostaje con huertas orgánicas o la adaptación al entorno son pequeñas iniciativas locales con impacto global en la sostenibilidad medioambiental y la conservación. Es un regreso a métodos existentes para preservar el entorno y evitar la distribución de larga distancia: técnicas antiguas, para nuevos tiempos climáticos."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "17:30",
+          "duracion": 30,
+          "titulo": "En forma",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio que abarca todos los aspectos de la salud, para que conozcas las últimas novedades en tratamientos médicos, medicina alternativa, bienestar y ejercicio, así como los más recientes descubrimientos en nutrición y belleza. Discutiremos a fondo estos temas de la mano de expertos en distintas ramas y responderemos a tus preguntas, con la finalidad de darte las herramientas y los consejos necesarios para vivir sanamente."
+        },
+        {
+          "inicio": "17:30",
+          "fin": "18:00",
+          "duracion": 30,
+          "titulo": "Hecho en Alemania",
+          "genero": "Entretenimientos",
+          "descripcion": "Cómo trabajamos, cuánto ganamos, cómo vivimos: la economía cambia rápidamente. Este programa analiza las oportunidades y riesgos de la digitalización. Nuestros reporteros acompañan a jóvenes que crean nuevos entornos laborales. Abordamos temas polémicos como la ética frente a la rentabilidad o el negocio en torno a la reproducción asistida. Economía multimedia, sorprendente, emocional. Asistentes de IA, precios personalizados, comercio inteligente y la producción sostenible de alimentos: seis reportajes exploran cómo la innovación está transformando nuestra de comprar, gastar y relacionarnos."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "18:30",
+          "duracion": 30,
+          "titulo": "Visión futuro",
+          "genero": "Documental",
+          "descripcion": "Es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Exploramos el mundo de las imágenes virtuales: artistas que trabajan con inteligencia artificial, investigadores que obtienen nuevas perspectivas y criminólogos que se meten en la piel de los delincuentes. Las ballenas jorobadas cazan juntas creando un anillo de burbujas de aire. China y Europa investigan el campo magnético terrestre. Los médicos estudian el estrés en el espacio. Las redes sociales devoran nuestro tiempo."
+        },
+        {
+          "inicio": "18:30",
+          "fin": "19:00",
+          "duracion": 30,
+          "titulo": "Euromaxx",
+          "genero": "Documental",
+          "descripcion": "Lo último del estilo de vida y entretenimiento europeos con vibrantes imágenes e historias fascinantes. El espacio refleja la diversidad cultural de la vida en el viejo continente, con reportajes en profundidad, entrevistas y segmentos diarios. Es tan polifacético como Europa misma: una entretenida mezcla de gente, lugares, estilos de vida y lujo, arte, cultura, conciertos, música y vida urbana. La tradición del chucrut en Alemania, vivir en Lisboa siendo joven, prendas de ropa innovativas hechas con hongos."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "19:30",
+          "duracion": 30,
+          "titulo": "Primer plano",
+          "genero": "Noticiero",
+          "descripcion": "La noticia de cerca y con todos sus aspectos. Media hora de información de trasfondo sobre temas de política y actualidad. No nos limitamos a narrar acontecimientos, ahondamos en las causas y la evolución. Primer plano: interesante, impactante, informativo. Nico Acampora dirige PizzAut, una pizzería muy especial en la que trabajan personas autistas. Tuvo la idea de fundar este restaurante porque él mismo tiene un hijo con un trastorno del espectro autista."
+        },
+        {
+          "inicio": "19:30",
+          "fin": "20:00",
+          "duracion": 30,
+          "titulo": "Rumbo a Escocia - Un cambio de vida radical",
+          "genero": "Documental",
+          "descripcion": "Una producción que sigue la historia de Lars, un ex agente de policía que estuvo a punto de morir durante un operativo de seguridad y toma la decisión de un cambio radical en su vida: dejar Alemania y mudarse a una remota isla escocesa en el Atlántico."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "20:15",
+          "duracion": 15,
+          "titulo": "DW noticias",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
+        },
+        {
+          "inicio": "20:15",
+          "fin": "20:30",
+          "duracion": 15,
+          "titulo": "DW analiza",
+          "genero": "Noticiero",
+          "descripcion": "Ponemos en contexto la actualidad internacional y analizamos el contexto de los hechos. Hablamos con especialistas para conocer todos los ángulos de la noticia y presentamos todo con un lenguaje diferente que acerca temas complejos también al público más joven. En Argentina, la mayoría reconoce que en la dictadura se cometieron secuestros, torturas, asesinatos y desapariciones. Sin embargo, algunos relativizan esos crímenes. Entre ellos, el propio presidente Javier Milei."
+        },
+        {
+          "inicio": "20:30",
+          "fin": "21:00",
+          "duracion": 30,
+          "titulo": "Visión futuro",
+          "genero": "Documental",
+          "descripcion": "Es la emisión de DW sobre ciencia. Este magazín va dirigido a todos los que se interesan por la investigación en Alemania y Europa. Exploramos el mundo de las imágenes virtuales: artistas que trabajan con inteligencia artificial, investigadores que obtienen nuevas perspectivas y criminólogos que se meten en la piel de los delincuentes. Las ballenas jorobadas cazan juntas creando un anillo de burbujas de aire. China y Europa investigan el campo magnético terrestre. Los médicos estudian el estrés en el espacio. Las redes sociales devoran nuestro tiempo."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:15",
+          "duracion": 15,
+          "titulo": "DW noticias",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
+        },
+        {
+          "inicio": "21:15",
+          "fin": "21:30",
+          "duracion": 15,
+          "titulo": "DW Geopolítica",
+          "genero": "Entretenimientos",
+          "descripcion": "Espacio que analiza diferentes problemáticas de la geopolítica actual. Los misiles antiaéreos fabricados en Estados Unidos son los más eficientes del mundo. Pero las guerras de Ucrania e Irán han reducido los arsenales de los 'Patriot', también en el mismo Estados Unidos."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:00",
+          "duracion": 30,
+          "titulo": "DW noticias",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "22:15",
+          "duracion": 15,
+          "titulo": "DW noticias",
+          "genero": "Noticiero",
+          "descripcion": "El noticiero de la DW prioriza el desarrollo de las historias de América Latina desde una perspectiva europea. Muestra los temas que afectan a las personas en todo el mundo con más profundidad y análisis de primera mano. Nuestros reportes están ligados a las redes sociales para presentar la información que usted necesita más rápido que nunca. Nuestra cobertura ayuda a los televidentes a descubrir el mundo abarcando el acontecer internacional en política, economía, deportes o cultura. Vea el mundo con otros ojos, más cerca de la gente y de los lugares detrás de los titulares."
+        },
+        {
+          "inicio": "22:15",
+          "fin": "22:30",
+          "duracion": 15,
+          "titulo": "El reportero",
+          "genero": "Entretenimientos",
+          "descripcion": "Con cámara en mano, los reporteros registran los sucesos de actualidad, los acontecimientos internacionales o las curiosidades de la vida cotidiana. Experimentan y relatan de cerca cómo cambian Alemania, Europa y el mundo ante sus ojos."
+        },
+        {
+          "inicio": "22:30",
+          "fin": "23:00",
+          "duracion": 30,
+          "titulo": "Global Es",
+          "genero": "Entretenimientos",
+          "descripcion": "Vivimos en un mundo interconectado y existen problemáticas como el cambio climático y la pérdida de biodiversidad que nos afectan a nivel global. Este ciclo plantea soluciones y nuevas perspectivas sobre estos temas a partir de la tecnología, con el objetivo de enfrentar una sociedad que cambia a toda velocidad. Tres mujeres de Pakistán aprenden a estudiar glaciares. En Turquía, hundimientos repentinos amenazan pueblos enteros. Letonia lucha por proteger sus pantanos. Y en Mali, un fotógrafo combate la basura con sus imágenes."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "RPM",
+          "genero": "Entretenimientos",
+          "descripcion": "Mundo del auto y de la movilidad. Pruebas mecánicas y tecnologías respetuosas con el clima, ideas sorprendentes y visiones futuristas. RPM lo mantiene a la vanguardia a altas revoluciones. De los clásicos convertibles británicos a los autos eléctricos para Europa: cómo la adquisición por parte de SAIC y la cooperación intercultural reinventaron la histórica empresa de autos deportivos MG."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "00:00",
+          "duracion": 30,
+          "titulo": "Enfoque Europa",
+          "genero": "Documental",
+          "descripcion": "Magazine dedicado a informar acerca de la diversidad de los pueblos, sus culturas y paisajes, haciendo hincapié en la convivencia y los conflictos. También presenta historias directas de la vida de las personas: desde el herrero polaco al piloto finlandés, desde el hombre británico de negocios a los activistas de los derechos de las mujeres turcas, desde los ocupantes ilegales españoles al italiano mafioso. Una alcaldesa Alemana trata de evitar la desaparición de un pueblo español y por qué un café de Viena contrata a personas ya jubiladas."
         }
       ]
     },
@@ -2663,11 +2815,109 @@
       "domingo": []
     },
     "cnn_int": {
-      "lunes": [],
+      "lunes": [
+        {
+          "inicio": "00:00",
+          "fin": "00:30",
+          "duracion": 30,
+          "titulo": "African Voices",
+          "genero": "Noticiero",
+          "descripcion": "Este programa muestra puntos de vistas únicos y revelaciones positivas de quienes son noticia en el continente africano. Corresponsales africanos, junto a Isha Sesay en Atlanta, les traen a los televidentes reportajes especiales y entrevistas con los innovadores y líderes del pensamiento que están haciendo cosas resaltantes en África y en la escena mundial en áreas como el deporte, política, negocios y arte."
+        },
+        {
+          "inicio": "00:30",
+          "fin": "00:45",
+          "duracion": 15,
+          "titulo": "Marketplace Africa",
+          "genero": "Entretenimientos",
+          "descripcion": "Un espacio que ofrece acceso exclusivo a la información más reciente del mercado africano, con un vistazo a eventos y desarrollos que impactan en el mundo empresarial."
+        },
+        {
+          "inicio": "00:45",
+          "fin": "01:00",
+          "duracion": 15,
+          "titulo": "Marketplace Europe",
+          "genero": "Entretenimientos",
+          "descripcion": "Un espacio que cubre las tendencias macroeconómicas que afectan a la región."
+        },
+        {
+          "inicio": "01:00",
+          "fin": "01:30",
+          "duracion": 30,
+          "titulo": "Detours",
+          "genero": "Documental",
+          "descripcion": "Un programa de viajes que lleva al espectador a los sitios más exóticos y emocionantes del globo, explorando no sólo los rincones turísticos sino sitios ocultos, todo tipo de gastronomías y tradiciones."
+        },
+        {
+          "inicio": "01:30",
+          "fin": "02:00",
+          "duracion": 30,
+          "titulo": "Inside Africa",
+          "genero": "Noticiero",
+          "descripcion": "Cada semana, este programa revela un nuevo lado del extraordinario continente africano, con informes actuales, entrevistas con los que hacen la noticia y las últimas tendencias. Esta serie muestra a África por dentro, con destacadas noticias del diverso continente, brindando a los televidentes de todo el mundo un análisis profundo de la política, economía, de la sociedad y de los acontecimientos culturales."
+        },
+        {
+          "inicio": "02:00",
+          "fin": "03:00",
+          "duracion": 60,
+          "titulo": "CNN Newsroom",
+          "genero": "Noticiero",
+          "descripcion": "Este segmento presenta reportajes grabados y en vivo, además de análisis de especialistas de los temas que se están tratando. Se muestran también los encabezados más sobresalientes de cada hora y se enfoca para transmitir los sucesos más relevantes del día."
+        },
+        {
+          "inicio": "03:00",
+          "fin": "03:45",
+          "duracion": 45,
+          "titulo": "CNN Newsroom",
+          "genero": "Noticiero",
+          "descripcion": "Este segmento presenta reportajes grabados y en vivo, además de análisis de especialistas de los temas que se están tratando. Se muestran también los encabezados más sobresalientes de cada hora y se enfoca para transmitir los sucesos más relevantes del día."
+        },
+        {
+          "inicio": "03:45",
+          "fin": "04:00",
+          "duracion": 15,
+          "titulo": "World Sport",
+          "genero": "Noticiero",
+          "descripcion": "Los deportes son los protagonistas en cada edición del noticiero. Desde fútbol hasta el béisbol, el tenis y mucho más. 'World Sport' le da la vuelta al mundo para traer a su audiencia la pasión, la acción y las noticias más relevantes, con entrevistas a los campeones de las competencias más importantes del mundo deportivo, imágenes de las jugadas más increíbles y mucho más."
+        },
+        {
+          "inicio": "04:00",
+          "fin": "05:00",
+          "duracion": 60,
+          "titulo": "CNN Newsroom",
+          "genero": "Noticiero",
+          "descripcion": "Este segmento presenta reportajes grabados y en vivo, además de análisis de especialistas de los temas que se están tratando. Se muestran también los encabezados más sobresalientes de cada hora y se enfoca para transmitir los sucesos más relevantes del día."
+        },
+        {
+          "inicio": "05:00",
+          "fin": "05:45",
+          "duracion": 45,
+          "titulo": "CNN Newsroom",
+          "genero": "Noticiero",
+          "descripcion": "Este segmento presenta reportajes grabados y en vivo, además de análisis de especialistas de los temas que se están tratando. Se muestran también los encabezados más sobresalientes de cada hora y se enfoca para transmitir los sucesos más relevantes del día."
+        },
+        {
+          "inicio": "05:45",
+          "fin": "06:00",
+          "duracion": 15,
+          "titulo": "World Sport",
+          "genero": "Noticiero",
+          "descripcion": "Los deportes son los protagonistas en cada edición del noticiero. Desde fútbol hasta el béisbol, el tenis y mucho más. 'World Sport' le da la vuelta al mundo para traer a su audiencia la pasión, la acción y las noticias más relevantes, con entrevistas a los campeones de las competencias más importantes del mundo deportivo, imágenes de las jugadas más increíbles y mucho más."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "07:00",
+          "duracion": 60,
+          "titulo": "CNN Newsroom with Polo Sandoval",
+          "genero": "Noticiero",
+          "descripcion": "Este segmento presenta reportajes grabados y en vivo, además de análisis de especialistas de los temas que se están tratando. Se muestran también los encabezados más sobresalientes cada hora."
+        }
+      ],
       "martes": [],
       "miercoles": [],
       "jueves": [],
-      "viernes": [
+      "viernes": [],
+      "sabado": [
         {
           "inicio": "00:00",
           "fin": "01:00",
@@ -2949,7 +3199,7 @@
           "descripcion": "Un programa de viajes que lleva al espectador a los sitios más exóticos y emocionantes del globo, explorando no sólo los rincones turísticos sino sitios ocultos, todo tipo de gastronomías y tradiciones."
         }
       ],
-      "sabado": [
+      "domingo": [
         {
           "inicio": "00:00",
           "fin": "00:30",
@@ -3254,15 +3504,10 @@
           "genero": "Entretenimientos",
           "descripcion": "No hay información disponible."
         }
-      ],
-      "domingo": []
+      ]
     },
     "bbc_news": {
-      "lunes": [],
-      "martes": [],
-      "miercoles": [],
-      "jueves": [],
-      "viernes": [
+      "lunes": [
         {
           "inicio": "00:00",
           "fin": "00:30",
@@ -3275,9 +3520,9 @@
           "inicio": "00:30",
           "fin": "01:00",
           "duracion": 30,
-          "titulo": "Why The World Loved Dolly",
-          "genero": "Entretenimientos",
-          "descripcion": ""
+          "titulo": "TechXplore : Tokyo Deaflymmpics",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias, actualizaciones y eventos donde las experiencias de viajes reciben el apoyo de la tecnología para beneficio de los viajeros modernos."
         },
         {
           "inicio": "01:00",
@@ -3291,9 +3536,9 @@
           "inicio": "01:30",
           "fin": "02:00",
           "duracion": 30,
-          "titulo": "Review : The Royal Year",
-          "genero": "Documental",
-          "descripcion": "Recordando las principales historias del año 2022."
+          "titulo": "Clive Myrie's African Adventure",
+          "genero": "Entretenimientos",
+          "descripcion": ""
         },
         {
           "inicio": "02:00",
@@ -3307,9 +3552,9 @@
           "inicio": "02:30",
           "fin": "03:00",
           "duracion": 30,
-          "titulo": "John Simpson: 60 Years at the BBC",
-          "genero": "Entretenimientos",
-          "descripcion": ""
+          "titulo": "China's Greatest Treasures",
+          "genero": "Documental",
+          "descripcion": "El historiador Alastair Sooke descubre cómo el té se transformó en una importante institución social en China a lo largo de los siglos."
         },
         {
           "inicio": "03:00",
@@ -3323,9 +3568,9 @@
           "inicio": "03:30",
           "fin": "04:00",
           "duracion": 30,
-          "titulo": "AI Decoded : The Year in Artificial Intelligence",
-          "genero": "Entretenimientos",
-          "descripcion": "Un estudio en profundidad del desarrollo de la inteligencia artificial."
+          "titulo": "Talking Movies",
+          "genero": "Cine",
+          "descripcion": "El presentador Tom Brook viaja a Irlanda para documentar el crecimiento de la industria cinematográfica irlandesa. Para ello, reexamina cinco clásicos del cine irlandés, como \"El hombre tranquilo"
         },
         {
           "inicio": "04:00",
@@ -3339,9 +3584,9 @@
           "inicio": "04:30",
           "fin": "05:00",
           "duracion": 30,
-          "titulo": "Why The World Loved Dolly",
-          "genero": "Entretenimientos",
-          "descripcion": ""
+          "titulo": "BBC News : Artemis II: Return to the Moon",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
         },
         {
           "inicio": "05:00",
@@ -3355,7 +3600,7 @@
           "inicio": "05:30",
           "fin": "06:00",
           "duracion": 30,
-          "titulo": "Review : The Biggest Stories",
+          "titulo": "Review : The Royal Year",
           "genero": "Documental",
           "descripcion": "Recordando las principales historias del año 2022."
         },
@@ -3371,315 +3616,15 @@
           "inicio": "06:30",
           "fin": "07:00",
           "duracion": 30,
-          "titulo": "Review : We Remember",
-          "genero": "Documental",
-          "descripcion": "Recordando las principales historias del año 2022."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "07:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "07:30",
-          "fin": "08:00",
-          "duracion": 30,
-          "titulo": "AI Decoded : The Year in Artificial Intelligence",
+          "titulo": "The Interview : Karan Johar",
           "genero": "Entretenimientos",
-          "descripcion": "Un estudio en profundidad del desarrollo de la inteligencia artificial."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "08:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "08:30",
-          "fin": "09:00",
-          "duracion": 30,
-          "titulo": "Why The World Loved Dolly",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "09:00",
-          "fin": "09:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "09:30",
-          "fin": "10:00",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "10:00",
-          "fin": "10:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "10:30",
-          "fin": "11:00",
-          "duracion": 30,
-          "titulo": "Review : The Royal Year",
-          "genero": "Documental",
-          "descripcion": "Recordando las principales historias del año 2022."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "11:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "11:30",
-          "fin": "12:00",
-          "duracion": 30,
-          "titulo": "John Simpson: 60 Years at the BBC",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "12:00",
-          "fin": "12:10",
-          "duracion": 15,
-          "titulo": "The King : 2026",
-          "genero": "Entretenimientos",
-          "descripcion": "El rey Carlos III comparte su mensaje navideño anual a la nación."
-        },
-        {
-          "inicio": "12:10",
-          "fin": "12:30",
-          "duracion": 20,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "12:30",
-          "fin": "13:00",
-          "duracion": 30,
-          "titulo": "Why The World Loved Dolly",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "13:00",
-          "fin": "13:10",
-          "duracion": 15,
-          "titulo": "The King : 2026",
-          "genero": "Entretenimientos",
-          "descripcion": "El rey Carlos III comparte su mensaje navideño anual a la nación."
-        },
-        {
-          "inicio": "13:10",
-          "fin": "13:30",
-          "duracion": 20,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "13:30",
-          "fin": "14:00",
-          "duracion": 30,
-          "titulo": "Talking Movies : Review of 2026",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias de Hollywood y críticas de cine."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "14:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "14:30",
-          "fin": "15:00",
-          "duracion": 30,
-          "titulo": "Focus on Africa",
-          "genero": "Documental",
-          "descripcion": "Las más grandes historias africanas e internacionales de la BBC."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "15:10",
-          "duracion": 15,
-          "titulo": "The King's Christmas Broadcast",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "15:10",
-          "fin": "15:30",
-          "duracion": 20,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "15:30",
-          "fin": "16:00",
-          "duracion": 30,
-          "titulo": "Review : The Biggest Stories",
-          "genero": "Documental",
-          "descripcion": "Recordando las principales historias del año 2022."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "16:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "16:30",
-          "fin": "17:00",
-          "duracion": 30,
-          "titulo": "AI Decoded : The Year in Artificial Intelligence",
-          "genero": "Entretenimientos",
-          "descripcion": "Un estudio en profundidad del desarrollo de la inteligencia artificial."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "17:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "17:30",
-          "fin": "18:00",
-          "duracion": 30,
-          "titulo": "John Simpson: 60 Years at the BBC",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "18:00",
-          "fin": "18:10",
-          "duracion": 15,
-          "titulo": "The King's Christmas Broadcast",
-          "genero": "Entretenimientos",
-          "descripcion": ""
-        },
-        {
-          "inicio": "18:10",
-          "fin": "18:30",
-          "duracion": 20,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "18:30",
-          "fin": "19:00",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "19:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "19:30",
-          "fin": "20:00",
-          "duracion": 30,
-          "titulo": "Talking Movies : Review of 2026",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias de Hollywood y críticas de cine."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "20:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "20:30",
-          "fin": "21:00",
-          "duracion": 30,
-          "titulo": "The President's Path",
-          "genero": "Entretenimientos",
-          "descripcion": "Caitríona, Courtney y Bernd hablan de la respuesta de Donald Trump al accidente aéreo de Washington D. C. También hablan de los aranceles, los planes de diversidad y las medidas de Trump contra la inmigración en Estados Unidos."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "22:00",
-          "duracion": 30,
-          "titulo": "Tech Now : Compilation",
-          "genero": "Entretenimientos",
-          "descripcion": "Explora las últimas innovaciones y tecnologías que dan forma a nuestras vidas."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "22:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "22:30",
-          "fin": "23:00",
-          "duracion": 30,
-          "titulo": "China's Greatest Treasures : The Art Of The Garden",
-          "genero": "Entretenimientos",
-          "descripcion": "Alastair Sooke viaja de norte a sur para comprender cómo se reflejan la estética y la filosofía chinas en el diseño de los jardines tradicionales."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "23:30",
-          "duracion": 30,
-          "titulo": "BBC News",
-          "genero": "Noticiero",
-          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:00",
-          "duracion": 30,
-          "titulo": "Racing On the Edge : Nathan Outteridge: The Underdog's Moment",
-          "genero": "Deportivo",
-          "descripcion": "Una mirada tras bastidores al torneo SailGP, donde los regatistas profesionales compiten para ganar el codiciado título."
+          "descripcion": "Entrevistas en profundidad con personalidades políticas y públicas."
         }
       ],
+      "martes": [],
+      "miercoles": [],
+      "jueves": [],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "00:00",
@@ -4130,6 +4075,278 @@
           "titulo": "BBC News",
           "genero": "Noticiero",
           "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "Review : We Remember",
+          "genero": "Documental",
+          "descripcion": "Recordando las principales historias del año 2022."
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "06:30",
+          "fin": "07:00",
+          "duracion": 30,
+          "titulo": "AI Decoded : The Year in Artificial Intelligence",
+          "genero": "Entretenimientos",
+          "descripcion": "Un estudio en profundidad del desarrollo de la inteligencia artificial."
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "07:30",
+          "fin": "08:00",
+          "duracion": 30,
+          "titulo": "Focus On Africa: The Conversation",
+          "genero": "Entretenimientos",
+          "descripcion": "Dos de los talentos emergentes del modelaje de Sudán del Sur hablan sobre sus experiencias, ambiciones y trayectorias hasta la fecha."
+        },
+        {
+          "inicio": "08:00",
+          "fin": "08:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "08:30",
+          "fin": "09:00",
+          "duracion": 30,
+          "titulo": "The President's Path",
+          "genero": "Entretenimientos",
+          "descripcion": "Caitríona, Courtney y Bernd hablan de la respuesta de Donald Trump al accidente aéreo de Washington D. C. También hablan de los aranceles, los planes de diversidad y las medidas de Trump contra la inmigración en Estados Unidos."
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "09:30",
+          "fin": "10:00",
+          "duracion": 30,
+          "titulo": "The Travel Show",
+          "genero": "Entretenimientos",
+          "descripcion": "El equipo explora varios destinos alrededor del planeta y descubren el lado escondido de algunos de los sitios más populares del mundo."
+        },
+        {
+          "inicio": "10:00",
+          "fin": "10:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "10:30",
+          "fin": "11:00",
+          "duracion": 30,
+          "titulo": "Tech Now : Compilation",
+          "genero": "Entretenimientos",
+          "descripcion": "Explora las últimas innovaciones y tecnologías que dan forma a nuestras vidas."
+        },
+        {
+          "inicio": "11:00",
+          "fin": "11:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "11:30",
+          "fin": "12:00",
+          "duracion": 30,
+          "titulo": "China's Greatest Treasures : The Art Of The Garden",
+          "genero": "Entretenimientos",
+          "descripcion": "Alastair Sooke viaja de norte a sur para comprender cómo se reflejan la estética y la filosofía chinas en el diseño de los jardines tradicionales."
+        },
+        {
+          "inicio": "12:00",
+          "fin": "12:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "12:30",
+          "fin": "13:00",
+          "duracion": 30,
+          "titulo": "Review : The Royal Year",
+          "genero": "Documental",
+          "descripcion": "Recordando las principales historias del año 2022."
+        },
+        {
+          "inicio": "13:00",
+          "fin": "13:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "13:30",
+          "fin": "14:00",
+          "duracion": 30,
+          "titulo": "Talking Business",
+          "genero": "Entretenimientos",
+          "descripcion": "A medida que se extienden por las redes sociales tendencias que animan a los trabajadores a limitarse a lo estrictamente necesario, Aaron Heslehurst se pregunta por qué los empleados están desilusionados y qué pueden hacer los directivos al respecto."
+        },
+        {
+          "inicio": "14:00",
+          "fin": "15:00",
+          "duracion": 60,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "15:00",
+          "fin": "15:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "15:30",
+          "fin": "16:00",
+          "duracion": 30,
+          "titulo": "Focus On Africa: The Conversation",
+          "genero": "Entretenimientos",
+          "descripcion": "Dos de los talentos emergentes del modelaje de Sudán del Sur hablan sobre sus experiencias, ambiciones y trayectorias hasta la fecha."
+        },
+        {
+          "inicio": "16:00",
+          "fin": "16:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "16:30",
+          "fin": "17:00",
+          "duracion": 30,
+          "titulo": "Talking Movies : Review of 2026",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias de Hollywood y críticas de cine."
+        },
+        {
+          "inicio": "17:00",
+          "fin": "17:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "17:30",
+          "fin": "18:00",
+          "duracion": 30,
+          "titulo": "China's Greatest Treasures : The Art Of The Garden",
+          "genero": "Entretenimientos",
+          "descripcion": "Alastair Sooke viaja de norte a sur para comprender cómo se reflejan la estética y la filosofía chinas en el diseño de los jardines tradicionales."
+        },
+        {
+          "inicio": "18:00",
+          "fin": "19:00",
+          "duracion": 60,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "19:00",
+          "fin": "20:00",
+          "duracion": 60,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "20:00",
+          "fin": "20:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "20:30",
+          "fin": "21:00",
+          "duracion": 30,
+          "titulo": "Review : The Royal Year",
+          "genero": "Documental",
+          "descripcion": "Recordando las principales historias del año 2022."
+        },
+        {
+          "inicio": "21:00",
+          "fin": "21:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "21:30",
+          "fin": "22:00",
+          "duracion": 30,
+          "titulo": "Review : The Biggest Stories",
+          "genero": "Documental",
+          "descripcion": "Recordando las principales historias del año 2022."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "22:30",
+          "duracion": 30,
+          "titulo": "BBC News",
+          "genero": "Noticiero",
+          "descripcion": "Las últimas noticias internacionales y nacionales al momento y las 24 horas del día."
+        },
+        {
+          "inicio": "22:30",
+          "fin": "23:00",
+          "duracion": 30,
+          "titulo": "The President's Path",
+          "genero": "Entretenimientos",
+          "descripcion": "Caitríona, Courtney y Bernd hablan de la respuesta de Donald Trump al accidente aéreo de Washington D. C. También hablan de los aranceles, los planes de diversidad y las medidas de Trump contra la inmigración en Estados Unidos."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "Newsday",
+          "genero": "Noticiero",
+          "descripcion": "Desde Londres y Singapur las últimas noticias internacionales de la BBC."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "00:00",
+          "duracion": 30,
+          "titulo": "China's Greatest Treasures",
+          "genero": "Documental",
+          "descripcion": "Un recorrido por la historia de China: desde hallazgos arqueológicos recientes de piezas únicas de más de 2000 años hasta sus creaciones más modernas. Un vistazo a su identidad cultural e histórica."
         }
       ]
     },
@@ -4138,168 +4355,7 @@
       "martes": [],
       "miercoles": [],
       "jueves": [],
-      "viernes": [
-        {
-          "inicio": "00:00",
-          "fin": "02:00",
-          "duracion": 120,
-          "titulo": "Insight",
-          "genero": "Documental",
-          "descripcion": "Un espacio para que la audiencia obtenga una visión completa de las historias más importantes del día, haciendo foco en el cambio climático, la diversidad y la innovación tecnológica."
-        },
-        {
-          "inicio": "02:00",
-          "fin": "03:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Horizons Middle East & Africa",
-          "genero": "Documental",
-          "descripcion": "La atención en el rápido crecimiento y los importantes acuerdos que se están produciendo en todo Oriente Medio y África. Vinculando los impulsores del mercado en EE. UU. y en toda Asia con un análisis profundo de las historias comerciales."
-        },
-        {
-          "inicio": "03:00",
-          "fin": "04:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Daybreak: Europe",
-          "genero": "Entretenimientos",
-          "descripcion": "Desde Londres y Nueva York, sigue las informaciones más importantes referidas al ámbito económico, realizando un recorrido por las bolsas mundiales y por la dinámica de los mercados globales."
-        },
-        {
-          "inicio": "04:00",
-          "fin": "06:00",
-          "duracion": 120,
-          "titulo": "Bloomberg The Opening Trade",
-          "genero": "Documental",
-          "descripcion": "La operación de apertura tiene todo lo que necesita saber a medida que se abren los mercados en toda Europa. Con un análisis profundo, se desglosan las historias más importantes del día y se dan conversaciones con importantes invitados."
-        },
-        {
-          "inicio": "06:00",
-          "fin": "07:00",
-          "duracion": 60,
-          "titulo": "The Pulse",
-          "genero": "Noticiero",
-          "descripcion": "Francine Lacqua te presenta las informaciones y noticias más relevantes, así como también sus comentarios y análisis, sobre el acontecer relacionado al complejo mundo de los negocios en Europa."
-        },
-        {
-          "inicio": "07:00",
-          "fin": "08:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Brief",
-          "genero": "Noticiero",
-          "descripcion": "Noticias, datos y análisis de mercado que necesitas para marcar tu agenda."
-        },
-        {
-          "inicio": "08:00",
-          "fin": "11:00",
-          "duracion": 180,
-          "titulo": "Bloomberg Surveillance",
-          "genero": "Entretenimientos",
-          "descripcion": "Un espacio que mantiene la economía y los mercados globales \"bajo vigilancia\". Las conversaciones diarias con líderes y responsables de la toma de decisiones abordan las últimas novedades en materia de negocios, inversiones y geopolítica."
-        },
-        {
-          "inicio": "11:00",
-          "fin": "13:00",
-          "duracion": 120,
-          "titulo": "Bloomberg Open Interest",
-          "genero": "Noticiero",
-          "descripcion": "Todas las noticias que necesitas saber sobre el movimiento del mercado para comenzar con impulso el día de operaciones en Estados Unidos."
-        },
-        {
-          "inicio": "13:00",
-          "fin": "14:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Technology",
-          "genero": "Entretenimientos",
-          "descripcion": "Segmento dedicado a la tecnología, donde podrás observar reportajes y entrevistas sobre la atmósfera alrededor de este cambiante mundo, a través de conversaciones con expertos de la materia e informaciones relacionadas."
-        },
-        {
-          "inicio": "14:00",
-          "fin": "15:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Money",
-          "genero": "Entretenimientos",
-          "descripcion": "Tom Keene y Scarlet Fu exploran cómo las personas ganan dinero, lo gastan y construyen patrimonio, ofreciendo análisis inteligentes y reportajes que ayudan a los espectadores a orientarse en su futuro financiero."
-        },
-        {
-          "inicio": "15:00",
-          "fin": "16:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Balance of Power",
-          "genero": "Entretenimientos",
-          "descripcion": "Una mirada en profundidad a la intersección de la política y los negocios globales."
-        },
-        {
-          "inicio": "16:00",
-          "fin": "17:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Businessweek",
-          "genero": "Noticiero",
-          "descripcion": "Carol Massar y Tim Stenovec reúnen las últimas noticias del mundo de los negocios y las finanzas y las interesantes historias de tecnología, política, economía y más a nivel global."
-        },
-        {
-          "inicio": "17:00",
-          "fin": "19:00",
-          "duracion": 120,
-          "titulo": "Bloomberg: The Close",
-          "genero": "Noticiero",
-          "descripcion": "Alix Steel, Romaine Bostick y Scarlet Fu dominan las noticias de último momento cuando finaliza el día. ¿Qué sucede en el país y a nivel internacional? Este espacio informativo reúne lo que la sociedad debe saber en un resumen completo."
-        },
-        {
-          "inicio": "19:00",
-          "fin": "20:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Balance of Power",
-          "genero": "Entretenimientos",
-          "descripcion": "Una mirada en profundidad a la intersección de la política y los negocios globales."
-        },
-        {
-          "inicio": "20:00",
-          "fin": "21:00",
-          "duracion": 60,
-          "titulo": "Bloomberg Wall Street Week",
-          "genero": "Entretenimientos",
-          "descripcion": "Un diálogo con los principales nombres en finanzas sobre los problemas más importantes de la semana en Wall Street."
-        },
-        {
-          "inicio": "21:00",
-          "fin": "21:30",
-          "duracion": 30,
-          "titulo": "A confirmar",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación a confirmar."
-        },
-        {
-          "inicio": "21:30",
-          "fin": "22:00",
-          "duracion": 30,
-          "titulo": "The Mishal Husain Show",
-          "genero": "Entretenimientos",
-          "descripcion": "Mishal Husain entrevista a diversos líderes mundiales, titanes empresariales e íconos culturales. Con su característica curiosidad y tenacidad, revela quiénes son estas personalidades y analiza cómo perciben el mundo a su alrededor."
-        },
-        {
-          "inicio": "22:00",
-          "fin": "23:00",
-          "duracion": 60,
-          "titulo": "A confirmar",
-          "genero": "Entretenimientos",
-          "descripcion": "Programación a confirmar."
-        },
-        {
-          "inicio": "23:00",
-          "fin": "23:30",
-          "duracion": 30,
-          "titulo": "The David Rubenstein Show: Peer-to-Peer Conversations",
-          "genero": "Entretenimientos",
-          "descripcion": "El fundador y co-director ejecutivo del Grupo Carlyle, David Rubenstein, realiza exclusivas entrevistas a personalidades de gran renombre en el mundo de los negocios en Estados Unidos y a nivel global."
-        },
-        {
-          "inicio": "23:30",
-          "fin": "00:00",
-          "duracion": 30,
-          "titulo": "Bloomberg Originals",
-          "genero": "Deportivo",
-          "descripcion": "Ofrecemos enfoques audaces sobre los temas más importantes de la actualidad. Cubrimos historias desde nuevos puntos de vista e investigamos la cultura, los negocios, el cambio climático, la tecnología, las finanzas, los deportes y más."
-        }
-      ],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "00:00",
@@ -4460,6 +4516,30 @@
           "titulo": "Post Credits",
           "genero": "Entretenimientos",
           "descripcion": "La industria del entretenimiento se transforma. Creadores, ejecutivos, inversores, marcas y plataformas analizan cómo se crea, financia, distribuye y monetiza el contenido, y quiénes liderarán el futuro."
+        },
+        {
+          "inicio": "22:00",
+          "fin": "23:00",
+          "duracion": 60,
+          "titulo": "A confirmar",
+          "genero": "Entretenimientos",
+          "descripcion": "Programación a confirmar."
+        },
+        {
+          "inicio": "23:00",
+          "fin": "23:30",
+          "duracion": 30,
+          "titulo": "Bloomberg Originals",
+          "genero": "Deportivo",
+          "descripcion": "Ofrecemos enfoques audaces sobre los temas más importantes de la actualidad. Cubrimos historias desde nuevos puntos de vista e investigamos la cultura, los negocios, el cambio climático, la tecnología, las finanzas, los deportes y más."
+        },
+        {
+          "inicio": "23:30",
+          "fin": "23:30",
+          "duracion": 360,
+          "titulo": "A confirmar",
+          "genero": "Entretenimientos",
+          "descripcion": "Programación a confirmar."
         }
       ],
       "domingo": []
@@ -4478,24 +4558,7 @@
       "martes": [],
       "miercoles": [],
       "jueves": [],
-      "viernes": [
-        {
-          "inicio": "11:45",
-          "fin": "23:45",
-          "duracion": 360,
-          "titulo": "International News Report 2026",
-          "genero": "Noticiero",
-          "descripcion": ""
-        },
-        {
-          "inicio": "23:45",
-          "fin": "11:45",
-          "duracion": 360,
-          "titulo": "International News Report 2026",
-          "genero": "Noticiero",
-          "descripcion": ""
-        }
-      ],
+      "viernes": [],
       "sabado": [
         {
           "inicio": "11:45",
@@ -4705,6 +4768,150 @@
           "duracion": 60,
           "titulo": "Japanese Entertainment Encyclopedia Special",
           "genero": "Documental",
+          "descripcion": ""
+        },
+        {
+          "inicio": "05:30",
+          "fin": "06:00",
+          "duracion": 30,
+          "titulo": "With Father",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "06:00",
+          "fin": "06:05",
+          "duracion": 15,
+          "titulo": "News",
+          "genero": "Noticiero",
+          "descripcion": ""
+        },
+        {
+          "inicio": "06:05",
+          "fin": "06:43",
+          "duracion": 38,
+          "titulo": "Special Program",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "06:43",
+          "fin": "06:58",
+          "duracion": 15,
+          "titulo": "Nosy's inspiring atelier",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "06:58",
+          "fin": "07:00",
+          "duracion": 15,
+          "titulo": "World weather",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "07:00",
+          "fin": "07:30",
+          "duracion": 30,
+          "titulo": "NHK news 7",
+          "genero": "Noticiero",
+          "descripcion": ""
+        },
+        {
+          "inicio": "07:30",
+          "fin": "08:42",
+          "duracion": 72,
+          "titulo": "100-Camera Stories",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "08:42",
+          "fin": "08:45",
+          "duracion": 15,
+          "titulo": "Mini Program",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "08:45",
+          "fin": "09:00",
+          "duracion": 15,
+          "titulo": "News & Weather",
+          "genero": "Noticiero",
+          "descripcion": ""
+        },
+        {
+          "inicio": "09:00",
+          "fin": "09:49",
+          "duracion": 49,
+          "titulo": "NHK Special",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "09:49",
+          "fin": "09:50",
+          "duracion": 15,
+          "titulo": "World weather",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "09:50",
+          "fin": "10:20",
+          "duracion": 30,
+          "titulo": "Special Program",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "10:20",
+          "fin": "10:40",
+          "duracion": 20,
+          "titulo": "Documentary: 20 minutes",
+          "genero": "Documental",
+          "descripcion": ""
+        },
+        {
+          "inicio": "10:40",
+          "fin": "10:45",
+          "duracion": 15,
+          "titulo": "News & Weather",
+          "genero": "Noticiero",
+          "descripcion": ""
+        },
+        {
+          "inicio": "10:45",
+          "fin": "11:43",
+          "duracion": 58,
+          "titulo": "Journey of the Heart Across Japan",
+          "genero": "Documental",
+          "descripcion": ""
+        },
+        {
+          "inicio": "11:43",
+          "fin": "11:45",
+          "duracion": 15,
+          "titulo": "World weather",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "11:45",
+          "fin": "23:45",
+          "duracion": 360,
+          "titulo": "Songs of our generation",
+          "genero": "Entretenimientos",
+          "descripcion": ""
+        },
+        {
+          "inicio": "23:45",
+          "fin": "11:45",
+          "duracion": 360,
+          "titulo": "Songs of our generation",
+          "genero": "Entretenimientos",
           "descripcion": ""
         }
       ]
